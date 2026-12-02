@@ -9,27 +9,27 @@
     {
       "produceType": "ProduceType_FirstStar",
       "produceSplitType": "ProduceSplitType_Unknown",
-      "name": "Hajime Only"
+      "name": "Hanya Hajime"
     },
     {
       "produceType": "ProduceType_NextIdolAudition",
       "produceSplitType": "ProduceSplitType_Unknown",
-      "name": "N.I.A Only"
+      "name": "Hanya N.I.A"
     },
     {
       "produceType": "ProduceType_HatsuboshiIdolFestival",
       "produceSplitType": "ProduceSplitType_Unknown",
-      "name": "H.I.F Only"
+      "name": "Hanya H.I.F"
     },
     {
       "produceType": "ProduceType_HatsuboshiIdolFestival",
       "produceSplitType": "ProduceSplitType_Selection",
-      "name": "H.I.F Qualifier Only"
+      "name": "Hanya Kualifikasi H.I.F"
     },
     {
       "produceType": "ProduceType_HatsuboshiIdolFestival",
       "produceSplitType": "ProduceSplitType_Final",
-      "name": "H.I.F Finals Only"
+      "name": "Hanya Final H.I.F"
     }
   ]
 }

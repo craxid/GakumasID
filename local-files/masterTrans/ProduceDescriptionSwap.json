@@ -9,42 +9,42 @@
     {
       "id": "Swap_Convert_001",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Lesson "
+      "text": "Latihan "
     },
     {
       "id": "Swap_Convert_001",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Turn "
+      "text": "Giliran "
     },
     {
       "id": "Swap_Convert_002",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Lesson "
+      "text": "Latihan "
     },
     {
       "id": "Swap_Convert_002",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Exam/Stage "
+      "text": "Ujian/Tahap "
     },
     {
       "id": "Swap_Convert_ConditionThreshold",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Lesson CLEAR "
+      "text": "Latihan CLEAR "
     },
     {
       "id": "Swap_Convert_ConditionThreshold",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score is "
+      "text": "Skor adalah "
     },
     {
       "id": "Swap_Convert_ConditionThreshold_NotClear",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Lesson not CLEAR "
+      "text": "Latihan tidak CLEAR "
     },
     {
       "id": "Swap_Convert_ConditionThreshold_NotClear",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score is 999 or less "
+      "text": "Skor 999 atau kurang "
     },
     {
       "id": "Swap_Convert_ConditionThreshold_Value_100",
@@ -89,122 +89,122 @@
     {
       "id": "Swap_Convert_StepLessonType_DanceLesson",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "【Dance Lesson/Dance Turn only】"
+      "text": "【Hanya Latihan Dance/Giliran Dance】"
     },
     {
       "id": "Swap_Convert_StepLessonType_DanceLesson",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "If it's a Dance Turn, "
+      "text": "Jika ini Giliran Dance, "
     },
     {
       "id": "Swap_Convert_StepLessonType_SpLesson",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "【SP Lesson only】"
+      "text": "【Hanya Latihan SP】"
     },
     {
       "id": "Swap_Convert_StepLessonType_SpLesson",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "【SP Lesson only】"
+      "text": "【Hanya Latihan SP】"
     },
     {
       "id": "Swap_Convert_StepLessonType_VisualLesson",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "【Visual Lesson/Visual Turn only】"
+      "text": "【Hanya Latihan Visual/Giliran Visual】"
     },
     {
       "id": "Swap_Convert_StepLessonType_VisualLesson",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "If it's a Visual Turn, "
+      "text": "Jika ini Giliran Visual, "
     },
     {
       "id": "Swap_Convert_StepLessonType_VocalLesson",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "【Vocal Lesson/Vocal Turn only】"
+      "text": "【Hanya Latihan Vocal/Giliran Vocal】"
     },
     {
       "id": "Swap_Convert_StepLessonType_VocalLesson",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "If it's a Vocal Turn, "
+      "text": "Jika ini Giliran Vocal, "
     },
     {
       "id": "Swap_Label_Audition",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Exam/Audition "
+      "text": "Ujian/Audisi "
     },
     {
       "id": "Swap_Label_Audition",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Exam/Audition "
+      "text": "Ujian/Audisi "
     },
     {
       "id": "Swap_Label_ExamCardUpgrade",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Upgrade during Lesson "
+      "text": "Upgrade Selama Latihan "
     },
     {
       "id": "Swap_Label_ExamCardUpgrade",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Upgrade during Exam/Stage "
+      "text": "Upgrade Selama Ujian/Tahap "
     },
     {
       "id": "Swap_Label_ExamGrowEffectLessonAddAdditive",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param gain +"
+      "text": "Kenaikan Param +"
     },
     {
       "id": "Swap_Label_ExamGrowEffectLessonAddAdditive",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score gain +"
+      "text": "Kenaikan Skor +"
     },
     {
       "id": "Swap_Label_ExamLesson",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Params"
+      "text": "Param"
     },
     {
       "id": "Swap_Label_ExamLesson",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score "
+      "text": "Skor "
     },
     {
       "id": "Swap_Label_ExamLessonChangeSpecifyLessThan",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param increase change +"
+      "text": "Perubahan Kenaikan Param +"
     },
     {
       "id": "Swap_Label_ExamLessonChangeSpecifyLessThan",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score change +"
+      "text": "Perubahan Skor +"
     },
     {
       "id": "Swap_Label_ExamLessonFix",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Fixed Params "
+      "text": "Param Tetap "
     },
     {
       "id": "Swap_Label_ExamLessonFix",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Fixed score "
+      "text": "Skor Tetap "
     },
     {
       "id": "Swap_Label_ExamLessonValueMultiple",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param boost +"
+      "text": "Boost Param +"
     },
     {
       "id": "Swap_Label_ExamLessonValueMultiple",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score increase +"
+      "text": "Kenaikan Skor +"
     },
     {
       "id": "Swap_Label_ExamLessonValueMultipleDown",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param boost -"
+      "text": "Boost Param -"
     },
     {
       "id": "Swap_Label_ExamLessonValueMultipleDown",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score increase -"
+      "text": "Kenaikan Skor -"
     },
     {
       "id": "Swap_Label_ExamStaminaDamage",
@@ -229,172 +229,172 @@
     {
       "id": "Swap_Label_LessonAdd",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param value +"
+      "text": "Nilai Param +"
     },
     {
       "id": "Swap_Label_LessonAdd",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score value +"
+      "text": "Nilai Skor +"
     },
     {
       "id": "Swap_Label_LessonCountAdd",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param boost count +"
+      "text": "Jumlah Boost Param +"
     },
     {
       "id": "Swap_Label_LessonCountAdd",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score increase count +"
+      "text": "Jumlah Kenaikan Skor +"
     },
     {
       "id": "Swap_Label_LessonCountReduce",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param boost count -"
+      "text": "Jumlah Boost Param -"
     },
     {
       "id": "Swap_Label_LessonCountReduce",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score increase count -"
+      "text": "Jumlah Kenaikan Skor -"
     },
     {
       "id": "Swap_Label_LessonReduce",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Param value -"
+      "text": "Nilai Param -"
     },
     {
       "id": "Swap_Label_LessonReduce",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Score value -"
+      "text": "Nilai Skor -"
     },
     {
       "id": "Swap_Label_MemoryAbilityIsUniqueActivation",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Can't Activate Multiple Times "
+      "text": "Tidak Bisa Diaktifkan Berkali-kali "
     },
     {
       "id": "Swap_Label_MemoryAbilityIsUniqueActivation",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Can't Activate Multiple Times "
+      "text": "Tidak Bisa Diaktifkan Berkali-kali "
     },
     {
       "id": "Swap_Label_ProduceCardMovePositionType_Lost",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Once during Lesson "
+      "text": "Sekali Selama Latihan "
     },
     {
       "id": "Swap_Label_ProduceCardMovePositionType_Lost",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Once during Exam/Stage "
+      "text": "Sekali Selama Ujian/Tahap "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_DeckFirst",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Top of the deck "
+      "text": "Bagian atas dek "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_DeckFirst",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Top of the deck "
+      "text": "Bagian atas dek "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_DeckLast",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Bottom of the deck "
+      "text": "Bagian bawah dek "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_DeckLast",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Bottom of the deck "
+      "text": "Bagian bawah dek "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_DeckRandom",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Random position in the deck "
+      "text": "Posisi acak di dek "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_DeckRandom",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Random position in the deck "
+      "text": "Posisi acak di dek "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_Grave",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Discard pile "
+      "text": "Tumpukan buangan "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_Grave",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Discard pile "
+      "text": "Tumpukan buangan "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_Hand",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Hand "
+      "text": "Tangan "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_Hand",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Hand "
+      "text": "Tangan "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_Lost",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Exclusion "
+      "text": "Pengecualian "
     },
     {
       "id": "Swap_Label_ProduceCardPositionType_Lost",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Exclusion "
+      "text": "Pengecualian "
     },
     {
       "id": "Swap_Label_ProduceType_FirstStar",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "Hajime Only "
+      "text": "Hanya Hajime "
     },
     {
       "id": "Swap_Label_ProduceType_FirstStar",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "Hajime Only "
+      "text": "Hanya Hajime "
     },
     {
       "id": "Swap_Label_ProduceType_HatsuboshiIdolFestival",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "H.I.F Only "
+      "text": "Hanya H.I.F "
     },
     {
       "id": "Swap_Label_ProduceType_HatsuboshiIdolFestival",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "H.I.F Only "
+      "text": "Hanya H.I.F "
     },
     {
       "id": "Swap_Label_ProduceType_HatsuboshiIdolFestival_Final",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "H.I.F Finals Only "
+      "text": "Hanya Final H.I.F "
     },
     {
       "id": "Swap_Label_ProduceType_HatsuboshiIdolFestival_Final",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "H.I.F Finals Only "
+      "text": "Hanya Final H.I.F "
     },
     {
       "id": "Swap_Label_ProduceType_HatsuboshiIdolFestival_Selection",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "H.I.F Qualifier Only "
+      "text": "Hanya Kualifikasi H.I.F "
     },
     {
       "id": "Swap_Label_ProduceType_HatsuboshiIdolFestival_Selection",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "H.I.F Qualifier Only "
+      "text": "Hanya Kualifikasi H.I.F "
     },
     {
       "id": "Swap_Label_ProduceType_NextIdolAudition",
       "swapType": "ProduceDescriptionSwapType_Lesson",
-      "text": "N.I.A Only "
+      "text": "Hanya N.I.A "
     },
     {
       "id": "Swap_Label_ProduceType_NextIdolAudition",
       "swapType": "ProduceDescriptionSwapType_Audition",
-      "text": "N.I.A Only "
+      "text": "Hanya N.I.A "
     }
   ]
 }

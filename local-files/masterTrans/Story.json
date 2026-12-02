@@ -1,1289 +1,1289 @@
 {
-  "rules": {
-    "primaryKeys": [
-      "id"
-    ]
-  },
-  "data": [
-    {
-      "id": "dearness-story-amao-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-amao-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-amao-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-amao-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-amao-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-atbm-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-atbm-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-atbm-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-fktn-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-fktn-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-fktn-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-fktn-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-fktn-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hmsz-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-hmsz-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hmsz-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hrnm-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-hrnm-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-hrnm-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-hrnm-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hrnm-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hski-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-hski-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-hski-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-hski-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hski-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hume-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-hume-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-hume-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-hume-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-hume-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-jsna-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-jsna-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-jsna-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-kcna-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-kcna-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-kcna-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-kcna-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-kcna-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-kllj-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-kllj-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-kllj-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-kllj-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-kllj-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-shro-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-shro-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-shro-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-shro-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-shro-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-ssmk-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-ssmk-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-ssmk-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-ssmk-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-ssmk-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-ttmr-10",
-      "title": "Ep.10"
-    },
-    {
-      "id": "dearness-story-ttmr-10-1",
-      "title": "Ep.10.5"
-    },
-    {
-      "id": "dearness-story-ttmr-37",
-      "title": "Ep.37"
-    },
-    {
-      "id": "dearness-story-ttmr-37-1",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "dearness-story-ttmr-37-1-01",
-      "title": "【Interlude】Backstage During the Award Ceremony──"
-    },
-    {
-      "id": "story_2025_bd-01_amao-01",
-      "title": "Mao Arimura's Birthday"
-    },
-    {
-      "id": "story-1st-anniversary-20250516",
-      "title": "From the time we met, until now"
-    },
-    {
-      "id": "story-2024_bd-01_jsna-01",
-      "title": "Sena Juo's Birthday"
-    },
-    {
-      "id": "story-2024_bd-01_kcna-01",
-      "title": "China Kuramoto's Birthday"
-    },
-    {
-      "id": "story-2024_bd-01_kllj-01",
-      "title": "Lilja Katsuragi's Birthday"
-    },
-    {
-      "id": "story-2024_bd-01_shro-01",
-      "title": "Hiro Shinosawa's Birthday"
-    },
-    {
-      "id": "story-2024_bd-01_ssmk-01",
-      "title": "Sumika Shiun's Birthday"
-    },
-    {
-      "id": "story-2024_bd-01_ttmr-01",
-      "title": "Temari Tsukimura's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_amao-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_fktn-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_hrnm-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_hski-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_hume-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_jsna-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_kcna-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_kllj-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_shro-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_ssmk-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2024_p-bd-01_ttmr-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2025_bd-01_fktn-01",
-      "title": "Kotone Fujita's Birthday"
-    },
-    {
-      "id": "story-2025_bd-01_hmsz-01",
-      "title": "Misuzu Hataya's Birthday"
-    },
-    {
-      "id": "story-2025_bd-01_hrnm-01",
-      "title": "Himesaki Rinami's Birthday"
-    },
-    {
-      "id": "story-2025_bd-01_hski-01",
-      "title": "Saki Hanami's Birthday"
-    },
-    {
-      "id": "story-2025_bd-01_hume-01",
-      "title": "Ume Hanami's Birthday"
-    },
-    {
-      "id": "story-2025_p-bd-01_atbm-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2025_p-bd-01_hmsz-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-2026_bd-01_atbm-01",
-      "title": "Tsubame Amaya's Birthday"
-    },
-    {
-      "id": "story-2026_p-bd-01_hkne-01",
-      "title": "Producer's Birthday"
-    },
-    {
-      "id": "story-april-event-018-01",
-      "title": "Here comes Asari Neo!"
-    },
-    {
-      "id": "story-april-event-018-02",
-      "title": "Now, to the Audition!"
-    },
-    {
-      "id": "story-april-event-018-03",
-      "title": "The Audition Results Are..."
-    },
-    {
-      "id": "story-april-event-018-04",
-      "title": "True End"
-    },
-    {
-      "id": "story-aprilfool-2025-001",
-      "title": "Your idol"
-    },
-    {
-      "id": "story-aprilfool-2025-002",
-      "title": "I'm your teacher, right?!"
-    },
-    {
-      "id": "story-aprilfool-2026-001",
-      "title": "Produce Start!"
-    },
-    {
-      "id": "story-aprilfool-2026-002",
-      "title": "A Secret Dream"
-    },
-    {
-      "id": "story-aprilfool-20260402-01",
-      "title": "Produce Start!"
-    },
-    {
-      "id": "story-aprilfool-20260402-02",
-      "title": "Here comes Asari Neo!"
-    },
-    {
-      "id": "story-aprilfool-20260402-03",
-      "title": "Now, to the Audition!"
-    },
-    {
-      "id": "story-aprilfool-20260402-04",
-      "title": "The Audition Results Are..."
-    },
-    {
-      "id": "story-aprilfool-20260402-05",
-      "title": "True End"
-    },
-    {
-      "id": "story-aprilfool-20260402-06",
-      "title": "A Secret Dream"
-    },
-    {
-      "id": "story-atbm-dearness-2025-1113",
-      "title": "Tsubame Amaya STEP1 Ep. 0.5"
-    },
-    {
-      "id": "story-box-gasha-event-001-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-001-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-001-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-001-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-001-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-002-01",
-      "title": "Summer Evening Face-Off Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-002-02",
-      "title": "Summer Evening Face-Off Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-002-03",
-      "title": "Summer Evening Face-Off Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-002-04",
-      "title": "Summer Evening Face-Off Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-002-05",
-      "title": "Summer Evening Face-Off Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-007-01",
-      "title": "Halloween Rhapsody Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-007-02",
-      "title": "Halloween Rhapsody Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-007-03",
-      "title": "Halloween Rhapsody Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-007-04",
-      "title": "Halloween Rhapsody Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-007-05",
-      "title": "Halloween Rhapsody Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-009-01",
-      "title": "A Friendmas Around Cake Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-009-02",
-      "title": "A Friendmas Around Cake Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-009-03",
-      "title": "A Friendmas Around Cake Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-009-04",
-      "title": "A Friendmas Around Cake Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-009-05",
-      "title": "A Friendmas Around Cake Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-010-01",
-      "title": "Valentine Concerto Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-010-02",
-      "title": "Valentine Concerto Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-010-03",
-      "title": "Valentine Concerto Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-010-04",
-      "title": "Valentine Concerto Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-010-05",
-      "title": "Valentine Concerto Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-011-01",
-      "title": "Changelings Hinamatsuri Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-011-02",
-      "title": "Changelings Hinamatsuri Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-011-03",
-      "title": "Changelings Hinamatsuri Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-011-04",
-      "title": "Changelings Hinamatsuri Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-011-05",
-      "title": "Changelings Hinamatsuri Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-012-01",
-      "title": "Fluttering Sakura on the Starting Line Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-012-02",
-      "title": "Fluttering Sakura on the Starting Line Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-012-03",
-      "title": "Fluttering Sakura on the Starting Line Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-012-04",
-      "title": "Fluttering Sakura on the Starting Line Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-012-05",
-      "title": "Fluttering Sakura on the Starting Line Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-015-01",
-      "title": "Live Tour Event - Hiroshima Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-015-02",
-      "title": "Live Tour Event - Hiroshima Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-015-03",
-      "title": "Live Tour Event - Hiroshima Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-015-04",
-      "title": "Live Tour Event - Hiroshima Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-015-05",
-      "title": "Live Tour Event - Hiroshima Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-019-01",
-      "title": "Live Tour Event - Nagoya Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-019-02",
-      "title": "Live Tour Event - Nagoya Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-019-03",
-      "title": "Live Tour Event - Nagoya Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-019-04",
-      "title": "Live Tour Event - Nagoya Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-019-05",
-      "title": "Live Tour Event - Nagoya Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-020-01",
-      "title": "Live Tour Event SP - GO MY WAY!! Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-020-02",
-      "title": "Live Tour Event SP - GO MY WAY!! Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-020-03",
-      "title": "Live Tour Event SP - GO MY WAY!! Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-020-04",
-      "title": "Live Tour Event SP - GO MY WAY!! Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-020-05",
-      "title": "Live Tour Event SP - GO MY WAY!! Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-021-01",
-      "title": "Summer Breeze One-piece Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-021-02",
-      "title": "Summer Breeze One-piece Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-021-03",
-      "title": "Summer Breeze One-piece Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-021-04",
-      "title": "Summer Breeze One-piece Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-021-05",
-      "title": "Summer Breeze One-piece Ep.5"
-    },
-    {
-      "id": "story-box-gasha-event-022-01",
-      "title": "I'm a Little Devil♡ Ep.1"
-    },
-    {
-      "id": "story-box-gasha-event-022-02",
-      "title": "I'm a Little Devil♡ Ep.2"
-    },
-    {
-      "id": "story-box-gasha-event-022-03",
-      "title": "I'm a Little Devil♡ Ep.3"
-    },
-    {
-      "id": "story-box-gasha-event-022-04",
-      "title": "I'm a Little Devil♡ Ep.4"
-    },
-    {
-      "id": "story-box-gasha-event-022-05",
-      "title": "I'm a Little Devil♡ Ep.5"
-    },
-    {
-      "id": "story-character-introduction-001-01",
-      "title": "Episode 0 #01"
-    },
-    {
-      "id": "story-character-introduction-001-02",
-      "title": "Episode 0 #02"
-    },
-    {
-      "id": "story-character-introduction-001-03",
-      "title": "Episode 0 #03"
-    },
-    {
-      "id": "story-character-introduction-001-04",
-      "title": "Episode 0 #04"
-    },
-    {
-      "id": "story-character-introduction-001-05",
-      "title": "Episode 0 #05"
-    },
-    {
-      "id": "story-circle-battle-event-001-01",
-      "title": "#Animate Hype Squad Ep.1"
-    },
-    {
-      "id": "story-circle-battle-event-001-02",
-      "title": "#Animate Hype Squad Ep.2"
-    },
-    {
-      "id": "story-circle-battle-event-001-03",
-      "title": "#Animate Hype Squad Ep.3"
-    },
-    {
-      "id": "story-circle-battle-event-001-04",
-      "title": "#Animate Hype Squad Ep.4"
-    },
-    {
-      "id": "story-circle-battle-event-001-05",
-      "title": "#Animate Hype Squad Ep.5"
-    },
-    {
-      "id": "story-event-01-01-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-01-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-01-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-01-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-01-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-02-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-02-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-02-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-02-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-02-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-05-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-05-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-05-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-05-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-05-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-06-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-06-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-06-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-06-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-06-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-13-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-13-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-13-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-13-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-13-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-14-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-14-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-14-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-14-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-14-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-16-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-16-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-16-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-16-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-16-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-17-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-17-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-17-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-17-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-17-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-20-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-20-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-20-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-20-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-20-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-21-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-21-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-21-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-21-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-21-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-22-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-22-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-22-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-22-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-22-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-23-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-23-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-23-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-23-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-23-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-event-01-24-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-event-01-24-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-event-01-24-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-event-01-24-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-event-01-24-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-livetour-event-018-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-livetour-event-018-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-livetour-event-018-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-livetour-event-018-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-livetour-event-018-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-livetour-event-024-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-livetour-event-024-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-livetour-event-024-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-livetour-event-024-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-livetour-event-024-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-livetour-event-028-01",
-      "title": "Ep.1"
-    },
-    {
-      "id": "story-livetour-event-028-02",
-      "title": "Ep.2"
-    },
-    {
-      "id": "story-livetour-event-028-03",
-      "title": "Ep.3"
-    },
-    {
-      "id": "story-livetour-event-028-04",
-      "title": "Ep.4"
-    },
-    {
-      "id": "story-livetour-event-028-05",
-      "title": "Ep.5"
-    },
-    {
-      "id": "story-main-01-01-01",
-      "title": "Ch.1 Ep.1"
-    },
-    {
-      "id": "story-main-01-01-02",
-      "title": "Ch.1 Ep.2"
-    },
-    {
-      "id": "story-main-01-01-03",
-      "title": "Ch.1 Ep.3"
-    },
-    {
-      "id": "story-main-01-01-04",
-      "title": "Ch.1 Ep.4"
-    },
-    {
-      "id": "story-main-01-01-05",
-      "title": "Ch.1 Ep.5"
-    },
-    {
-      "id": "story-main-01-01-06",
-      "title": "Ch.1 Ep.6"
-    },
-    {
-      "id": "story-main-01-01-07",
-      "title": "Ch.1 Ep.7"
-    },
-    {
-      "id": "story-main-01-01-08",
-      "title": "Ch.1 Ep.8"
-    },
-    {
-      "id": "story-main-01-01-09",
-      "title": "Ch.1 Ep.9"
-    },
-    {
-      "id": "story-main-01-01-10",
-      "title": "Ch.1 Ep.10"
-    },
-    {
-      "id": "story-main-01-01-11",
-      "title": "Ch.1 Ep.11"
-    },
-    {
-      "id": "story-main-01-01-12",
-      "title": "Ch.1 Ep.12"
-    },
-    {
-      "id": "story-main-01-01-13",
-      "title": "Ch.1 Ep.13"
-    },
-    {
-      "id": "story-main-01-01-14",
-      "title": "Ch.1 Ep.14"
-    },
-    {
-      "id": "story-main-01-02-01",
-      "title": "Ch.2 Ep.1"
-    },
-    {
-      "id": "story-main-01-02-02",
-      "title": "Ch.2 Ep.2"
-    },
-    {
-      "id": "story-main-01-02-03",
-      "title": "Ch.2 Ep.3"
-    },
-    {
-      "id": "story-main-01-02-04",
-      "title": "Ch.2 Ep.4"
-    },
-    {
-      "id": "story-main-01-02-05",
-      "title": "Ch.2 Ep.5"
-    },
-    {
-      "id": "story-main-01-02-06",
-      "title": "Ch.2 Ep.6"
-    },
-    {
-      "id": "story-main-01-02-07",
-      "title": "Ch.2 Ep.7"
-    },
-    {
-      "id": "story-main-01-02-08",
-      "title": "Ch.2 Ep.8"
-    },
-    {
-      "id": "story-main-01-02-09",
-      "title": "Ch.2 Ep.9"
-    },
-    {
-      "id": "story-main-01-02-10",
-      "title": "Ch.2 Ep.10"
-    },
-    {
-      "id": "story-main-01-02-11",
-      "title": "Ch.2 Ep.11"
-    },
-    {
-      "id": "story-main-01-02-12",
-      "title": "Ch.2 Ep.12"
-    },
-    {
-      "id": "story-main-01-02-13",
-      "title": "Ch.2 Ep.13"
-    },
-    {
-      "id": "story-main-01-02-14",
-      "title": "Ch.2 Ep.14"
-    },
-    {
-      "id": "story-main-01-02-15",
-      "title": "Ch.2 Ep.15"
-    },
-    {
-      "id": "story-main-01-03-01",
-      "title": "Ch.3 Ep.1"
-    },
-    {
-      "id": "story-main-01-03-02",
-      "title": "Ch.3 Ep.2"
-    },
-    {
-      "id": "story-main-01-03-03",
-      "title": "Ch.3 Ep.3"
-    },
-    {
-      "id": "story-main-01-03-04",
-      "title": "Ch.3 Ep.4"
-    },
-    {
-      "id": "story-main-01-03-05",
-      "title": "Ch.3 Ep.5"
-    },
-    {
-      "id": "story-main-01-03-06",
-      "title": "Ch.3 Ep.6"
-    },
-    {
-      "id": "story-main-01-03-07",
-      "title": "Ch.3 Ep.7"
-    },
-    {
-      "id": "story-main-01-03-08",
-      "title": "Ch.3 Ep.8"
-    },
-    {
-      "id": "story-main-01-03-09",
-      "title": "Ch.3 Ep.9"
-    },
-    {
-      "id": "story-main-01-03-10",
-      "title": "Ch.3 Ep.10"
-    },
-    {
-      "id": "story-main-01-03-11",
-      "title": "Ch.3 Ep.11"
-    },
-    {
-      "id": "story-main-01-03-12",
-      "title": "Ch.3 Ep.12"
-    },
-    {
-      "id": "story-main-01-04-01",
-      "title": "Ch.4 Ep.1"
-    },
-    {
-      "id": "story-main-01-04-02",
-      "title": "Ch.4 Ep.2"
-    },
-    {
-      "id": "story-main-01-04-03",
-      "title": "Ch.4 Ep.3"
-    },
-    {
-      "id": "story-main-01-04-04",
-      "title": "Ch.4 Ep.4"
-    },
-    {
-      "id": "story-main-01-04-05",
-      "title": "Ch.4 Ep.5"
-    },
-    {
-      "id": "story-main-01-04-06",
-      "title": "Ch.4 Ep.6"
-    },
-    {
-      "id": "story-main-01-04-07",
-      "title": "Ch.4 Ep.7"
-    },
-    {
-      "id": "story-main-01-04-08",
-      "title": "Ch.4 Ep.8"
-    },
-    {
-      "id": "story-main-01-04-09",
-      "title": "Ch.4 Ep.9"
-    },
-    {
-      "id": "story-main-01-04-10",
-      "title": "Ch.4 Ep.10"
-    },
-    {
-      "id": "story-main-01-04-11",
-      "title": "Ch.4 Ep.11"
-    },
-    {
-      "id": "story-main-01-04-12",
-      "title": "Ch.4 Ep.12"
-    },
-    {
-      "id": "story-main-01-04-13",
-      "title": "Ch.4 Ep.13"
-    },
-    {
-      "id": "story-main-01-04-14",
-      "title": "Ch.4 Ep.14"
-    },
-    {
-      "id": "story-main-01-04-15",
-      "title": "Ch.4 Ep.15"
-    },
-    {
-      "id": "story-main-01-04-16",
-      "title": "Ch.4 Ep.16"
-    },
-    {
-      "id": "story-main-01-04-17",
-      "title": "Ch.4 Ep.17"
-    },
-    {
-      "id": "story-main-01-04-18",
-      "title": "Ch.4 Ep.18"
-    },
-    {
-      "id": "story-main-01-04-19",
-      "title": "Ch.4 Ep.19"
-    },
-    {
-      "id": "story-main-01-04-20",
-      "title": "Ch.4 Ep.20"
-    },
-    {
-      "id": "story-main-01-04-21",
-      "title": "Ch.4 Ep.21"
-    },
-    {
-      "id": "story-main-01-04-22",
-      "title": "Ch.4 Ep.22"
-    },
-    {
-      "id": "story-main-01-04-23",
-      "title": "Ch.4 Ep.23"
-    },
-    {
-      "id": "story-main-01-04-24",
-      "title": "Ch.4 Ep.24"
-    },
-    {
-      "id": "story-main-01-04-25",
-      "title": "Ch.4 Ep.25"
-    },
-    {
-      "id": "story-other-01_hski-01",
-      "title": "It's 4 a.m!"
-    },
-    {
-      "id": "story-other-01_hski-02",
-      "title": "Let's go for a run together!"
-    }
+ "rules": {
+  "primaryKeys": [
+   "id"
   ]
+ },
+ "data": [
+  {
+   "id": "dearness-story-amao-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-amao-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-amao-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-amao-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-amao-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-atbm-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-atbm-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-atbm-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-fktn-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-fktn-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-fktn-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-fktn-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-fktn-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hmsz-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-hmsz-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hmsz-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hrnm-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-hrnm-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-hrnm-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-hrnm-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hrnm-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hski-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-hski-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-hski-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-hski-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hski-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hume-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-hume-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-hume-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-hume-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-hume-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-jsna-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-jsna-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-jsna-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-kcna-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-kcna-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-kcna-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-kcna-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-kcna-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-kllj-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-kllj-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-kllj-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-kllj-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-kllj-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-shro-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-shro-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-shro-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-shro-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-shro-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-ssmk-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-ssmk-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-ssmk-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-ssmk-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-ssmk-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-ttmr-10",
+   "title": "Episode 10"
+  },
+  {
+   "id": "dearness-story-ttmr-10-1",
+   "title": "Episode 10.5"
+  },
+  {
+   "id": "dearness-story-ttmr-37",
+   "title": "Episode 37"
+  },
+  {
+   "id": "dearness-story-ttmr-37-1",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "dearness-story-ttmr-37-1-01",
+   "title": "【Interlude】Di Balik Panggung Saat Upacara Penghargaan──"
+  },
+  {
+   "id": "story_2025_bd-01_amao-01",
+   "title": "Ulang Tahun Mao Arimura"
+  },
+  {
+   "id": "story-1st-anniversary-20250516",
+   "title": "Sejak Kita Bertemu, Hingga Kini"
+  },
+  {
+   "id": "story-2024_bd-01_jsna-01",
+   "title": "Ulang Tahun Sena Juo"
+  },
+  {
+   "id": "story-2024_bd-01_kcna-01",
+   "title": "Ulang Tahun China Kuramoto"
+  },
+  {
+   "id": "story-2024_bd-01_kllj-01",
+   "title": "Ulang Tahun Lilja Katsuragi"
+  },
+  {
+   "id": "story-2024_bd-01_shro-01",
+   "title": "Ulang Tahun Hiro Shinosawa"
+  },
+  {
+   "id": "story-2024_bd-01_ssmk-01",
+   "title": "Ulang Tahun Sumika Shiun"
+  },
+  {
+   "id": "story-2024_bd-01_ttmr-01",
+   "title": "Ulang Tahun Temari Tsukimura"
+  },
+  {
+   "id": "story-2024_p-bd-01_amao-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_fktn-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_hrnm-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_hski-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_hume-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_jsna-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_kcna-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_kllj-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_shro-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_ssmk-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2024_p-bd-01_ttmr-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2025_bd-01_fktn-01",
+   "title": "Ulang Tahun Kotone Fujita"
+  },
+  {
+   "id": "story-2025_bd-01_hmsz-01",
+   "title": "Ulang Tahun Misuzu Hataya"
+  },
+  {
+   "id": "story-2025_bd-01_hrnm-01",
+   "title": "Ulang Tahun Himesaki Rinami"
+  },
+  {
+   "id": "story-2025_bd-01_hski-01",
+   "title": "Ulang Tahun Saki Hanami"
+  },
+  {
+   "id": "story-2025_bd-01_hume-01",
+   "title": "Ulang Tahun Ume Hanami"
+  },
+  {
+   "id": "story-2025_p-bd-01_atbm-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2025_p-bd-01_hmsz-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-2026_bd-01_atbm-01",
+   "title": "Ulang Tahun Tsubame Amaya"
+  },
+  {
+   "id": "story-2026_p-bd-01_hkne-01",
+   "title": "Ulang Tahun Producer"
+  },
+  {
+   "id": "story-april-event-018-01",
+   "title": "Asari Neo Datang!"
+  },
+  {
+   "id": "story-april-event-018-02",
+   "title": "Sekarang, ke Audisi!"
+  },
+  {
+   "id": "story-april-event-018-03",
+   "title": "Hasil Audisinya Adalah..."
+  },
+  {
+   "id": "story-april-event-018-04",
+   "title": "True End"
+  },
+  {
+   "id": "story-aprilfool-2025-001",
+   "title": "Idolmu"
+  },
+  {
+   "id": "story-aprilfool-2025-002",
+   "title": "Aku Gurumu, kan?!"
+  },
+  {
+   "id": "story-aprilfool-2026-001",
+   "title": "Produksi Dimulai!"
+  },
+  {
+   "id": "story-aprilfool-2026-002",
+   "title": "Mimpi Rahasia"
+  },
+  {
+   "id": "story-aprilfool-20260402-01",
+   "title": "Produksi Dimulai!"
+  },
+  {
+   "id": "story-aprilfool-20260402-02",
+   "title": "Asari Neo Datang!"
+  },
+  {
+   "id": "story-aprilfool-20260402-03",
+   "title": "Sekarang, ke Audisi!"
+  },
+  {
+   "id": "story-aprilfool-20260402-04",
+   "title": "Hasil Audisinya Adalah..."
+  },
+  {
+   "id": "story-aprilfool-20260402-05",
+   "title": "True End"
+  },
+  {
+   "id": "story-aprilfool-20260402-06",
+   "title": "Mimpi Rahasia"
+  },
+  {
+   "id": "story-atbm-dearness-2025-1113",
+   "title": "Tsubame Amaya STEP1 Episode 0.5"
+  },
+  {
+   "id": "story-box-gasha-event-001-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-001-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-001-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-001-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-001-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-002-01",
+   "title": "Duel Sore Musim Panas Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-002-02",
+   "title": "Duel Sore Musim Panas Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-002-03",
+   "title": "Duel Sore Musim Panas Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-002-04",
+   "title": "Duel Sore Musim Panas Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-002-05",
+   "title": "Duel Sore Musim Panas Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-007-01",
+   "title": "Rapsodi Halloween Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-007-02",
+   "title": "Rapsodi Halloween Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-007-03",
+   "title": "Rapsodi Halloween Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-007-04",
+   "title": "Rapsodi Halloween Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-007-05",
+   "title": "Rapsodi Halloween Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-009-01",
+   "title": "Kue Natal Bersama Teman Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-009-02",
+   "title": "Kue Natal Bersama Teman Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-009-03",
+   "title": "Kue Natal Bersama Teman Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-009-04",
+   "title": "Kue Natal Bersama Teman Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-009-05",
+   "title": "Kue Natal Bersama Teman Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-010-01",
+   "title": "Konserto Valentine Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-010-02",
+   "title": "Konserto Valentine Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-010-03",
+   "title": "Konserto Valentine Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-010-04",
+   "title": "Konserto Valentine Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-010-05",
+   "title": "Konserto Valentine Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-011-01",
+   "title": "Changelings Hinamatsuri Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-011-02",
+   "title": "Changelings Hinamatsuri Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-011-03",
+   "title": "Changelings Hinamatsuri Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-011-04",
+   "title": "Changelings Hinamatsuri Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-011-05",
+   "title": "Changelings Hinamatsuri Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-012-01",
+   "title": "Sakura Berkibar di Garis Start Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-012-02",
+   "title": "Sakura Berkibar di Garis Start Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-012-03",
+   "title": "Sakura Berkibar di Garis Start Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-012-04",
+   "title": "Sakura Berkibar di Garis Start Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-012-05",
+   "title": "Sakura Berkibar di Garis Start Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-015-01",
+   "title": "Event Tur Live - Hiroshima Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-015-02",
+   "title": "Event Tur Live - Hiroshima Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-015-03",
+   "title": "Event Tur Live - Hiroshima Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-015-04",
+   "title": "Event Tur Live - Hiroshima Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-015-05",
+   "title": "Event Tur Live - Hiroshima Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-019-01",
+   "title": "Event Tur Live - Nagoya Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-019-02",
+   "title": "Event Tur Live - Nagoya Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-019-03",
+   "title": "Event Tur Live - Nagoya Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-019-04",
+   "title": "Event Tur Live - Nagoya Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-019-05",
+   "title": "Event Tur Live - Nagoya Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-020-01",
+   "title": "Event Tur Live SP - GO MY WAY!! Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-020-02",
+   "title": "Event Tur Live SP - GO MY WAY!! Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-020-03",
+   "title": "Event Tur Live SP - GO MY WAY!! Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-020-04",
+   "title": "Event Tur Live SP - GO MY WAY!! Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-020-05",
+   "title": "Event Tur Live SP - GO MY WAY!! Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-021-01",
+   "title": "One-piece Semilir Musim Panas Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-021-02",
+   "title": "One-piece Semilir Musim Panas Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-021-03",
+   "title": "One-piece Semilir Musim Panas Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-021-04",
+   "title": "One-piece Semilir Musim Panas Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-021-05",
+   "title": "One-piece Semilir Musim Panas Episode 5"
+  },
+  {
+   "id": "story-box-gasha-event-022-01",
+   "title": "Aku si Iblis Kecil♡ Episode 1"
+  },
+  {
+   "id": "story-box-gasha-event-022-02",
+   "title": "Aku si Iblis Kecil♡ Episode 2"
+  },
+  {
+   "id": "story-box-gasha-event-022-03",
+   "title": "Aku si Iblis Kecil♡ Episode 3"
+  },
+  {
+   "id": "story-box-gasha-event-022-04",
+   "title": "Aku si Iblis Kecil♡ Episode 4"
+  },
+  {
+   "id": "story-box-gasha-event-022-05",
+   "title": "Aku si Iblis Kecil♡ Episode 5"
+  },
+  {
+   "id": "story-character-introduction-001-01",
+   "title": "Episode 0 #01"
+  },
+  {
+   "id": "story-character-introduction-001-02",
+   "title": "Episode 0 #02"
+  },
+  {
+   "id": "story-character-introduction-001-03",
+   "title": "Episode 0 #03"
+  },
+  {
+   "id": "story-character-introduction-001-04",
+   "title": "Episode 0 #04"
+  },
+  {
+   "id": "story-character-introduction-001-05",
+   "title": "Episode 0 #05"
+  },
+  {
+   "id": "story-circle-battle-event-001-01",
+   "title": "#Animate Hype Squad Episode 1"
+  },
+  {
+   "id": "story-circle-battle-event-001-02",
+   "title": "#Animate Hype Squad Episode 2"
+  },
+  {
+   "id": "story-circle-battle-event-001-03",
+   "title": "#Animate Hype Squad Episode 3"
+  },
+  {
+   "id": "story-circle-battle-event-001-04",
+   "title": "#Animate Hype Squad Episode 4"
+  },
+  {
+   "id": "story-circle-battle-event-001-05",
+   "title": "#Animate Hype Squad Episode 5"
+  },
+  {
+   "id": "story-event-01-01-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-01-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-01-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-01-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-01-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-02-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-02-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-02-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-02-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-02-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-05-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-05-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-05-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-05-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-05-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-06-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-06-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-06-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-06-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-06-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-13-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-13-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-13-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-13-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-13-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-14-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-14-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-14-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-14-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-14-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-16-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-16-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-16-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-16-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-16-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-17-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-17-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-17-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-17-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-17-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-20-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-20-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-20-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-20-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-20-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-21-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-21-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-21-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-21-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-21-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-22-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-22-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-22-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-22-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-22-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-23-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-23-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-23-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-23-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-23-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-event-01-24-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-event-01-24-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-event-01-24-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-event-01-24-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-event-01-24-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-livetour-event-018-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-livetour-event-018-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-livetour-event-018-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-livetour-event-018-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-livetour-event-018-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-livetour-event-024-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-livetour-event-024-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-livetour-event-024-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-livetour-event-024-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-livetour-event-024-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-livetour-event-028-01",
+   "title": "Episode 1"
+  },
+  {
+   "id": "story-livetour-event-028-02",
+   "title": "Episode 2"
+  },
+  {
+   "id": "story-livetour-event-028-03",
+   "title": "Episode 3"
+  },
+  {
+   "id": "story-livetour-event-028-04",
+   "title": "Episode 4"
+  },
+  {
+   "id": "story-livetour-event-028-05",
+   "title": "Episode 5"
+  },
+  {
+   "id": "story-main-01-01-01",
+   "title": "Bab 1 Episode 1"
+  },
+  {
+   "id": "story-main-01-01-02",
+   "title": "Bab 1 Episode 2"
+  },
+  {
+   "id": "story-main-01-01-03",
+   "title": "Bab 1 Episode 3"
+  },
+  {
+   "id": "story-main-01-01-04",
+   "title": "Bab 1 Episode 4"
+  },
+  {
+   "id": "story-main-01-01-05",
+   "title": "Bab 1 Episode 5"
+  },
+  {
+   "id": "story-main-01-01-06",
+   "title": "Bab 1 Episode 6"
+  },
+  {
+   "id": "story-main-01-01-07",
+   "title": "Bab 1 Episode 7"
+  },
+  {
+   "id": "story-main-01-01-08",
+   "title": "Bab 1 Episode 8"
+  },
+  {
+   "id": "story-main-01-01-09",
+   "title": "Bab 1 Episode 9"
+  },
+  {
+   "id": "story-main-01-01-10",
+   "title": "Bab 1 Episode 10"
+  },
+  {
+   "id": "story-main-01-01-11",
+   "title": "Bab 1 Episode 11"
+  },
+  {
+   "id": "story-main-01-01-12",
+   "title": "Bab 1 Episode 12"
+  },
+  {
+   "id": "story-main-01-01-13",
+   "title": "Bab 1 Episode 13"
+  },
+  {
+   "id": "story-main-01-01-14",
+   "title": "Bab 1 Episode 14"
+  },
+  {
+   "id": "story-main-01-02-01",
+   "title": "Bab 2 Episode 1"
+  },
+  {
+   "id": "story-main-01-02-02",
+   "title": "Bab 2 Episode 2"
+  },
+  {
+   "id": "story-main-01-02-03",
+   "title": "Bab 2 Episode 3"
+  },
+  {
+   "id": "story-main-01-02-04",
+   "title": "Bab 2 Episode 4"
+  },
+  {
+   "id": "story-main-01-02-05",
+   "title": "Bab 2 Episode 5"
+  },
+  {
+   "id": "story-main-01-02-06",
+   "title": "Bab 2 Episode 6"
+  },
+  {
+   "id": "story-main-01-02-07",
+   "title": "Bab 2 Episode 7"
+  },
+  {
+   "id": "story-main-01-02-08",
+   "title": "Bab 2 Episode 8"
+  },
+  {
+   "id": "story-main-01-02-09",
+   "title": "Bab 2 Episode 9"
+  },
+  {
+   "id": "story-main-01-02-10",
+   "title": "Bab 2 Episode 10"
+  },
+  {
+   "id": "story-main-01-02-11",
+   "title": "Bab 2 Episode 11"
+  },
+  {
+   "id": "story-main-01-02-12",
+   "title": "Bab 2 Episode 12"
+  },
+  {
+   "id": "story-main-01-02-13",
+   "title": "Bab 2 Episode 13"
+  },
+  {
+   "id": "story-main-01-02-14",
+   "title": "Bab 2 Episode 14"
+  },
+  {
+   "id": "story-main-01-02-15",
+   "title": "Bab 2 Episode 15"
+  },
+  {
+   "id": "story-main-01-03-01",
+   "title": "Bab 3 Episode 1"
+  },
+  {
+   "id": "story-main-01-03-02",
+   "title": "Bab 3 Episode 2"
+  },
+  {
+   "id": "story-main-01-03-03",
+   "title": "Bab 3 Episode 3"
+  },
+  {
+   "id": "story-main-01-03-04",
+   "title": "Bab 3 Episode 4"
+  },
+  {
+   "id": "story-main-01-03-05",
+   "title": "Bab 3 Episode 5"
+  },
+  {
+   "id": "story-main-01-03-06",
+   "title": "Bab 3 Episode 6"
+  },
+  {
+   "id": "story-main-01-03-07",
+   "title": "Bab 3 Episode 7"
+  },
+  {
+   "id": "story-main-01-03-08",
+   "title": "Bab 3 Episode 8"
+  },
+  {
+   "id": "story-main-01-03-09",
+   "title": "Bab 3 Episode 9"
+  },
+  {
+   "id": "story-main-01-03-10",
+   "title": "Bab 3 Episode 10"
+  },
+  {
+   "id": "story-main-01-03-11",
+   "title": "Bab 3 Episode 11"
+  },
+  {
+   "id": "story-main-01-03-12",
+   "title": "Bab 3 Episode 12"
+  },
+  {
+   "id": "story-main-01-04-01",
+   "title": "Bab 4 Episode 1"
+  },
+  {
+   "id": "story-main-01-04-02",
+   "title": "Bab 4 Episode 2"
+  },
+  {
+   "id": "story-main-01-04-03",
+   "title": "Bab 4 Episode 3"
+  },
+  {
+   "id": "story-main-01-04-04",
+   "title": "Bab 4 Episode 4"
+  },
+  {
+   "id": "story-main-01-04-05",
+   "title": "Bab 4 Episode 5"
+  },
+  {
+   "id": "story-main-01-04-06",
+   "title": "Bab 4 Episode 6"
+  },
+  {
+   "id": "story-main-01-04-07",
+   "title": "Bab 4 Episode 7"
+  },
+  {
+   "id": "story-main-01-04-08",
+   "title": "Bab 4 Episode 8"
+  },
+  {
+   "id": "story-main-01-04-09",
+   "title": "Bab 4 Episode 9"
+  },
+  {
+   "id": "story-main-01-04-10",
+   "title": "Bab 4 Episode 10"
+  },
+  {
+   "id": "story-main-01-04-11",
+   "title": "Bab 4 Episode 11"
+  },
+  {
+   "id": "story-main-01-04-12",
+   "title": "Bab 4 Episode 12"
+  },
+  {
+   "id": "story-main-01-04-13",
+   "title": "Bab 4 Episode 13"
+  },
+  {
+   "id": "story-main-01-04-14",
+   "title": "Bab 4 Episode 14"
+  },
+  {
+   "id": "story-main-01-04-15",
+   "title": "Bab 4 Episode 15"
+  },
+  {
+   "id": "story-main-01-04-16",
+   "title": "Bab 4 Episode 16"
+  },
+  {
+   "id": "story-main-01-04-17",
+   "title": "Bab 4 Episode 17"
+  },
+  {
+   "id": "story-main-01-04-18",
+   "title": "Bab 4 Episode 18"
+  },
+  {
+   "id": "story-main-01-04-19",
+   "title": "Bab 4 Episode 19"
+  },
+  {
+   "id": "story-main-01-04-20",
+   "title": "Bab 4 Episode 20"
+  },
+  {
+   "id": "story-main-01-04-21",
+   "title": "Bab 4 Episode 21"
+  },
+  {
+   "id": "story-main-01-04-22",
+   "title": "Bab 4 Episode 22"
+  },
+  {
+   "id": "story-main-01-04-23",
+   "title": "Bab 4 Episode 23"
+  },
+  {
+   "id": "story-main-01-04-24",
+   "title": "Bab 4 Episode 24"
+  },
+  {
+   "id": "story-main-01-04-25",
+   "title": "Bab 4 Episode 25"
+  },
+  {
+   "id": "story-other-01_hski-01",
+   "title": "Jam 4 Pagi!"
+  },
+  {
+   "id": "story-other-01_hski-02",
+   "title": "Ayo Lari Bersama!"
+  }
+ ]
 }
