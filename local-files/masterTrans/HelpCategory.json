@@ -1,313 +1,313 @@
 {
-  "rules": {
-    "primaryKeys": [
-      "id",
-      "order"
-    ]
-  },
-  "data": [
-    {
-      "id": "help-achievement",
-      "order": 17,
-      "name": "Achievements",
-      "texts": [
-        " Achievements can be obtained by meeting various conditions. Collect achievements actively to earn rewards such as experience points for increasing your Producer Level. ",
-        " When the number of stars earned through achievements reaches a certain amount, you can obtain Master Achievements. Master Achievements rank up based on the number of stars collected and grant rewards. ",
-        " True End Achievements can be obtained by reaching the True End. Acquiring True End Achievements increases an idol's parameters."
-      ],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-box-gasha-event",
-      "order": 24,
-      "name": "Story Events",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-character-introduction-event",
-      "order": 23,
-      "name": "Kanae Hiwatari Episode 0",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-circle-battle-event",
-      "order": 26,
-      "name": "Regional Tour Events",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-competition",
-      "order": 12,
-      "name": "Link Contest",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-contest",
-      "order": 12,
-      "name": "Contests",
-      "texts": [
-        " You can compete against producers nationwide. In contests, you can use the parameters, skill cards, and P items tied to the memories gained during production. ",
-        " Performance battles are conducted on each stage, and victories are determined by the scores obtained. The producer with the most stage victories wins. ",
-        " Contests have grades. Ranking high allows you to be promoted to a higher grade. Higher grades grant more luxurious rewards. ",
-        " Collect contest medals to exchange them for lavish rewards at the item exchange."
-      ],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-dearness-doost-campaign",
-      "order": 11,
-      "name": "Bond Boost Mission",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-dearness-map",
-      "order": 10,
-      "name": "Bond Map",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-dearness-top",
-      "order": 9,
-      "name": "Bond Menu",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-event_mission",
-      "order": 25,
-      "name": "Event Missions",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-event-mission",
-      "order": 22,
-      "name": "Special Missions",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-gasha",
-      "order": 14,
-      "name": "Gacha",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-grade-mission",
-      "order": 29,
-      "name": "P-Rating ",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-guild",
-      "order": 16,
-      "name": "Circles",
-      "texts": [
-        " In Circles, you can team up and interact with producers nationwide. ",
-        " In Circles, you can request training items from Circle members and receive donated items. Donating items also earns you Friend Coins."
-      ],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-highscore",
-      "order": 24,
-      "name": "Idol Enhancement Month",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-highscorerush",
-      "order": 23,
-      "name": "Idol Enhancement Month",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-home",
-      "order": 1,
-      "name": "Home",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-idol",
-      "order": 2,
-      "name": "Idols",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-lesson",
-      "order": 6,
-      "name": "Lessons/Exams",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-livetour-event",
-      "order": 23,
-      "name": "Story Events",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-loginbonus",
-      "order": 100,
-      "name": "Login Bonus",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-main-story-event",
-      "order": 23,
-      "name": "Hatsuboshi Commu Event",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-memory",
-      "order": 4,
-      "name": "Memories",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-menu",
-      "order": 19,
-      "name": "Menu",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-mission",
-      "order": 15,
-      "name": "Missions",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-panel-mission",
-      "order": 21,
-      "name": "Panel Mission Events",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-photography-prepare-top",
-      "order": 23,
-      "name": "Idol Photo Shoots",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-produce",
-      "order": 5,
-      "name": "Produce",
-      "texts": [
-        " Aim to pass exams and participate in live performances. To participate in lives, you need to pass the midterm and final exams. ",
-        " Idol parameters are crucial for passing exams. Train your parameters to prepare for exams. ",
-        " Each exam has evaluation criteria. Training parameters to match the evaluation criteria makes it easier to pass."
-      ],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-produce_card_skin",
-      "order": 99,
-      "name": "Skill Card Skin",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-producer-ranking",
-      "order": 24,
-      "name": "Producer Ranking",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-refine",
-      "order": 101,
-      "name": "　",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-research-event",
-      "order": 28,
-      "name": "Asari-Sensei's Produce Seminar",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-selectloginbonus",
-      "order": 102,
-      "name": "Choose-your-own login bonus",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-shop",
-      "order": 18,
-      "name": "Shop",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-story",
-      "order": 8,
-      "name": "Commu",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-story-event",
-      "order": 20,
-      "name": "Story Events",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-story-event-guild-mission",
-      "order": 25,
-      "name": "Linked Missions",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-support",
-      "order": 3,
-      "name": "Support Cards",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-tower",
-      "order": 13,
-      "name": "Idol Road",
-      "texts": [],
-      "hiddenHelpList": false
-    },
-    {
-      "id": "help-trail",
-      "order": 30,
-      "name": "Memorable Outfit",
-      "texts": [],
-      "hiddenHelpList": true
-    },
-    {
-      "id": "help-unitstoryevent",
-      "order": 103,
-      "name": "　",
-      "texts": [],
-      "hiddenHelpList": true
-    }
+ "rules": {
+  "primaryKeys": [
+   "id",
+   "order"
   ]
+ },
+ "data": [
+  {
+   "id": "help-achievement",
+   "order": 17,
+   "name": "Pencapaian",
+   "texts": [
+    " Pencapaian bisa diperoleh dengan memenuhi berbagai kondisi. Kumpulkan pencapaian secara aktif untuk mendapatkan hadiah seperti poin pengalaman untuk menaikkan Level Produser. ",
+    " Ketika jumlah bintang yang diperoleh melalui pencapaian mencapai jumlah tertentu, kamu bisa memperoleh Master Achievement. Master Achievement naik peringkat berdasarkan jumlah bintang yang dikumpulkan dan memberikan hadiah. ",
+    "Pencapaian True End bisa diperoleh dengan mencapai True End. Memperoleh Pencapaian True End meningkatkan parameter idol."
+   ],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-box-gasha-event",
+   "order": 24,
+   "name": "Event Cerita",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-character-introduction-event",
+   "order": 23,
+   "name": "Kanae Hiwatari Episode 0",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-circle-battle-event",
+   "order": 26,
+   "name": "Event Tur Regional",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-competition",
+   "order": 12,
+   "name": "Kontes Link",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-contest",
+   "order": 12,
+   "name": "Kontes",
+   "texts": [
+    " Kamu bisa bersaing melawan para produser di seluruh negeri. Dalam kontes, kamu bisa menggunakan parameter, kartu skill, dan P-item yang terhubung ke Memori yang didapat selama produksi. ",
+    " Pertarungan performa dilakukan di setiap stage, dan kemenangan ditentukan oleh skor yang diperoleh. Produser dengan kemenangan stage terbanyak menang. ",
+    " Kontes memiliki grade. Peringkat yang tinggi membuatmu bisa naik ke grade yang lebih tinggi. Grade yang lebih tinggi memberikan hadiah yang lebih mewah. ",
+    "Kumpulkan medali kontes untuk ditukar dengan hadiah mewah di penukaran item."
+   ],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-dearness-doost-campaign",
+   "order": 11,
+   "name": "Misi Peningkat Kedekatan",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-dearness-map",
+   "order": 10,
+   "name": "Peta Kedekatan",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-dearness-top",
+   "order": 9,
+   "name": "Menu Kedekatan",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-event_mission",
+   "order": 25,
+   "name": "Misi Event",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-event-mission",
+   "order": 22,
+   "name": "Misi Spesial",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-gasha",
+   "order": 14,
+   "name": "Gacha",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-grade-mission",
+   "order": 29,
+   "name": "P-Rating ",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-guild",
+   "order": 16,
+   "name": "Circle",
+   "texts": [
+    " Di Circle, kamu bisa bekerja sama dan berinteraksi dengan para produser di seluruh negeri. ",
+    "Di Circle, kamu bisa meminta item latihan dari anggota Circle dan menerima item sumbangan. Menyumbang item juga memberimu Friend Coin."
+   ],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-highscore",
+   "order": 24,
+   "name": "Bulan Peningkatan Idol",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-highscorerush",
+   "order": 23,
+   "name": "Bulan Peningkatan Idol",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-home",
+   "order": 1,
+   "name": "Beranda",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-idol",
+   "order": 2,
+   "name": "Idol",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-lesson",
+   "order": 6,
+   "name": "Latihan/Ujian",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-livetour-event",
+   "order": 23,
+   "name": "Event Cerita",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-loginbonus",
+   "order": 100,
+   "name": "Bonus Login",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-main-story-event",
+   "order": 23,
+   "name": "Event Commu Hatsuboshi",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-memory",
+   "order": 4,
+   "name": "Memori",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-menu",
+   "order": 19,
+   "name": "Menu",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-mission",
+   "order": 15,
+   "name": "Misi",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-panel-mission",
+   "order": 21,
+   "name": "Event Misi Panel",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-photography-prepare-top",
+   "order": 23,
+   "name": "Pemotretan Idol",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-produce",
+   "order": 5,
+   "name": "Produksi",
+   "texts": [
+    " Berusahalah untuk lulus ujian dan tampil di live. Untuk tampil di live, kamu harus lulus ujian tengah dan ujian akhir. ",
+    " Parameter idol sangat penting untuk lulus ujian. Latih parametermu untuk mempersiapkan ujian. ",
+    "Setiap ujian memiliki kriteria penilaian. Melatih parameter sesuai kriteria penilaian akan memudahkanmu lulus."
+   ],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-produce_card_skin",
+   "order": 99,
+   "name": "Skin Kartu Skill",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-producer-ranking",
+   "order": 24,
+   "name": "Peringkat Produser",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-refine",
+   "order": 101,
+   "name": "　",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-research-event",
+   "order": 28,
+   "name": "Seminar Produksi Asari-Sensei",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-selectloginbonus",
+   "order": 102,
+   "name": "Bonus login pilih sendiri",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-shop",
+   "order": 18,
+   "name": "Toko",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-story",
+   "order": 8,
+   "name": "Commu",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-story-event",
+   "order": 20,
+   "name": "Event Cerita",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-story-event-guild-mission",
+   "order": 25,
+   "name": "Misi Tertaut",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-support",
+   "order": 3,
+   "name": "Kartu Support",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-tower",
+   "order": 13,
+   "name": "Idol Road",
+   "texts": [],
+   "hiddenHelpList": false
+  },
+  {
+   "id": "help-trail",
+   "order": 30,
+   "name": "Kostum Berkesan",
+   "texts": [],
+   "hiddenHelpList": true
+  },
+  {
+   "id": "help-unitstoryevent",
+   "order": 103,
+   "name": "　",
+   "texts": [],
+   "hiddenHelpList": true
+  }
+ ]
 }

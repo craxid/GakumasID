@@ -7,11 +7,11 @@
   "data": [
     {
       "page": "StoryEventTop",
-      "name": "Home"
+      "name": "Beranda"
     },
     {
       "page": "TowerTop",
-      "name": "Tower"
+      "name": "Menara"
     }
   ]
 }
