@@ -1,45 +1,45 @@
 {
-  "rules": {
-    "primaryKeys": [
-      "id"
-    ]
-  },
-  "data": [
-    {
-      "id": "photo_background-danceroom-01",
-      "name": "Dance Lesson Room"
-    },
-    {
-      "id": "photo_background-demon",
-      "name": "Studio (Neon-lit district)"
-    },
-    {
-      "id": "photo_background-hotspring-01",
-      "name": "Hatsuboshi Onsen"
-    },
-    {
-      "id": "photo_background-riverbed",
-      "name": "Riverbank"
-    },
-    {
-      "id": "photo_background-rooftop-01",
-      "name": "Building Rooftop"
-    },
-    {
-      "id": "photo_background-seaside",
-      "name": "Studio (Seaside)"
-    },
-    {
-      "id": "photo_background-visualroom-01",
-      "name": "Visual Lesson Room"
-    },
-    {
-      "id": "photo_background-vocalroom-01",
-      "name": "Voice Lesson Room"
-    },
-    {
-      "id": "photo_photobooth-01",
-      "name": "Animate"
-    }
+ "rules": {
+  "primaryKeys": [
+   "id"
   ]
+ },
+ "data": [
+  {
+   "id": "photo_background-danceroom-01",
+   "name": "Ruang Latihan Dance"
+  },
+  {
+   "id": "photo_background-demon",
+   "name": "Studio (Distrik Neon)"
+  },
+  {
+   "id": "photo_background-hotspring-01",
+   "name": "Hatsuboshi Onsen"
+  },
+  {
+   "id": "photo_background-riverbed",
+   "name": "Tepi Sungai"
+  },
+  {
+   "id": "photo_background-rooftop-01",
+   "name": "Atap Gedung"
+  },
+  {
+   "id": "photo_background-seaside",
+   "name": "Studio (Tepi Laut)"
+  },
+  {
+   "id": "photo_background-visualroom-01",
+   "name": "Ruang Latihan Visual"
+  },
+  {
+   "id": "photo_background-vocalroom-01",
+   "name": "Ruang Latihan Voice"
+  },
+  {
+   "id": "photo_photobooth-01",
+   "name": "Animate"
+  }
+ ]
 }

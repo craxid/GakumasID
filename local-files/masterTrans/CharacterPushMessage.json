@@ -12,1274 +12,1274 @@
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "Now then, it’s Produce time!"
+      "message": "Nah, sekarang waktunya Produksi!"
     },
     {
       "characterId": "amao",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Mao Arimura",
-      "message": "Did you get some good rest? I did too, so I’m fully recharged!"
+      "message": "Apakah kamu beristirahat dengan baik? Aku juga, jadi aku pulih sepenuhnya!"
     },
     {
       "characterId": "amao",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "Producer, let’s go claim our Money."
+      "message": "Produser, ayo kita klaim Uang kita."
     },
     {
       "characterId": "amao",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Mao Arimura",
-      "message": "Shall we go collect the Money together? I’ll come with you."
+      "message": "Mau kita pergi mengambil Uang bersama? Aku akan ikut denganmu."
     },
     {
       "characterId": "amao",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "Did you remember your Daily Missions? I’ll do my best too, so how about we tackle them together?"
+      "message": "Apakah kamu ingat Misi Harianmu? Aku juga akan berusaha sebaik mungkin, jadi bagaimana kalau kita kerjakan bersama?"
     },
     {
       "characterId": "amao",
       "type": "PushType_Login",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "I want you to Produce me. So... won’t you come back?"
+      "message": "Aku ingin kamu memproduksiku. Jadi... tidakkah kamu akan kembali?"
     },
     {
       "characterId": "amao",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "You haven’t entered the contest yet today, right? I’d really love for you to see what I can do."
+      "message": "Kamu belum ikut kontes hari ini, kan? Aku sangat ingin kamu melihat apa yang bisa kulakukan."
     },
     {
       "characterId": "amao",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "The Mini Live is over! It was so much fun, did you watch me, Producer?"
+      "message": "Mini Live sudah selesai! Sangat menyenangkan, apakah kamu menontonku, Produser?"
     },
     {
       "characterId": "amao",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Mao Arimura",
-      "message": "Looks like the Mini Live rewards are ready to claim. I’m glad my hard work can be seen in the results."
+      "message": "Sepertinya hadiah Mini Live sudah siap diklaim. Aku senang kerja kerasku bisa terlihat dari hasilnya."
     },
     {
       "characterId": "amao",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Mao Arimura",
-      "message": "I think I managed a Mini Live that’s very ‘me’. Producer, please go claim the rewards."
+      "message": "Kurasa aku berhasil mengadakan Mini Live yang sangat 'aku'. Produser, tolong klaim hadiahnya."
     },
     {
       "characterId": "amao",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Mao Arimura",
-      "message": "Good work on the stream! After you claim the rewards, tell me what you thought."
+      "message": "Kerja bagus untuk stream-nya! Setelah kamu mengklaim hadiahnya, beri tahu aku pendapatmu."
     },
     {
       "characterId": "amao",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Mao Arimura",
-      "message": "Looks like the rewards are ready to claim. I feel like I was able to show my charm through the stream!"
+      "message": "Sepertinya hadiahnya sudah siap diklaim. Aku merasa bisa menunjukkan pesonaku lewat stream!"
     },
     {
       "characterId": "amao",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Mao Arimura",
-      "message": "The streaming job is finished. I had to try out a lot of things, but I think I had fun."
+      "message": "Pekerjaan streaming sudah selesai. Aku harus mencoba banyak hal, tapi kurasa aku bersenang-senang."
     },
     {
       "characterId": "atbm",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "I’m in perfect condition. No matter the lesson, I’ll handle it flawlessly."
+      "message": "Aku dalam kondisi sempurna. Latihan apa pun, aku akan mengatasinya dengan sempurna."
     },
     {
       "characterId": "atbm",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Tsubame Amaya",
-      "message": "Looks like you got plenty of rest. Now, hurry—let’s get to the lesson."
+      "message": "Sepertinya kamu sudah cukup beristirahat. Sekarang, cepat, ayo kita latihan."
     },
     {
       "characterId": "atbm",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "You forgot to collect your Money. I’ll go with you to get it, so come quickly."
+      "message": "Kamu lupa mengambil Uangmu. Aku akan ikut denganmu mengambilnya, jadi cepatlah datang."
     },
     {
       "characterId": "atbm",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Tsubame Amaya",
-      "message": "You’ve accumulated Money. Come collect it soon."
+      "message": "Kamu sudah mengumpulkan Uang. Ayo ambil segera."
     },
     {
       "characterId": "atbm",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "You still have today’s missions left. I’ll help you, so let’s finish them quickly."
+      "message": "Misi hari ini masih tersisa. Aku akan membantumu, jadi ayo kita selesaikan dengan cepat."
     },
     {
       "characterId": "atbm",
       "type": "PushType_Login",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "......Come back soon."
+      "message": "......Segera kembali."
     },
     {
       "characterId": "atbm",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "You haven’t entered today’s contest! There’s no time to relax. Let’s go!"
+      "message": "Kamu belum ikut kontes hari ini! Tidak ada waktu untuk bersantai. Ayo!"
     },
     {
       "characterId": "atbm",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "The mini-live job is done. Check the rewards."
+      "message": "Pekerjaan mini-live sudah selesai. Cek hadiahnya."
     },
     {
       "characterId": "atbm",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Tsubame Amaya",
-      "message": "That mini-live was educational. I want to review it before I forget. You’ll join me, won’t you?"
+      "message": "Mini-live itu sangat mendidik. Aku ingin mengevaluasinya sebelum aku lupa. Kamu akan ikut, kan?"
     },
     {
       "characterId": "atbm",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Tsubame Amaya",
-      "message": "This mini-live had quite the challenge. Later, I want to hear your thoughts."
+      "message": "Mini-live ini cukup menantang. Nanti, aku ingin mendengar pendapatmu."
     },
     {
       "characterId": "atbm",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Tsubame Amaya",
-      "message": "The streaming job is done. Collect the rewards."
+      "message": "Pekerjaan streaming sudah selesai. Ambil hadiahnya."
     },
     {
       "characterId": "atbm",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Tsubame Amaya",
-      "message": "Through the stream, I could truly feel the fans’ voices. ...Heh, I really am supported."
+      "message": "Lewat stream ini, aku benar-benar bisa merasakan suara para penggemar. ...Heh, aku benar-benar didukung."
     },
     {
       "characterId": "atbm",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Tsubame Amaya",
-      "message": "Did you watch today’s stream? I want your thoughts on the content, so come to the review meeting."
+      "message": "Apakah kamu menonton stream hari ini? Aku ingin pendapatmu soal kontennya, jadi datanglah ke rapat evaluasi."
     },
     {
       "characterId": "fktn",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "Producer! I’m, like, totally full of energy now, so I wanna do a lesson～!"
+      "message": "Produser! Aku, kayak, lagi penuh energi banget sekarang, jadi aku mau latihan~!"
     },
     {
       "characterId": "fktn",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Kotone Fujita",
-      "message": "Looks like you're finally feelin' the energy to produce again, huh? Let’s just dive into a lesson already～♪"
+      "message": "Sepertinya kamu akhirnya merasakan energi untuk memproduksi lagi, ya? Ayo langsung mulai latihan~♪"
     },
     {
       "characterId": "fktn",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "If you’re not gonna take that money, Producer... I miiight just take it for myself～♪"
+      "message": "Kalau kamu tidak mau mengambil uang itu, Produser... mungkin aku akan mengambilnya untuk diriku sendiri~♪"
     },
     {
       "characterId": "fktn",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Kotone Fujita",
-      "message": "Sooo much money just sittin’ there... fufufu～♪ C’mon Producer, let’s go grab it～♡"
+      "message": "Uang sebanyak itu hanya berdiam di sana... fufufu~♪ Ayo, Produser, kita ambil~♡"
     },
     {
       "characterId": "fktn",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "Not finishing your daily mission is, like, such a waste! Let’s do it together and knock it out!"
+      "message": "Tidak menyelesaikan Misi harianmu itu, kayak, sayang banget! Ayo kita kerjakan bersama dan selesaikan!"
     },
     {
       "characterId": "fktn",
       "type": "PushType_Login",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "I really believe I can make my dreams come true as long as I’m with you, Producer! So... please come back!"
+      "message": "Aku sangat percaya aku bisa mewujudkan mimpiku selama aku bersamamu, Produser! Jadi... tolong kembalilah!"
     },
     {
       "characterId": "fktn",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "Producer, you haven’t joined today’s contest, riiight～? I'm totally is ready anytime～♪"
+      "message": "Produser, kamu belum ikut kontes hari ini, kaaan~? Aku benar-benar siap kapan saja~♪"
     },
     {
       "characterId": "fktn",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "That mini live was sooo much fun! Getting rewarded just for doing idol stuff is, like, the dream♪"
+      "message": "Mini live itu menyenangkan banget! Mendapat hadiah hanya karena melakukan hal-hal idol, kayak, impian banget♪"
     },
     {
       "characterId": "fktn",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Kotone Fujita",
-      "message": "That live was totally a showcase of super cute Kotone-chan～♪ And getting rewards on top of that? I’m seriously in bliss～♡"
+      "message": "Live itu benar-benar menjadi pameran Kotone-chan yang super imut~♪ Dan mendapatkan hadiah di atas itu? Aku benar-benar bahagia~♡"
     },
     {
       "characterId": "fktn",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Kotone Fujita",
-      "message": "Mini live, total success～♡ Praise me, Producer～ pleaaase!"
+      "message": "Mini live, sukses total~♡ Puji aku, Produser~ kumohon!"
     },
     {
       "characterId": "fktn",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Kotone Fujita",
-      "message": "Aaaand that’s a wrap on the stream! I just broadcasted ultra cute Kotone-chan to the whole world～♡"
+      "message": "Daaaan stream-nya selesai! Aku baru saja menyiarkan Kotone-chan yang super imut ke seluruh dunia～♡"
     },
     {
       "characterId": "fktn",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Kotone Fujita",
-      "message": "The stream went pretty well, huh? Felt like a job well done～♪ Wonder how much reward I’ll be getting～"
+      "message": "Stream berjalan cukup baik, ya? Rasanya seperti pekerjaan yang selesai dengan baik~♪ Penasaran berapa banyak hadiah yang akan kudapat~"
     },
     {
       "characterId": "fktn",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Kotone Fujita",
-      "message": "Just wrapped up the stream all happy and stuff! It really felt like proper idol work～ and I’m feelin’ sooo blessed♡"
+      "message": "Baru saja menyelesaikan stream dengan bahagia! Rasanya benar-benar seperti pekerjaan idol yang sesungguhnya~ dan aku merasa sangat diberkati♡"
     },
     {
       "characterId": "hkne",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "Have you had a chance to rest? After you’ve looked after my lady,  please let me know when you’re ready for a Lesson."
+      "message": "Apakah kamu sempat beristirahat? Setelah kamu mengurus nonaku, tolong beri tahu aku saat kamu siap untuk Latihan."
     },
     {
       "characterId": "hkne",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Kanae Hiwatari",
-      "message": "I’m in perfect health.  It’s about time for a Lesson,  so please let me know when you’re ready."
+      "message": "Aku dalam keadaan sehat sempurna. Sudah waktunya Latihan, jadi tolong beri tahu aku saat kamu siap."
     },
     {
       "characterId": "hkne",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "It seems you can collect some Money.  Let’s go pick it up together."
+      "message": "Sepertinya kamu bisa mengambil sejumlah Uang. Ayo kita ambil bersama."
     },
     {
       "characterId": "hkne",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Kanae Hiwatari",
-      "message": "It looks like you forgot to collect your Money.  Please collect it soon."
+      "message": "Sepertinya kamu lupa mengambil Uangmu. Tolong segera ambil."
     },
     {
       "characterId": "hkne",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "...It seems you haven’t finished today’s Missions.  I recommend taking care of them soon."
+      "message": "...Sepertinya kamu belum menyelesaikan Misi hari ini. Aku sarankan untuk segera mengurusnya."
     },
     {
       "characterId": "hkne",
       "type": "PushType_Login",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "...Um, please come back."
+      "message": "...Um, tolong kembalilah."
     },
     {
       "characterId": "hkne",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "You haven’t entered today’s Contest yet.  Let’s enter soon."
+      "message": "Kamu belum ikut Kontes hari ini. Ayo segera ikut."
     },
     {
       "characterId": "hkne",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "I-I was very nervous,  but I think I managed to make it  a good Mini Live..."
+      "message": "A-Aku sangat gugup, tapi kurasa aku berhasil menjadikannya Mini Live yang bagus..."
     },
     {
       "characterId": "hkne",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Kanae Hiwatari",
-      "message": "The Mini Live is over.  I’d like to review it right away,  so please stay with me."
+      "message": "Mini Live sudah selesai. Aku ingin segera mengevaluasinya, jadi tolong tetaplah bersamaku."
     },
     {
       "characterId": "hkne",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Kanae Hiwatari",
-      "message": "The Mini Live is over,  so please collect your rewards."
+      "message": "Mini Live sudah selesai, jadi tolong ambil hadiahmu."
     },
     {
       "characterId": "hkne",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Kanae Hiwatari",
-      "message": "The stream is over,  so first, please collect your rewards.  After that, let’s review how it went."
+      "message": "Stream sudah selesai, jadi pertama, tolong ambil hadiahmu. Setelah itu, ayo kita evaluasi bagaimana jalannya."
     },
     {
       "characterId": "hkne",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Kanae Hiwatari",
-      "message": "Um...  I was a little unsure about a lot of things,  but streaming was fun."
+      "message": "Um... Aku agak tidak yakin soal banyak hal, tapi streaming itu menyenangkan."
     },
     {
       "characterId": "hkne",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Kanae Hiwatari",
-      "message": "The stream is over.  I hope someday  I can do something like this with you, my lady...!"
+      "message": "Stream sudah selesai. Semoga suatu hari nanti aku bisa melakukan hal seperti ini bersamamu, nonaku...!"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "I slept well. Right now... I feel like I could do a lesson."
+      "message": "Aku tidur nyenyak. Saat ini... aku merasa bisa latihan."
     },
     {
       "characterId": "hmsz",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Misuzu Hataya",
-      "message": "Did you get some good rest? I slept a lot too, so I thought I’d do a little lesson."
+      "message": "Apakah kamu beristirahat dengan baik? Aku juga banyak tidur, jadi kupikir aku akan latihan sedikit."
     },
     {
       "characterId": "hmsz",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "Looks like you’ve saved up some Money. Shall we go collect it?"
+      "message": "Sepertinya kamu sudah menabung sejumlah Uang. Mau kita ambil?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Misuzu Hataya",
-      "message": "Are you taking a nap? You’ve got some Money saved up."
+      "message": "Apakah kamu sedang tidur siang? Kamu punya sejumlah Uang yang tersimpan."
     },
     {
       "characterId": "hmsz",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "It looks like today’s missions are still left. Let’s finish them all and sleep with a clear mind, okay?"
+      "message": "Sepertinya Misi hari ini masih tersisa. Ayo kita selesaikan semuanya lalu tidur dengan pikiran tenang, oke?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_Login",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "That was quite the long nap. Once you’re awake, please come see me. I’ll be waiting... always."
+      "message": "Itu tadi tidur siang yang cukup panjang. Setelah kamu bangun, tolong temui aku. Aku akan menunggu... selalu."
     },
     {
       "characterId": "hmsz",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "You haven’t entered the contest yet today. So, what shall we do?"
+      "message": "Kamu belum ikut kontes hari ini. Jadi, apa yang akan kita lakukan?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "The mini-live is over. Looks like I’ll sleep soundly tonight."
+      "message": "Mini-live sudah selesai. Sepertinya aku akan tidur nyenyak malam ini."
     },
     {
       "characterId": "hmsz",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Misuzu Hataya",
-      "message": "The mini-live just ended. Tell me what you thought later, okay?"
+      "message": "Mini-live baru saja berakhir. Beri tahu aku pendapatmu nanti, oke?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Misuzu Hataya",
-      "message": "That was a good mini-live. From your perspective, Producer, how was it?"
+      "message": "Itu mini-live yang bagus. Dari sudut pandangmu, Produser, bagaimana?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Misuzu Hataya",
-      "message": "Did you watch the stream? Having a relaxing chat isn’t so bad, is it?"
+      "message": "Apakah kamu menonton stream-nya? Mengobrol santai ternyata tidak buruk, kan?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Misuzu Hataya",
-      "message": "The stream’s over. You weren’t slacking off, were you?"
+      "message": "Stream sudah selesai. Kamu tidak bermalas-malasan, kan?"
     },
     {
       "characterId": "hmsz",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Misuzu Hataya",
-      "message": "The stream just ended. Well then, good night."
+      "message": "Stream baru saja berakhir. Kalau begitu, selamat malam."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "Looks like you've recovered. Now, let's start producing, Producer."
+      "message": "Sepertinya kamu sudah pulih. Sekarang, ayo mulai memproduksi, Produser."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Rinami Himesaki",
-      "message": "Did you rest up? If you're feeling better, could you join me for a lesson?"
+      "message": "Apakah kamu sudah beristirahat? Kalau kamu merasa lebih baik, bisakah kamu ikut latihan bersamaku?"
     },
     {
       "characterId": "hrnm",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "Shall we go collect the money together?"
+      "message": "Mau kita pergi mengambil uang bersama?"
     },
     {
       "characterId": "hrnm",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Rinami Himesaki",
-      "message": "Don't forget to collect the money, okay? Make sure you go!"
+      "message": "Jangan lupa mengambil uangnya, oke? Pastikan kamu pergi!"
     },
     {
       "characterId": "hrnm",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "It seems today's mission isn't done yet. Let's quickly take care of it."
+      "message": "Sepertinya Misi hari ini belum selesai. Ayo segera kita bereskan."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_Login",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "I really want to see you soon, Producer. I'll be waiting."
+      "message": "Aku sangat ingin segera bertemu denganmu, Produser. Aku akan menunggu."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "You’re not entering the contest today? Let’s give it a try. Okay? I’ll do my best."
+      "message": "Kamu tidak ikut kontes hari ini? Ayo kita coba. Oke? Aku akan berusaha sebaik mungkin."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "The mini-live is over. Did I manage to act like a proper big sister?"
+      "message": "Mini-live sudah selesai. Apakah aku berhasil bersikap seperti kakak yang baik?"
     },
     {
       "characterId": "hrnm",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Rinami Himesaki",
-      "message": "Now that the work is done, could you collect the rewards for me? Thanks, Producer."
+      "message": "Sekarang pekerjaan sudah selesai, bisakah kamu mengambilkan hadiahnya untukku? Terima kasih, Produser."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Rinami Himesaki",
-      "message": "Mini-lives are so nerve-wracking, ...but they are so much fun!"
+      "message": "Mini-live sangat menegangkan, ...tapi sangat menyenangkan!"
     },
     {
       "characterId": "hrnm",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Rinami Himesaki",
-      "message": "The stream is over. How was it? I'd love to hear your thoughts."
+      "message": "Stream sudah selesai. Bagaimana? Aku ingin mendengar pendapatmu."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Rinami Himesaki",
-      "message": "Good work, Producer. The stream is done, so please handle the rewards."
+      "message": "Kerja bagus, Produser. Stream sudah selesai, jadi tolong urus hadiahnya."
     },
     {
       "characterId": "hrnm",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Rinami Himesaki",
-      "message": "Did you enjoy the stream? Producer, what did you think?"
+      "message": "Apakah kamu menikmati stream-nya? Produser, bagaimana menurutmu?"
     },
     {
       "characterId": "hski",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "Are you feeling recharged yet? I'm all set and ready, of course! Come see me already!"
+      "message": "Apakah kamu sudah merasa segar kembali? Aku sudah siap, tentu saja! Temui aku sekarang!"
     },
     {
       "characterId": "hski",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Saki Hanami",
-      "message": "Producer, are you done with your break? Let's hurry up and start the lessons—I can't wait any longer!"
+      "message": "Produser, apakah istirahatmu sudah selesai? Ayo cepat mulai latihannya, aku sudah tidak sabar lagi!"
     },
     {
       "characterId": "hski",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "Don't forget about the money! Make sure you collect it properly."
+      "message": "Jangan lupa soal uangnya! Pastikan kamu mengambilnya dengan benar."
     },
     {
       "characterId": "hski",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Saki Hanami",
-      "message": "Hey, Producer? Go collect the money already!"
+      "message": "Hei, Produser? Pergi ambil uangnya sekarang!"
     },
     {
       "characterId": "hski",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "Today's mission isn't done yet. Let's finish it quickly."
+      "message": "Misi hari ini belum selesai. Ayo kita selesaikan dengan cepat."
     },
     {
       "characterId": "hski",
       "type": "PushType_Login",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "Producer, I want to aim for the top idol spot with you. Come back soon"
+      "message": "Produser, aku ingin mengincar posisi idol teratas bersamamu. Segera kembali"
     },
     {
       "characterId": "hski",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "You’re not joining the contest today? I’ll give you the best results, you know!"
+      "message": "Kamu tidak ikut kontes hari ini? Aku akan memberikan hasil terbaik, tahu!"
     },
     {
       "characterId": "hski",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "The mini-live went well, didn't it? Haha, we did a great job!"
+      "message": "Mini-live berjalan dengan baik, kan? Haha, kita melakukan pekerjaan yang hebat!"
     },
     {
       "characterId": "hski",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Saki Hanami",
-      "message": "The mini-live is done! Being on stage as an idol is such an incredible feeling—I had so much fun!"
+      "message": "Mini-live sudah selesai! Berada di atas panggung sebagai idol adalah perasaan yang luar biasa, aku sangat bersenang-senang!"
     },
     {
       "characterId": "hski",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Saki Hanami",
-      "message": "Today's live was another great performance! Go ahead, Producer, praise me!"
+      "message": "Live hari ini kembali menjadi penampilan yang hebat! Silakan, Produser, puji aku!"
     },
     {
       "characterId": "hski",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Saki Hanami",
-      "message": "Streaming is so different from lives, but it's so much fun. Let's have a reflection meeting right away!"
+      "message": "Streaming sangat berbeda dari live, tapi sangat menyenangkan. Ayo kita langsung mengadakan rapat evaluasi!"
     },
     {
       "characterId": "hski",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Saki Hanami",
-      "message": "The streaming job is done. I'm sure everyone enjoyed it, so rest easy."
+      "message": "Pekerjaan streaming sudah selesai. Aku yakin semua orang menikmatinya, jadi tenanglah."
     },
     {
       "characterId": "hski",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Saki Hanami",
-      "message": "Work is finished! Hehe～, wasn't it a great stream?"
+      "message": "Pekerjaan selesai! Hehe~, bukankah itu stream yang hebat?"
     },
     {
       "characterId": "hume",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "I'm super full of energy! Producer, please produce me ASAP!"
+      "message": "Aku penuh energi! Produser, tolong segera produksi aku!"
     },
     {
       "characterId": "hume",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Ume Hanami",
-      "message": "Are you feeling better? My sister's special SSD has me all recharged! Let's do a lesson!"
+      "message": "Apakah kamu merasa lebih baik? SSD spesial kakakku membuatku pulih sepenuhnya! Ayo latihan!"
     },
     {
       "characterId": "hume",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "Looks like the money has piled up. We need to collect it quickly!"
+      "message": "Sepertinya uangnya sudah menumpuk. Kita harus segera mengambilnya!"
     },
     {
       "characterId": "hume",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Ume Hanami",
-      "message": "It's about time to collect the money, don't you think?"
+      "message": "Sudah waktunya mengambil uang, bukan?"
     },
     {
       "characterId": "hume",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "Today's mission isn't done yet! Let's finish it together!"
+      "message": "Misi hari ini belum selesai! Ayo kita selesaikan bersama!"
     },
     {
       "characterId": "hume",
       "type": "PushType_Login",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "I need your strength to beat my sister! Please come back!"
+      "message": "Aku butuh kekuatanmu untuk mengalahkan kakakku! Tolong kembalilah!"
     },
     {
       "characterId": "hume",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "I want to enter the contest! I’m gonna go all out and smash through it!"
+      "message": "Aku ingin ikut kontes! Aku akan mengerahkan segalanya dan menembusnya!"
     },
     {
       "characterId": "hume",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "The mini-live is done! I can't wait for the next job!"
+      "message": "Mini-live sudah selesai! Aku tidak sabar untuk pekerjaan berikutnya!"
     },
     {
       "characterId": "hume",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Ume Hanami",
-      "message": "This mini-live was so lively with the audience! It was so much fun!"
+      "message": "Mini-live ini sangat meriah bersama penonton! Sangat menyenangkan!"
     },
     {
       "characterId": "hume",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Ume Hanami",
-      "message": "The mini-live was great! Let's review it together later, okay?"
+      "message": "Mini-live itu hebat! Ayo kita evaluasi bersama nanti, oke?"
     },
     {
       "characterId": "hume",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Ume Hanami",
-      "message": "The streaming job was nerve wracking, but I'm glad it's done! I hope they enjoyed it."
+      "message": "Pekerjaan streaming itu menegangkan, tapi aku senang sudah selesai! Semoga mereka menikmatinya."
     },
     {
       "characterId": "hume",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Ume Hanami",
-      "message": "The job is done! My sister gave me tips for streaming, how did I do?!"
+      "message": "Pekerjaan selesai! Kakakku memberiku tips untuk streaming, bagaimana penampilanku?!"
     },
     {
       "characterId": "hume",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Ume Hanami",
-      "message": "The stream is over! Producer, were you watching? Let me know what to improve!"
+      "message": "Stream sudah selesai! Produser, apakah kamu menonton? Beri tahu aku apa yang harus diperbaiki!"
     },
     {
       "characterId": "jsna",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Sena Juo",
-      "message": "Have you recovered? I'm ready. Let's start the lesson."
+      "message": "Apakah kamu sudah pulih? Aku siap. Ayo mulai latihannya."
     },
     {
       "characterId": "jsna",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Sena Juo",
-      "message": "Break time is over. Would you show me how it's done, senpai?"
+      "message": "Waktu istirahat sudah selesai. Maukah kamu menunjukkan caranya, senpai?"
     },
     {
       "characterId": "jsna",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Sena Juo",
-      "message": "It's time to collect the money. Let's go together."
+      "message": "Sudah waktunya mengambil uang. Ayo pergi bersama."
     },
     {
       "characterId": "jsna",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Sena Juo",
-      "message": "Did you forget to collect the money? Make sure to do it."
+      "message": "Apakah kamu lupa mengambil uangnya? Pastikan kamu melakukannya."
     },
     {
       "characterId": "jsna",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Sena Juo",
-      "message": "Today's mission isn't complete. Shall we do it together?"
+      "message": "Misi hari ini belum selesai. Mau kita kerjakan bersama?"
     },
     {
       "characterId": "jsna",
       "type": "PushType_Login",
       "number": 1,
       "title": "Sena Juo",
-      "message": "There’s still so much I want to learn from you. Come back, please."
+      "message": "Masih banyak hal yang ingin kupelajari darimu. Kembalilah, kumohon."
     },
     {
       "characterId": "jsna",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Sena Juo",
-      "message": "You haven’t joined today’s contest yet. Come on, let’s go."
+      "message": "Kamu belum ikut kontes hari ini. Ayo, berangkat."
     },
     {
       "characterId": "jsna",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Sena Juo",
-      "message": "The mini-live is over. I think I delivered a performance to make everyone proud."
+      "message": "Mini-live sudah selesai. Kurasa aku menampilkan pertunjukan yang membuat semua orang bangga."
     },
     {
       "characterId": "jsna",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Sena Juo",
-      "message": "It was a good mini-live. I'm looking forward to hearing your thoughts."
+      "message": "Itu mini-live yang bagus. Aku menantikan pendapatmu."
     },
     {
       "characterId": "jsna",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Sena Juo",
-      "message": "The mini-live just ended. Could we review it together?"
+      "message": "Mini-live baru saja berakhir. Bisakah kita mengevaluasinya bersama?"
     },
     {
       "characterId": "jsna",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Sena Juo",
-      "message": "The stream is over. It's a precious opportunity to connect with fans."
+      "message": "Stream sudah selesai. Ini kesempatan berharga untuk terhubung dengan para penggemar."
     },
     {
       "characterId": "jsna",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Sena Juo",
-      "message": "The stream is done. If you watched, I'd like to hear your opinion."
+      "message": "Stream sudah selesai. Kalau kamu menonton, aku ingin mendengar pendapatmu."
     },
     {
       "characterId": "jsna",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Sena Juo",
-      "message": "Can you join the post-stream review? I have so much to discuss."
+      "message": "Bisakah kamu ikut evaluasi pasca-stream? Ada banyak hal yang ingin kubahas."
     },
     {
       "characterId": "kcna",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "Sensei, are you feeling better? I'm all full of energy!"
+      "message": "Sensei, apakah kamu merasa lebih baik? Aku penuh energi!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "China Kuramoto",
-      "message": "Sensei, I'm back in full form! I'll do my best to become a wonderful idol!"
+      "message": "Sensei, aku kembali dalam kondisi prima! Aku akan berusaha sebaik mungkin untuk menjadi idol yang hebat!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "Sensei, let's go collect the money!"
+      "message": "Sensei, ayo kita ambil uangnya!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "China Kuramoto",
-      "message": "What wonderful things can we do with money? Let's collect it right away!"
+      "message": "Hal-hal hebat apa yang bisa kita lakukan dengan uang? Ayo kumpulkan sekarang juga!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "There's still a daily mission left! Sensei, did you forget?"
+      "message": "Masih ada Misi harian yang tersisa! Sensei, apakah kamu lupa?"
     },
     {
       "characterId": "kcna",
       "type": "PushType_Login",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "Sensei, please! please come baaaaaaaaack!!"
+      "message": "Sensei, kumohon! kumohon kembaliiii!!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "Sensei, you haven’t joined today’s contest yet. I am absolutely full of motivation. Let us participate!"
+      "message": "Sensei, kamu belum ikut kontes hari ini. Aku benar-benar penuh motivasi. Ayo kita ikut!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "Sensei! The mini-live is done. It was such a fun time!"
+      "message": "Sensei! Mini-live sudah selesai. Itu waktu yang sangat menyenangkan!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "China Kuramoto",
-      "message": "The mini-live was so fun! And I got a reward too!"
+      "message": "Mini-live itu sangat menyenangkan! Dan aku juga mendapat hadiah!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "China Kuramoto",
-      "message": "The mini-live is over. Let's collect the reward!"
+      "message": "Mini-live sudah selesai. Ayo kita ambil hadiahnya!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "China Kuramoto",
-      "message": "The stream is done! I think I did well, what do you think?"
+      "message": "Stream sudah selesai! Kurasa aku berhasil, bagaimana menurutmu?"
     },
     {
       "characterId": "kcna",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "China Kuramoto",
-      "message": "Sensei, the stream is done. Being an idol is so fun!"
+      "message": "Sensei, stream sudah selesai. Menjadi idol itu sangat menyenangkan!"
     },
     {
       "characterId": "kcna",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "China Kuramoto",
-      "message": "The job is done! Did you watch, Sensei?"
+      "message": "Pekerjaan sudah selesai! Apakah kamu menonton, Sensei?"
     },
     {
       "characterId": "kllj",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "...Senpai, could you help me with a lesson? I feel recharged now..."
+      "message": "...Senpai, bisakah kamu membantuku latihan? Aku merasa segar kembali sekarang..."
     },
     {
       "characterId": "kllj",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Lilja Katsuragi",
-      "message": "Senpai, are you feeling better? Please help me with a lesson..."
+      "message": "Senpai, apakah kamu merasa lebih baik? Tolong bantu aku latihan..."
     },
     {
       "characterId": "kllj",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "...Shall we go collect the money?"
+      "message": "...Mau kita pergi mengambil uang?"
     },
     {
       "characterId": "kllj",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Lilja Katsuragi",
-      "message": "I'd like to do a lesson, but... maybe collect the money first..."
+      "message": "Aku ingin latihan, tapi... mungkin ambil uangnya dulu..."
     },
     {
       "characterId": "kllj",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "It seems today's mission isn't done yet..."
+      "message": "Sepertinya Misi hari ini belum selesai..."
     },
     {
       "characterId": "kllj",
       "type": "PushType_Login",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "...Senpai, I'll do my best. So, please come back."
+      "message": "...Senpai, aku akan berusaha sebaik mungkin. Jadi, tolong kembalilah."
     },
     {
       "characterId": "kllj",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "Um... are we not entering the contest today...? I can still keep going!"
+      "message": "Um... apa kita tidak ikut kontes hari ini...? Aku masih bisa terus berjuang!"
     },
     {
       "characterId": "kllj",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "The mini-live is over... I think I did well, in my own way."
+      "message": "Mini-live sudah selesai... Kurasa aku berhasil, dengan caraku sendiri."
     },
     {
       "characterId": "kllj",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Lilja Katsuragi",
-      "message": "...Senpai, the mini-live is done. Could you collect the rewards for me?"
+      "message": "...Senpai, mini-live sudah selesai. Bisakah kamu mengambilkan hadiahnya untukku?"
     },
     {
       "characterId": "kllj",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Lilja Katsuragi",
-      "message": "The mini-live... was nerve-wracking. Please join the review."
+      "message": "Mini-live... itu menegangkan. Tolong ikut evaluasinya."
     },
     {
       "characterId": "kllj",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Lilja Katsuragi",
-      "message": "T-The stream is done... Could you collect the rewards for me?"
+      "message": "S-Stream sudah selesai... Bisakah kamu mengambilkan hadiahnya untukku?"
     },
     {
       "characterId": "kllj",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Lilja Katsuragi",
-      "message": "Ugh... The stream is done, but... was it okay?"
+      "message": "Ugh... Stream-nya selesai, tapi... apakah tadi baik-baik saja?"
     },
     {
       "characterId": "kllj",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Lilja Katsuragi",
-      "message": "The stream job is done. Looks like I can get rewards too."
+      "message": "Pekerjaan stream sudah selesai. Sepertinya aku juga bisa mendapatkan hadiah."
     },
     {
       "characterId": "shro",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "Both Producer and I are recharged. Let's do the lesson."
+      "message": "Baik Produser maupun aku sudah pulih. Ayo kita latihan."
     },
     {
       "characterId": "shro",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Hiro Shinosawa",
-      "message": "I'm back on my feet. So, I’m expecting a tough lesson."
+      "message": "Aku sudah pulih. Jadi, aku menantikan latihan yang berat."
     },
     {
       "characterId": "shro",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "Let's go collect the money."
+      "message": "Ayo pergi mengambil uang."
     },
     {
       "characterId": "shro",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Hiro Shinosawa",
-      "message": "Collecting money counts as training too, right?"
+      "message": "Mengumpulkan uang juga termasuk latihan, kan?"
     },
     {
       "characterId": "shro",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "Producer, you forgot the daily mission. Want to do it together?"
+      "message": "Produser, kamu lupa Misi harian. Mau mengerjakannya bersama?"
     },
     {
       "characterId": "shro",
       "type": "PushType_Login",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "Producer... did you abandon me? So... lonely."
+      "message": "Produser... apakah kamu meninggalkanku? Jadi... kesepian."
     },
     {
       "characterId": "shro",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "We haven’t entered the contest today. With my stamina... I think I’m okay. I can do it."
+      "message": "Kita belum ikut kontes hari ini. Dengan staminaku... kurasa aku baik-baik saja. Aku bisa."
     },
     {
       "characterId": "shro",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "Producer, the mini-live is done. Please collect the rewards."
+      "message": "Produser, mini-live sudah selesai. Tolong ambil hadiahnya."
     },
     {
       "characterId": "shro",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Hiro Shinosawa",
-      "message": "The mini-live... is over... I can't move anymore..."
+      "message": "Mini-live... sudah selesai... Aku sudah tidak bisa bergerak lagi..."
     },
     {
       "characterId": "shro",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Hiro Shinosawa",
-      "message": "I think I moved well... for me. Producer, what do you think?"
+      "message": "Kurasa aku bergerak dengan baik... untukku. Produser, bagaimana menurutmu?"
     },
     {
       "characterId": "shro",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Hiro Shinosawa",
-      "message": "The stream is done. Looks like I can collect rewards."
+      "message": "Stream sudah selesai. Sepertinya aku bisa mengumpulkan hadiah."
     },
     {
       "characterId": "shro",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Hiro Shinosawa",
-      "message": "Streaming job complete. Producer, praise me."
+      "message": "Pekerjaan streaming selesai. Produser, puji aku."
     },
     {
       "characterId": "shro",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Hiro Shinosawa",
-      "message": "The stream... somehow... ended. Please collect the rewards..."
+      "message": "Stream... entah bagaimana... berakhir. Tolong ambil hadiahnya..."
     },
     {
       "characterId": "ssmk",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "Ya wanna do a lesson?? I mean, whatever... but like, how about we go hang out first?"
+      "message": "Mau latihan?? Maksudku, terserah sih... tapi gimana kalau kita jalan-jalan dulu?"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Sumika Shiun",
-      "message": "P-chi, feelin’ totally recharged or what? Yaaas, love that energy!"
+      "message": "P-chi, merasa pulih total atau gimana? Yaaas, suka banget sama energi itu!"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "You didn’t forget about the money, right? Once you grab it, let’s go on a date～♪"
+      "message": "Kamu tidak lupa soal uangnya, kan? Setelah kamu mengambilnya, ayo kita pergi kencan~♪"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Sumika Shiun",
-      "message": "It's like, totally time to pick up your money! C’mon c’mon, hurry uuuup!"
+      "message": "Ini, beneran sudah waktunya mengambil uangmu! Ayo ayo, cepaaaat!"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "Looks like you didn’t finish today’s mission～ Wow, P-chi, slacking off? For real?"
+      "message": "Sepertinya kamu tidak menyelesaikan Misi hari ini~ Wah, P-chi, bermalas-malasan? Serius?"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_Login",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "I was thinkin’... maybe I’ll try being an idol, like, just a little. So come back already, P-chi."
+      "message": "Aku berpikir... mungkin aku akan mencoba menjadi idol, kayak, sedikit saja. Jadi kembalilah, P-chi."
     },
     {
       "characterId": "ssmk",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "P-chi, we haven’t entered the contest today yet, right? Since we’re here, let’s just do it!"
+      "message": "P-chi, kita belum ikut kontes hari ini, kan? Mumpung di sini, ayo kita lakukan saja!"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "Mini live’s all dooone! P-chi, come snag that reward～♪"
+      "message": "Mini live selesai semuanyaaa! P-chi, ayo ambil hadiah itu~♪"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Sumika Shiun",
-      "message": "P-chi, the mini live’s over～ Ugh, I’m soooo tired... Hey, you gonna spoil me a little?"
+      "message": "P-chi, mini live sudah selesai~ Ugh, aku capek banget... Hei, kamu akan memanjakanku sedikit?"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Sumika Shiun",
-      "message": "The mini live was super fun～♪ They said we get paid too, so let’s go play with that, yeah?"
+      "message": "Mini live itu seru banget~♪ Katanya kita juga dibayar, jadi ayo kita mainkan itu, ya?"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Sumika Shiun",
-      "message": "Stream’s over, sooo can you come here for a sec? Pretty please, P-chi～?"
+      "message": "Stream-nya selesai, jadiii bisakah kamu ke sini sebentar? Kumohon, P-chi~?"
     },
     {
       "characterId": "ssmk",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Sumika Shiun",
-      "message": "P-chi, I'm done with the stream～! Even though it’s a stream, it’s still like, actual work, and I’m beat..."
+      "message": "P-chi, aku selesai dengan stream~! Meskipun ini stream, ini tetap, kayak, pekerjaan sungguhan, dan aku capek..."
     },
     {
       "characterId": "ssmk",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Sumika Shiun",
-      "message": "Streaming’s, like, so chill and fun, such an easy job～ Plus we get paid, love iiit♪"
+      "message": "Streaming itu, kayak, santai dan seru banget, kerjaan yang gampang~ Ditambah lagi dibayar, suka banget♪"
     },
     {
       "characterId": "ttmr",
       "type": "PushType_ApFull",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "Break time is over, Producer. Let's start the lesson quickly."
+      "message": "Waktu istirahat sudah selesai, Produser. Ayo cepat mulai latihannya."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_ApFull",
       "number": 2,
       "title": "Temari Tsukimura",
-      "message": "I gave you enough rest, didn’t I? From here on, it's all my time."
+      "message": "Aku sudah memberimu cukup istirahat, kan? Mulai dari sini, ini semua waktuku."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_MoneyFull",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "Go collect the money already."
+      "message": "Pergi ambil uangnya sekarang."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_MoneyFull",
       "number": 2,
       "title": "Temari Tsukimura",
-      "message": "Producer, you forgot to collect the money. Hurry up and do it."
+      "message": "Produser, kamu lupa mengambil uangnya. Cepat lakukan."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_DailyMission",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "There are still daily missions left. I want a lesson too, so let’s finish them."
+      "message": "Misi harian masih tersisa. Aku juga ingin latihan, jadi ayo kita selesaikan."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_Login",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "You promised to produce someone like me... Producer, come back."
+      "message": "Kamu berjanji akan memproduksi seseorang sepertiku... Produser, kembalilah."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_PvpRateRemainingPlayCount",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "You haven’t entered the contest today, right? You’re not going? I’m already prepared, though."
+      "message": "Kamu belum ikut kontes hari ini, kan? Kamu tidak ikut? Padahal aku sudah siap."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "The mini-live was satisfying for me. What do you think, Producer?"
+      "message": "Mini-live itu memuaskan bagiku. Bagaimana menurutmu, Produser?"
     },
     {
       "characterId": "ttmr",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 2,
       "title": "Temari Tsukimura",
-      "message": "Feeling the excitement from the live is so much fun. I want to do it again."
+      "message": "Merasakan kegembiraan dari live itu sangat menyenangkan. Aku ingin melakukannya lagi."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_WorkMiniLiveFinish",
       "number": 3,
       "title": "Temari Tsukimura",
-      "message": "The mini-live is over. I made it the best with my singing."
+      "message": "Mini-live sudah selesai. Aku sudah berusaha sebaik mungkin lewat nyanyianku."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 1,
       "title": "Temari Tsukimura",
-      "message": "The stream is done. Did everyone enjoy it?"
+      "message": "Stream sudah selesai. Apakah semua orang menikmatinya?"
     },
     {
       "characterId": "ttmr",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 2,
       "title": "Temari Tsukimura",
-      "message": "The job’s done. Streaming is hard but rewarding."
+      "message": "Pekerjaan selesai. Streaming itu sulit tapi bermanfaat."
     },
     {
       "characterId": "ttmr",
       "type": "PushType_WorkLiveStreamingFinish",
       "number": 3,
       "title": "Temari Tsukimura",
-      "message": "Producer, did you watch? The stream went well. I’m expecting good rewards!"
+      "message": "Produser, apakah kamu menonton? Stream berjalan dengan baik. Aku menantikan hadiah yang bagus!"
     }
   ]
 }

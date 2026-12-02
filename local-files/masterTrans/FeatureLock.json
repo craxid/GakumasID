@@ -7,81 +7,81 @@
   "data": [
     {
       "tutorialType": "TutorialType_Work",
-      "name": "Job",
-      "description": "Job feature unlocked",
-      "routeDescription": "Check from \"Job\" on the Home screen"
+      "name": "Kerja",
+      "description": "Fitur Kerja terbuka",
+      "routeDescription": "Cek dari \"Kerja\" di layar Home"
     },
     {
       "tutorialType": "TutorialType_PvpRate",
-      "name": "Contest",
-      "description": "Contest feature unlocked",
-      "routeDescription": "Check from \"Contest\""
+      "name": "Kontes",
+      "description": "Fitur Kontes terbuka",
+      "routeDescription": "Cek dari \"Kontes\""
     },
     {
       "tutorialType": "TutorialType_CoinGasha",
-      "name": "Coin Gacha",
-      "description": "Coin Gacha feature unlocked",
-      "routeDescription": "Check from \"Coin Gacha\" in the Shop"
+      "name": "Gacha Koin",
+      "description": "Fitur Gacha Koin terbuka",
+      "routeDescription": "Cek dari \"Gacha Koin\" di Toko"
     },
     {
       "tutorialType": "TutorialType_MoneyReceive",
-      "name": "Activity Funds",
-      "description": "Activity Funds feature unlocked",
-      "routeDescription": "Check from \"Activity Funds\" on the Home screen"
+      "name": "Dana Aktivitas",
+      "description": "Fitur Dana Aktivitas terbuka",
+      "routeDescription": "Cek dari \"Dana Aktivitas\" di layar Home"
     },
     {
       "tutorialType": "TutorialType_IdolCardLevelLimitRankUpdate",
-      "name": "Produce Idol Training",
-      "description": "Produce Idol Training feature unlocked",
-      "routeDescription": "Check from \"P-Idol Development\" under Idol"
+      "name": "Latihan Idol Produksi",
+      "description": "Fitur Latihan Idol Produksi terbuka",
+      "routeDescription": "Cek dari \"Pengembangan P-Idol\" di bawah Idol"
     },
     {
       "tutorialType": "TutorialType_SupportCardLevelUpdate",
-      "name": "Support Card Upgrade",
-      "description": "Support Card Upgrade feature unlocked",
-      "routeDescription": "Check from \"Support Cards\" under Idol"
+      "name": "Peningkatan Kartu Support",
+      "description": "Fitur Peningkatan Kartu Support terbuka",
+      "routeDescription": "Cek dari \"Kartu Support\" di bawah Idol"
     },
     {
       "tutorialType": "TutorialType_DailyExchange",
-      "name": "Daily Exchange Shop",
-      "description": "Daily Exchange Shop feature unlocked",
-      "routeDescription": "Check from \"Daily Exchange Shop\" in the Shop"
+      "name": "Toko Penukaran Harian",
+      "description": "Fitur Toko Penukaran Harian terbuka",
+      "routeDescription": "Cek dari \"Toko Penukaran Harian\" di Toko"
     },
     {
       "tutorialType": "TutorialType_Tower",
-      "name": "The Idol Road",
-      "description": "The Idol Road feature unlocked",
-      "routeDescription": "Check from \"The Idol Road\" under Contest"
+      "name": "Jalan Idol",
+      "description": "Fitur Jalan Idol terbuka",
+      "routeDescription": "Cek dari \"Jalan Idol\" di bawah Kontes"
     },
     {
       "tutorialType": "TutorialType_Guild",
       "name": "Circle",
-      "description": "Circle feature unlocked",
-      "routeDescription": "Check from \"Circle\" in the Menu"
+      "description": "Fitur Circle terbuka",
+      "routeDescription": "Cek dari \"Circle\" di Menu"
     },
     {
       "tutorialType": "TutorialType_DearnessTop",
-      "name": "BondLv Menu",
-      "description": "\"BondLv Menu\" function unlocked",
-      "routeDescription": "You can check this from the Home BondLv"
+      "name": "Menu BondLv",
+      "description": "Fungsi \"Menu BondLv\" terbuka",
+      "routeDescription": "Kamu bisa mengeceknya dari BondLv Home"
     },
     {
       "tutorialType": "TutorialType_GradeMission",
-      "name": "P-Rating\nAchievements",
-      "description": "P-Rating Achievements \nunlocked",
-      "routeDescription": "You can check them from the normal missions menu"
+      "name": "P-Rating\nPencapaian",
+      "description": "Pencapaian P-Rating \nterbuka",
+      "routeDescription": "Kamu bisa mengeceknya dari menu Misi biasa"
     },
     {
       "tutorialType": "TutorialType_ProducerRanking",
-      "name": "Producer Ranking",
-      "description": "[Producer Ranking] unlocked",
-      "routeDescription": "You can check your P-rankings here"
+      "name": "Peringkat Produser",
+      "description": "[Peringkat Produser] terbuka",
+      "routeDescription": "Kamu bisa mengecek P-Ranking kamu di sini"
     },
     {
       "tutorialType": "TutorialType_ProduceCardConvert",
-      "name": "Skill Card Switch",
-      "description": "\"Skill Card Switch\" unlocked",
-      "routeDescription": "Available in produce"
+      "name": "Pergantian Kartu Skill",
+      "description": "\"Pergantian Kartu Skill\" terbuka",
+      "routeDescription": "Tersedia di Produksi"
     },
     {
       "tutorialType": "TutorialType_Refine",

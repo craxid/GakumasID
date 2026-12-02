@@ -1,3653 +1,3653 @@
 {
-  "rules": {
-    "primaryKeys": [
-      "id"
-    ]
-  },
-  "data": [
-    {
-      "id": "badge-producerranking_001-amao_01",
-      "name": "P-Ranking Mao Arimura Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-amao_02",
-      "name": "P-Ranking Mao Arimura Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-amao_03",
-      "name": "P-Ranking Mao Arimura Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-amao_04",
-      "name": "P-Ranking Mao Arimura Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-amao_05",
-      "name": "P-Ranking Mao Arimura Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-amao_06",
-      "name": "P-Ranking Mao Arimura Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-amao_07",
-      "name": "P-Ranking Mao Arimura Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_01",
-      "name": "P-Ranking Tsubame Amaya Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_02",
-      "name": "P-Ranking Tsubame Amaya Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_03",
-      "name": "P-Ranking Tsubame Amaya Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_04",
-      "name": "P-Ranking Tsubame Amaya Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_05",
-      "name": "P-Ranking Tsubame Amaya Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_06",
-      "name": "P-Ranking Tsubame Amaya Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-atbm_07",
-      "name": "P-Ranking Tsubame Amaya Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_01",
-      "name": "P-Ranking Kotone Fujita Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_02",
-      "name": "P-Ranking Kotone Fujita Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_03",
-      "name": "P-Ranking Kotone Fujita Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_04",
-      "name": "P-Ranking Kotone Fujita Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_05",
-      "name": "P-Ranking Kotone Fujita Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_06",
-      "name": "P-Ranking Kotone Fujita Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-fktn_07",
-      "name": "P-Ranking Kotone Fujita Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_01",
-      "name": "P-Ranking Misuzu Hataya Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_02",
-      "name": "P-Ranking Misuzu Hataya Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_03",
-      "name": "P-Ranking Misuzu Hataya Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_04",
-      "name": "P-Ranking Misuzu Hataya Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_05",
-      "name": "P-Ranking Misuzu Hataya Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_06",
-      "name": "P-Ranking Misuzu Hataya Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-hmsz_07",
-      "name": "P-Ranking Misuzu Hataya Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_01",
-      "name": "P-Ranking Rinami Himesaki Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_02",
-      "name": "P-Ranking Rinami Himesaki Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_03",
-      "name": "P-Ranking Rinami Himesaki Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_04",
-      "name": "P-Ranking Rinami Himesaki Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_05",
-      "name": "P-Ranking Rinami Himesaki Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_06",
-      "name": "P-Ranking Rinami Himesaki Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-hrnm_07",
-      "name": "P-Ranking Rinami Himesaki Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-hski_01",
-      "name": "P-Ranking Saki Hanami Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-hski_02",
-      "name": "P-Ranking Saki Hanami Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-hski_03",
-      "name": "P-Ranking Saki Hanami Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-hski_04",
-      "name": "P-Ranking Saki Hanami Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-hski_05",
-      "name": "P-Ranking Saki Hanami Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-hski_06",
-      "name": "P-Ranking Saki Hanami Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-hski_07",
-      "name": "P-Ranking Saki Hanami Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-hume_01",
-      "name": "P-Ranking Ume Hanami Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-hume_02",
-      "name": "P-Ranking Ume Hanami Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-hume_03",
-      "name": "P-Ranking Ume Hanami Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-hume_04",
-      "name": "P-Ranking Ume Hanami Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-hume_05",
-      "name": "P-Ranking Ume Hanami Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-hume_06",
-      "name": "P-Ranking Ume Hanami Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-hume_07",
-      "name": "P-Ranking Ume Hanami Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_01",
-      "name": "P-Ranking Sena Juo Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_02",
-      "name": "P-Ranking Sena Juo Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_03",
-      "name": "P-Ranking Sena Juo Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_04",
-      "name": "P-Ranking Sena Juo Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_05",
-      "name": "P-Ranking Sena Juo Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_06",
-      "name": "P-Ranking Sena Juo Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-jsna_07",
-      "name": "P-Ranking Sena Juo Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_01",
-      "name": "P-Ranking China Kuramoto Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_02",
-      "name": "P-Ranking China Kuramoto Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_03",
-      "name": "P-Ranking China Kuramoto Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_04",
-      "name": "P-Ranking China Kuramoto Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_05",
-      "name": "P-Ranking China Kuramoto Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_06",
-      "name": "P-Ranking China Kuramoto Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-kcna_07",
-      "name": "P-Ranking China Kuramoto Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_01",
-      "name": "P-Ranking Lilja Katsuragi Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_02",
-      "name": "P-Ranking Lilja Katsuragi Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_03",
-      "name": "P-Ranking Lilja Katsuragi Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_04",
-      "name": "P-Ranking Lilja Katsuragi Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_05",
-      "name": "P-Ranking Lilja Katsuragi Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_06",
-      "name": "P-Ranking Lilja Katsuragi Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-kllj_07",
-      "name": "P-Ranking Lilja Katsuragi Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-shro_01",
-      "name": "P-Ranking Hiro Shinosawa Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-shro_02",
-      "name": "P-Ranking Hiro Shinosawa Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-shro_03",
-      "name": "P-Ranking Hiro Shinosawa Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-shro_04",
-      "name": "P-Ranking Hiro Shinosawa Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-shro_05",
-      "name": "P-Ranking Hiro Shinosawa Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-shro_06",
-      "name": "P-Ranking Hiro Shinosawa Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-shro_07",
-      "name": "P-Ranking Hiro Shinosawa Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_01",
-      "name": "P-Ranking Sumika Shiun Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_02",
-      "name": "P-Ranking Sumika Shiun Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_03",
-      "name": "P-Ranking Sumika Shiun Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_04",
-      "name": "P-Ranking Sumika Shiun Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_05",
-      "name": "P-Ranking Sumika Shiun Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_06",
-      "name": "P-Ranking Sumika Shiun Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-ssmk_07",
-      "name": "P-Ranking Sumika Shiun Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_01",
-      "name": "P-Ranking Temari Tsukimura Season 1 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_02",
-      "name": "P-Ranking Temari Tsukimura Season 1 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_03",
-      "name": "P-Ranking Temari Tsukimura Season 1 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_04",
-      "name": "P-Ranking Temari Tsukimura Season 1 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_05",
-      "name": "P-Ranking Temari Tsukimura Season 1 Sirius"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_06",
-      "name": "P-Ranking Temari Tsukimura Season 1 Vega"
-    },
-    {
-      "id": "badge-producerranking_001-ttmr_07",
-      "name": "P-Ranking Temari Tsukimura Season 1 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-amao_01",
-      "name": "P-Ranking Mao Arimura Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-amao_02",
-      "name": "P-Ranking Mao Arimura Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-amao_03",
-      "name": "P-Ranking Mao Arimura Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-amao_04",
-      "name": "P-Ranking Mao Arimura Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-amao_05",
-      "name": "P-Ranking Mao Arimura Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-amao_06",
-      "name": "P-Ranking Mao Arimura Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-amao_07",
-      "name": "P-Ranking Mao Arimura Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_01",
-      "name": "P-Ranking Tsubame Amaya Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_02",
-      "name": "P-Ranking Tsubame Amaya Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_03",
-      "name": "P-Ranking Tsubame Amaya Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_04",
-      "name": "P-Ranking Tsubame Amaya Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_05",
-      "name": "P-Ranking Tsubame Amaya Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_06",
-      "name": "P-Ranking Tsubame Amaya Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-atbm_07",
-      "name": "P-Ranking Tsubame Amaya Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_01",
-      "name": "P-Ranking Kotone Fujita Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_02",
-      "name": "P-Ranking Kotone Fujita Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_03",
-      "name": "P-Ranking Kotone Fujita Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_04",
-      "name": "P-Ranking Kotone Fujita Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_05",
-      "name": "P-Ranking Kotone Fujita Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_06",
-      "name": "P-Ranking Kotone Fujita Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-fktn_07",
-      "name": "P-Ranking Kotone Fujita Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_01",
-      "name": "P-Ranking Misuzu Hataya Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_02",
-      "name": "P-Ranking Misuzu Hataya Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_03",
-      "name": "P-Ranking Misuzu Hataya Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_04",
-      "name": "P-Ranking Misuzu Hataya Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_05",
-      "name": "P-Ranking Misuzu Hataya Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_06",
-      "name": "P-Ranking Misuzu Hataya Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-hmsz_07",
-      "name": "P-Ranking Misuzu Hataya Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_01",
-      "name": "P-Ranking Rinami Himesaki Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_02",
-      "name": "P-Ranking Rinami Himesaki Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_03",
-      "name": "P-Ranking Rinami Himesaki Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_04",
-      "name": "P-Ranking Rinami Himesaki Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_05",
-      "name": "P-Ranking Rinami Himesaki Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_06",
-      "name": "P-Ranking Rinami Himesaki Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-hrnm_07",
-      "name": "P-Ranking Rinami Himesaki Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-hski_01",
-      "name": "P-Ranking Saki Hanami Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-hski_02",
-      "name": "P-Ranking Saki Hanami Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-hski_03",
-      "name": "P-Ranking Saki Hanami Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-hski_04",
-      "name": "P-Ranking Saki Hanami Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-hski_05",
-      "name": "P-Ranking Saki Hanami Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-hski_06",
-      "name": "P-Ranking Saki Hanami Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-hski_07",
-      "name": "P-Ranking Saki Hanami Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-hume_01",
-      "name": "P-Ranking Ume Hanami Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-hume_02",
-      "name": "P-Ranking Ume Hanami Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-hume_03",
-      "name": "P-Ranking Ume Hanami Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-hume_04",
-      "name": "P-Ranking Ume Hanami Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-hume_05",
-      "name": "P-Ranking Ume Hanami Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-hume_06",
-      "name": "P-Ranking Ume Hanami Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-hume_07",
-      "name": "P-Ranking Ume Hanami Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_01",
-      "name": "P-Ranking Sena Juo Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_02",
-      "name": "P-Ranking Sena Juo Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_03",
-      "name": "P-Ranking Sena Juo Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_04",
-      "name": "P-Ranking Sena Juo Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_05",
-      "name": "P-Ranking Sena Juo Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_06",
-      "name": "P-Ranking Sena Juo Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-jsna_07",
-      "name": "P-Ranking Sena Juo Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_01",
-      "name": "P-Ranking China Kuramoto Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_02",
-      "name": "P-Ranking China Kuramoto Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_03",
-      "name": "P-Ranking China Kuramoto Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_04",
-      "name": "P-Ranking China Kuramoto Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_05",
-      "name": "P-Ranking China Kuramoto Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_06",
-      "name": "P-Ranking China Kuramoto Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-kcna_07",
-      "name": "P-Ranking China Kuramoto Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_01",
-      "name": "P-Ranking Lilja Katsuragi Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_02",
-      "name": "P-Ranking Lilja Katsuragi Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_03",
-      "name": "P-Ranking Lilja Katsuragi Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_04",
-      "name": "P-Ranking Lilja Katsuragi Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_05",
-      "name": "P-Ranking Lilja Katsuragi Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_06",
-      "name": "P-Ranking Lilja Katsuragi Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-kllj_07",
-      "name": "P-Ranking Lilja Katsuragi Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-shro_01",
-      "name": "P-Ranking Hiro Shinosawa Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-shro_02",
-      "name": "P-Ranking Hiro Shinosawa Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-shro_03",
-      "name": "P-Ranking Hiro Shinosawa Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-shro_04",
-      "name": "P-Ranking Hiro Shinosawa Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-shro_05",
-      "name": "P-Ranking Hiro Shinosawa Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-shro_06",
-      "name": "P-Ranking Hiro Shinosawa Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-shro_07",
-      "name": "P-Ranking Hiro Shinosawa Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_01",
-      "name": "P-Ranking Sumika Shiun Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_02",
-      "name": "P-Ranking Sumika Shiun Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_03",
-      "name": "P-Ranking Sumika Shiun Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_04",
-      "name": "P-Ranking Sumika Shiun Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_05",
-      "name": "P-Ranking Sumika Shiun Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_06",
-      "name": "P-Ranking Sumika Shiun Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-ssmk_07",
-      "name": "P-Ranking Sumika Shiun Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_01",
-      "name": "P-Ranking Temari Tsukimura Season 2 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_02",
-      "name": "P-Ranking Temari Tsukimura Season 2 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_03",
-      "name": "P-Ranking Temari Tsukimura Season 2 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_04",
-      "name": "P-Ranking Temari Tsukimura Season 2 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_05",
-      "name": "P-Ranking Temari Tsukimura Season 2 Sirius"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_06",
-      "name": "P-Ranking Temari Tsukimura Season 2 Vega"
-    },
-    {
-      "id": "badge-producerranking_002-ttmr_07",
-      "name": "P-Ranking Temari Tsukimura Season 2 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-amao_01",
-      "name": "P-Ranking Mao Arimura Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-amao_02",
-      "name": "P-Ranking Mao Arimura Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-amao_03",
-      "name": "P-Ranking Mao Arimura Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-amao_04",
-      "name": "P-Ranking Mao Arimura Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-amao_05",
-      "name": "P-Ranking Mao Arimura Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-amao_06",
-      "name": "P-Ranking Mao Arimura Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-amao_07",
-      "name": "P-Ranking Mao Arimura Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_01",
-      "name": "P-Ranking Tsubame Amaya Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_02",
-      "name": "P-Ranking Tsubame Amaya Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_03",
-      "name": "P-Ranking Tsubame Amaya Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_04",
-      "name": "P-Ranking Tsubame Amaya Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_05",
-      "name": "P-Ranking Tsubame Amaya Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_06",
-      "name": "P-Ranking Tsubame Amaya Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-atbm_07",
-      "name": "P-Ranking Tsubame Amaya Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_01",
-      "name": "P-Ranking Kotone Fujita Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_02",
-      "name": "P-Ranking Kotone Fujita Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_03",
-      "name": "P-Ranking Kotone Fujita Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_04",
-      "name": "P-Ranking Kotone Fujita Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_05",
-      "name": "P-Ranking Kotone Fujita Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_06",
-      "name": "P-Ranking Kotone Fujita Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-fktn_07",
-      "name": "P-Ranking Kotone Fujita Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_01",
-      "name": "P-Ranking Misuzu Hataya Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_02",
-      "name": "P-Ranking Misuzu Hataya Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_03",
-      "name": "P-Ranking Misuzu Hataya Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_04",
-      "name": "P-Ranking Misuzu Hataya Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_05",
-      "name": "P-Ranking Misuzu Hataya Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_06",
-      "name": "P-Ranking Misuzu Hataya Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-hmsz_07",
-      "name": "P-Ranking Misuzu Hataya Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_01",
-      "name": "P-Ranking Rinami Himesaki Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_02",
-      "name": "P-Ranking Rinami Himesaki Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_03",
-      "name": "P-Ranking Rinami Himesaki Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_04",
-      "name": "P-Ranking Rinami Himesaki Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_05",
-      "name": "P-Ranking Rinami Himesaki Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_06",
-      "name": "P-Ranking Rinami Himesaki Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-hrnm_07",
-      "name": "P-Ranking Rinami Himesaki Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-hski_01",
-      "name": "P-Ranking Saki Hanami Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-hski_02",
-      "name": "P-Ranking Saki Hanami Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-hski_03",
-      "name": "P-Ranking Saki Hanami Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-hski_04",
-      "name": "P-Ranking Saki Hanami Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-hski_05",
-      "name": "P-Ranking Saki Hanami Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-hski_06",
-      "name": "P-Ranking Saki Hanami Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-hski_07",
-      "name": "P-Ranking Saki Hanami Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-hume_01",
-      "name": "P-Ranking Ume Hanami Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-hume_02",
-      "name": "P-Ranking Ume Hanami Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-hume_03",
-      "name": "P-Ranking Ume Hanami Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-hume_04",
-      "name": "P-Ranking Ume Hanami Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-hume_05",
-      "name": "P-Ranking Ume Hanami Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-hume_06",
-      "name": "P-Ranking Ume Hanami Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-hume_07",
-      "name": "P-Ranking Ume Hanami Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_01",
-      "name": "P-Ranking Sena Juo Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_02",
-      "name": "P-Ranking Sena Juo Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_03",
-      "name": "P-Ranking Sena Juo Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_04",
-      "name": "P-Ranking Sena Juo Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_05",
-      "name": "P-Ranking Sena Juo Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_06",
-      "name": "P-Ranking Sena Juo Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-jsna_07",
-      "name": "P-Ranking Sena Juo Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_01",
-      "name": "P-Ranking China Kuramoto Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_02",
-      "name": "P-Ranking China Kuramoto Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_03",
-      "name": "P-Ranking China Kuramoto Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_04",
-      "name": "P-Ranking China Kuramoto Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_05",
-      "name": "P-Ranking China Kuramoto Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_06",
-      "name": "P-Ranking China Kuramoto Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-kcna_07",
-      "name": "P-Ranking China Kuramoto Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_01",
-      "name": "P-Ranking Lilja Katsuragi Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_02",
-      "name": "P-Ranking Lilja Katsuragi Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_03",
-      "name": "P-Ranking Lilja Katsuragi Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_04",
-      "name": "P-Ranking Lilja Katsuragi Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_05",
-      "name": "P-Ranking Lilja Katsuragi Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_06",
-      "name": "P-Ranking Lilja Katsuragi Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-kllj_07",
-      "name": "P-Ranking Lilja Katsuragi Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-shro_01",
-      "name": "P-Ranking Hiro Shinosawa Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-shro_02",
-      "name": "P-Ranking Hiro Shinosawa Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-shro_03",
-      "name": "P-Ranking Hiro Shinosawa Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-shro_04",
-      "name": "P-Ranking Hiro Shinosawa Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-shro_05",
-      "name": "P-Ranking Hiro Shinosawa Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-shro_06",
-      "name": "P-Ranking Hiro Shinosawa Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-shro_07",
-      "name": "P-Ranking Hiro Shinosawa Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_01",
-      "name": "P-Ranking Sumika Shiun Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_02",
-      "name": "P-Ranking Sumika Shiun Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_03",
-      "name": "P-Ranking Sumika Shiun Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_04",
-      "name": "P-Ranking Sumika Shiun Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_05",
-      "name": "P-Ranking Sumika Shiun Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_06",
-      "name": "P-Ranking Sumika Shiun Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-ssmk_07",
-      "name": "P-Ranking Sumika Shiun Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_01",
-      "name": "P-Ranking Temari Tsukimura Season 3 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_02",
-      "name": "P-Ranking Temari Tsukimura Season 3 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_03",
-      "name": "P-Ranking Temari Tsukimura Season 3 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_04",
-      "name": "P-Ranking Temari Tsukimura Season 3 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_05",
-      "name": "P-Ranking Temari Tsukimura Season 3 Sirius"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_06",
-      "name": "P-Ranking Temari Tsukimura Season 3 Vega"
-    },
-    {
-      "id": "badge-producerranking_003-ttmr_07",
-      "name": "P-Ranking Temari Tsukimura Season 3 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-amao_01",
-      "name": "P-Ranking Mao Arimura Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-amao_02",
-      "name": "P-Ranking Mao Arimura Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-amao_03",
-      "name": "P-Ranking Mao Arimura Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-amao_04",
-      "name": "P-Ranking Mao Arimura Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-amao_05",
-      "name": "P-Ranking Mao Arimura Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-amao_06",
-      "name": "P-Ranking Mao Arimura Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-amao_07",
-      "name": "P-Ranking Mao Arimura Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_01",
-      "name": "P-Ranking Tsubame Amaya Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_02",
-      "name": "P-Ranking Tsubame Amaya Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_03",
-      "name": "P-Ranking Tsubame Amaya Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_04",
-      "name": "P-Ranking Tsubame Amaya Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_05",
-      "name": "P-Ranking Tsubame Amaya Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_06",
-      "name": "P-Ranking Tsubame Amaya Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-atbm_07",
-      "name": "P-Ranking Tsubame Amaya Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_01",
-      "name": "P-Ranking Kotone Fujita Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_02",
-      "name": "P-Ranking Kotone Fujita Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_03",
-      "name": "P-Ranking Kotone Fujita Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_04",
-      "name": "P-Ranking Kotone Fujita Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_05",
-      "name": "P-Ranking Kotone Fujita Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_06",
-      "name": "P-Ranking Kotone Fujita Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-fktn_07",
-      "name": "P-Ranking Kotone Fujita Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_01",
-      "name": "P-Ranking Misuzu Hataya Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_02",
-      "name": "P-Ranking Misuzu Hataya Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_03",
-      "name": "P-Ranking Misuzu Hataya Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_04",
-      "name": "P-Ranking Misuzu Hataya Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_05",
-      "name": "P-Ranking Misuzu Hataya Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_06",
-      "name": "P-Ranking Misuzu Hataya Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-hmsz_07",
-      "name": "P-Ranking Misuzu Hataya Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_01",
-      "name": "P-Ranking Rinami Himesaki Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_02",
-      "name": "P-Ranking Rinami Himesaki Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_03",
-      "name": "P-Ranking Rinami Himesaki Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_04",
-      "name": "P-Ranking Rinami Himesaki Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_05",
-      "name": "P-Ranking Rinami Himesaki Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_06",
-      "name": "P-Ranking Rinami Himesaki Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-hrnm_07",
-      "name": "P-Ranking Rinami Himesaki Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-hski_01",
-      "name": "P-Ranking Saki Hanami Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-hski_02",
-      "name": "P-Ranking Saki Hanami Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-hski_03",
-      "name": "P-Ranking Saki Hanami Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-hski_04",
-      "name": "P-Ranking Saki Hanami Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-hski_05",
-      "name": "P-Ranking Saki Hanami Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-hski_06",
-      "name": "P-Ranking Saki Hanami Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-hski_07",
-      "name": "P-Ranking Saki Hanami Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-hume_01",
-      "name": "P-Ranking Ume Hanami Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-hume_02",
-      "name": "P-Ranking Ume Hanami Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-hume_03",
-      "name": "P-Ranking Ume Hanami Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-hume_04",
-      "name": "P-Ranking Ume Hanami Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-hume_05",
-      "name": "P-Ranking Ume Hanami Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-hume_06",
-      "name": "P-Ranking Ume Hanami Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-hume_07",
-      "name": "P-Ranking Ume Hanami Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_01",
-      "name": "P-Ranking Sena Juo Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_02",
-      "name": "P-Ranking Sena Juo Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_03",
-      "name": "P-Ranking Sena Juo Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_04",
-      "name": "P-Ranking Sena Juo Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_05",
-      "name": "P-Ranking Sena Juo Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_06",
-      "name": "P-Ranking Sena Juo Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-jsna_07",
-      "name": "P-Ranking Sena Juo Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_01",
-      "name": "P-Ranking China Kuramoto Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_02",
-      "name": "P-Ranking China Kuramoto Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_03",
-      "name": "P-Ranking China Kuramoto Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_04",
-      "name": "P-Ranking China Kuramoto Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_05",
-      "name": "P-Ranking China Kuramoto Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_06",
-      "name": "P-Ranking China Kuramoto Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-kcna_07",
-      "name": "P-Ranking China Kuramoto Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_01",
-      "name": "P-Ranking Lilja Katsuragi Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_02",
-      "name": "P-Ranking Lilja Katsuragi Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_03",
-      "name": "P-Ranking Lilja Katsuragi Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_04",
-      "name": "P-Ranking Lilja Katsuragi Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_05",
-      "name": "P-Ranking Lilja Katsuragi Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_06",
-      "name": "P-Ranking Lilja Katsuragi Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-kllj_07",
-      "name": "P-Ranking Lilja Katsuragi Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-shro_01",
-      "name": "P-Ranking Hiro Shinosawa Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-shro_02",
-      "name": "P-Ranking Hiro Shinosawa Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-shro_03",
-      "name": "P-Ranking Hiro Shinosawa Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-shro_04",
-      "name": "P-Ranking Hiro Shinosawa Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-shro_05",
-      "name": "P-Ranking Hiro Shinosawa Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-shro_06",
-      "name": "P-Ranking Hiro Shinosawa Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-shro_07",
-      "name": "P-Ranking Hiro Shinosawa Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_01",
-      "name": "P-Ranking Sumika Shiun Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_02",
-      "name": "P-Ranking Sumika Shiun Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_03",
-      "name": "P-Ranking Sumika Shiun Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_04",
-      "name": "P-Ranking Sumika Shiun Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_05",
-      "name": "P-Ranking Sumika Shiun Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_06",
-      "name": "P-Ranking Sumika Shiun Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-ssmk_07",
-      "name": "P-Ranking Sumika Shiun Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_01",
-      "name": "P-Ranking Temari Tsukimura Season 4 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_02",
-      "name": "P-Ranking Temari Tsukimura Season 4 THE STAR (TOP1000)"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_03",
-      "name": "P-Ranking Temari Tsukimura Season 4 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_04",
-      "name": "P-Ranking Temari Tsukimura Season 4 Sirius (TOP5000)"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_05",
-      "name": "P-Ranking Temari Tsukimura Season 4 Sirius"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_06",
-      "name": "P-Ranking Temari Tsukimura Season 4 Vega"
-    },
-    {
-      "id": "badge-producerranking_004-ttmr_07",
-      "name": "P-Ranking Temari Tsukimura Season 4 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-amao_01",
-      "name": "P-Ranking Mao Arimura Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-amao_02",
-      "name": "P-Ranking Mao Arimura Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-amao_03",
-      "name": "P-Ranking Mao Arimura Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-amao_04",
-      "name": "P-Ranking Mao Arimura Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-amao_05",
-      "name": "P-Ranking Mao Arimura Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-amao_06",
-      "name": "P-Ranking Mao Arimura Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-amao_07",
-      "name": "P-Ranking Mao Arimura Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_01",
-      "name": "P-Ranking Tsubame Amayo Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_02",
-      "name": "P-Ranking Tsubame Amayo Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_03",
-      "name": "P-Ranking Tsubame Amayo Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_04",
-      "name": "P-Ranking Tsubame Amayo Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_05",
-      "name": "P-Ranking Tsubame Amayo Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_06",
-      "name": "P-Ranking Tsubame Amayo Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-atbm_07",
-      "name": "P-Ranking Tsubame Amayo Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_01",
-      "name": "P-Ranking Kotone Fujita Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_02",
-      "name": "P-Ranking Kotone Fujita Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_03",
-      "name": "P-Ranking Kotone Fujita Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_04",
-      "name": "P-Ranking Kotone Fujita Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_05",
-      "name": "P-Ranking Kotone Fujita Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_06",
-      "name": "P-Ranking Kotone Fujita Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-fktn_07",
-      "name": "P-Ranking Kotone Fujita Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_01",
-      "name": "P-Ranking Kanae Himawatari Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_02",
-      "name": "P-Ranking Kanae Himawatari Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_03",
-      "name": "P-Ranking Kanae Himawatari Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_04",
-      "name": "P-Ranking Kanae Himawatari Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_05",
-      "name": "P-Ranking Kanae Himawatari Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_06",
-      "name": "P-Ranking Kanae Himawatari Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-hkne_07",
-      "name": "P-Ranking Kanae Himawatari Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_01",
-      "name": "P-Ranking Misuzu Hataya Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_02",
-      "name": "P-Ranking Misuzu Hataya Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_03",
-      "name": "P-Ranking Misuzu Hataya Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_04",
-      "name": "P-Ranking Misuzu Hataya Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_05",
-      "name": "P-Ranking Misuzu Hataya Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_06",
-      "name": "P-Ranking Misuzu Hataya Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-hmsz_07",
-      "name": "P-Ranking Misuzu Hataya Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_01",
-      "name": "P-Ranking Rinami Himesaki Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_02",
-      "name": "P-Ranking Rinami Himesaki Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_03",
-      "name": "P-Ranking Rinami Himesaki Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_04",
-      "name": "P-Ranking Rinami Himesaki Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_05",
-      "name": "P-Ranking Rinami Himesaki Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_06",
-      "name": "P-Ranking Rinami Himesaki Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-hrnm_07",
-      "name": "P-Ranking Rinami Himesaki Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-hski_01",
-      "name": "P-Ranking Saki Hanami Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-hski_02",
-      "name": "P-Ranking Saki Hanami Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hski_03",
-      "name": "P-Ranking Saki Hanami Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-hski_04",
-      "name": "P-Ranking Saki Hanami Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hski_05",
-      "name": "P-Ranking Saki Hanami Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-hski_06",
-      "name": "P-Ranking Saki Hanami Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-hski_07",
-      "name": "P-Ranking Saki Hanami Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-hume_01",
-      "name": "P-Ranking Ume Hanami Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-hume_02",
-      "name": "P-Ranking Ume Hanami Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hume_03",
-      "name": "P-Ranking Ume Hanami Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-hume_04",
-      "name": "P-Ranking Ume Hanami Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-hume_05",
-      "name": "P-Ranking Ume Hanami Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-hume_06",
-      "name": "P-Ranking Ume Hanami Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-hume_07",
-      "name": "P-Ranking Ume Hanami Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_01",
-      "name": "P-Ranking Sena Juo Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_02",
-      "name": "P-Ranking Sena Juo Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_03",
-      "name": "P-Ranking Sena Juo Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_04",
-      "name": "P-Ranking Sena Juo Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_05",
-      "name": "P-Ranking Sena Juo Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_06",
-      "name": "P-Ranking Sena Juo Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-jsna_07",
-      "name": "P-Ranking Sena Juo Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_01",
-      "name": "P-Ranking China Kuramoto Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_02",
-      "name": "P-Ranking China Kuramoto Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_03",
-      "name": "P-Ranking China Kuramoto Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_04",
-      "name": "P-Ranking China Kuramoto Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_05",
-      "name": "P-Ranking China Kuramoto Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_06",
-      "name": "P-Ranking China Kuramoto Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-kcna_07",
-      "name": "P-Ranking China Kuramoto Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_01",
-      "name": "P-Ranking Lilja Katsuragi Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_02",
-      "name": "P-Ranking Lilja Katsuragi Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_03",
-      "name": "P-Ranking Lilja Katsuragi Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_04",
-      "name": "P-Ranking Lilja Katsuragi Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_05",
-      "name": "P-Ranking Lilja Katsuragi Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_06",
-      "name": "P-Ranking Lilja Katsuragi Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-kllj_07",
-      "name": "P-Ranking Lilja Katsuragi Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-shro_01",
-      "name": "P-Ranking Hiro Shinozawa Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-shro_02",
-      "name": "P-Ranking Hiro Shinozawa Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-shro_03",
-      "name": "P-Ranking Hiro Shinozawa Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-shro_04",
-      "name": "P-Ranking Hiro Shinozawa Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-shro_05",
-      "name": "P-Ranking Hiro Shinozawa Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-shro_06",
-      "name": "P-Ranking Hiro Shinozawa Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-shro_07",
-      "name": "P-Ranking Hiro Shinozawa Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_01",
-      "name": "P-Ranking Sumika Shiun Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_02",
-      "name": "P-Ranking Sumika Shiun Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_03",
-      "name": "P-Ranking Sumika Shiun Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_04",
-      "name": "P-Ranking Sumika Shiun Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_05",
-      "name": "P-Ranking Sumika Shiun Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_06",
-      "name": "P-Ranking Sumika Shiun Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-ssmk_07",
-      "name": "P-Ranking Sumika Shiun Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_01",
-      "name": "P-Ranking Temari Tsukimura Season 5 THE STAR (Top 100)"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_02",
-      "name": "P-Ranking Temari Tsukimura Season 5 THE STAR (Top 1,000)"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_03",
-      "name": "P-Ranking Temari Tsukimura Season 5 THE STAR"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_04",
-      "name": "P-Ranking Temari Tsukimura Season 5 Sirius (Top 5,000)"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_05",
-      "name": "P-Ranking Temari Tsukimura Season 5 Sirius"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_06",
-      "name": "P-Ranking Temari Tsukimura Season 5 Vega"
-    },
-    {
-      "id": "badge-producerranking_005-ttmr_07",
-      "name": "P-Ranking Temari Tsukimura Season 5 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-amao-01",
-      "name": "P-Ranking Mao Arimura Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-amao-02",
-      "name": "P-Ranking Mao Arimura Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-amao-03",
-      "name": "P-Ranking Mao Arimura Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-amao-04",
-      "name": "P-Ranking Mao Arimura Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-amao-05",
-      "name": "P-Ranking Mao Arimura Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-fktn-01",
-      "name": "P-Ranking Kotone Fujita Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-fktn-02",
-      "name": "P-Ranking Kotone Fujita Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-fktn-03",
-      "name": "P-Ranking Kotone Fujita Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-fktn-04",
-      "name": "P-Ranking Kotone Fujita Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-fktn-05",
-      "name": "P-Ranking Kotone Fujita Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-hmsz-01",
-      "name": "P-Ranking Misuzu Hataya Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-hmsz-02",
-      "name": "P-Ranking Misuzu Hataya Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-hmsz-03",
-      "name": "P-Ranking Misuzu Hataya Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-hmsz-04",
-      "name": "P-Ranking Misuzu Hataya Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-hmsz-05",
-      "name": "P-Ranking Misuzu Hataya Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-hrnm-01",
-      "name": "P-Ranking Rinami Himesaki Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-hrnm-02",
-      "name": "P-Ranking Rinami Himesaki Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-hrnm-03",
-      "name": "P-Ranking Rinami Himesaki Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-hrnm-04",
-      "name": "P-Ranking Rinami Himesaki Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-hrnm-05",
-      "name": "P-Ranking Rinami Himesaki Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-hski-01",
-      "name": "P-Ranking Saki Hanami Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-hski-02",
-      "name": "P-Ranking Saki Hanami Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-hski-03",
-      "name": "P-Ranking Saki Hanami Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-hski-04",
-      "name": "P-Ranking Saki Hanami Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-hski-05",
-      "name": "P-Ranking Saki Hanami Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-hume-01",
-      "name": "P-Ranking Ume Hanami Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-hume-02",
-      "name": "P-Ranking Ume Hanami Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-hume-03",
-      "name": "P-Ranking Ume Hanami Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-hume-04",
-      "name": "P-Ranking Ume Hanami Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-hume-05",
-      "name": "P-Ranking Ume Hanami Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-jsna-01",
-      "name": "P-Ranking Sena Juo Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-jsna-02",
-      "name": "P-Ranking Sena Juo Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-jsna-03",
-      "name": "P-Ranking Sena Juo Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-jsna-04",
-      "name": "P-Ranking Sena Juo Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-jsna-05",
-      "name": "P-Ranking Sena Juo Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-kcna-01",
-      "name": "P-Ranking China Kuramoto Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-kcna-02",
-      "name": "P-Ranking China Kuramoto Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-kcna-03",
-      "name": "P-Ranking China Kuramoto Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-kcna-04",
-      "name": "P-Ranking China Kuramoto Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-kcna-05",
-      "name": "P-Ranking China Kuramoto Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-kllj-01",
-      "name": "P-Ranking Lilja Katsuragi Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-kllj-02",
-      "name": "P-Ranking Lilja Katsuragi Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-kllj-03",
-      "name": "P-Ranking Lilja Katsuragi Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-kllj-04",
-      "name": "P-Ranking Lilja Katsuragi Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-kllj-05",
-      "name": "P-Ranking Lilja Katsuragi Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-shro-01",
-      "name": "P-Ranking Hiro Shinosawa Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-shro-02",
-      "name": "P-Ranking Hiro Shinosawa Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-shro-03",
-      "name": "P-Ranking Hiro Shinosawa Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-shro-04",
-      "name": "P-Ranking Hiro Shinosawa Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-shro-05",
-      "name": "P-Ranking Hiro Shinosawa Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-ssmk-01",
-      "name": "P-Ranking Sumika Shiun Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-ssmk-02",
-      "name": "P-Ranking Sumika Shiun Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-ssmk-03",
-      "name": "P-Ranking Sumika Shiun Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-ssmk-04",
-      "name": "P-Ranking Sumika Shiun Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-ssmk-05",
-      "name": "P-Ranking Sumika Shiun Season 0 Altair"
-    },
-    {
-      "id": "badge-producerranking-000-ttmr-01",
-      "name": "P-Ranking Temari Tsukimura Season 0 THE STAR (TOP100)"
-    },
-    {
-      "id": "badge-producerranking-000-ttmr-02",
-      "name": "P-Ranking Temari Tsukimura Season 0 THE STAR"
-    },
-    {
-      "id": "badge-producerranking-000-ttmr-03",
-      "name": "P-Ranking Temari Tsukimura Season 0 Sirius"
-    },
-    {
-      "id": "badge-producerranking-000-ttmr-04",
-      "name": "P-Ranking Temari Tsukimura Season 0 Vega"
-    },
-    {
-      "id": "badge-producerranking-000-ttmr-05",
-      "name": "P-Ranking Temari Tsukimura Season 0 Altair"
-    },
-    {
-      "id": "common-aprilfool2026-001",
-      "name": "Asari-sensei’s Charm"
-    },
-    {
-      "id": "competition-pre-001",
-      "name": "Link Contest Pre-Season [Participation]"
-    },
-    {
-      "id": "competition-pre-002",
-      "name": "Link Contest Pre-Season [Bronze]"
-    },
-    {
-      "id": "competition-pre-003",
-      "name": "Link Contest Pre-Season [Silver]"
-    },
-    {
-      "id": "competition-pre-004",
-      "name": "Link Contest Pre-Season [Gold]"
-    },
-    {
-      "id": "competition-pre-005",
-      "name": "Link Contest Pre-Season [Rainbow]"
-    },
-    {
-      "id": "costume-amao-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-amao-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-fktn-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-fktn-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-amao-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-fktn-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-fktn-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-hrnm-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-hrnm-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-hski-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-hski-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-hume-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-hume-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-kcna-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-kllj-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-shro-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-ssmk-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-ttmr-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-head-ttmr-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-hrnm-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-hrnm-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-hski-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-hski-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-hume-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-hume-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-kcna-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-kcna-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-kllj-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-kllj-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-shro-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-shro-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-ssmk-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-ssmk-schl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-ttmr-casl-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "costume-ttmr-cstm-0000",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "general_meishi_illust_hatsuboshi-logo",
-      "name": ""
-    },
-    {
-      "id": "highscore-amao-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-amao-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-amao-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-fktn-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-fktn-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-fktn-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-hrnm-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-hrnm-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-hrnm-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-hski-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-hski-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-hski-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-hume-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-hume-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-hume-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-jsna-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-jsna-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-jsna-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-kcna-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-kcna-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-kcna-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-kllj-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-kllj-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-kllj-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-rush-amao-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-amao-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Gold]"
-    },
-    {
-      "id": "highscore-rush-amao-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Silver]"
-    },
-    {
-      "id": "highscore-rush-amao-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Bronze]"
-    },
-    {
-      "id": "highscore-rush-amao-002-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-amao-002-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Gold]"
-    },
-    {
-      "id": "highscore-rush-amao-002-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Silver]"
-    },
-    {
-      "id": "highscore-rush-amao-002-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Mao Arimura [Bronze]"
-    },
-    {
-      "id": "highscore-rush-atbm-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Tsubame Amaya [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-atbm-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Tsubame Amaya [Gold]"
-    },
-    {
-      "id": "highscore-rush-atbm-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Tsubame Amaya [Silver]"
-    },
-    {
-      "id": "highscore-rush-atbm-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Tsubame Amaya [Bronze]"
-    },
-    {
-      "id": "highscore-rush-fktn-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-fktn-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Gold]"
-    },
-    {
-      "id": "highscore-rush-fktn-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Silver]"
-    },
-    {
-      "id": "highscore-rush-fktn-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Bronze]"
-    },
-    {
-      "id": "highscore-rush-hmsz-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-hmsz-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Gold]"
-    },
-    {
-      "id": "highscore-rush-hmsz-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Silver]"
-    },
-    {
-      "id": "highscore-rush-hmsz-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Kotone Fujita [Bronze]"
-    },
-    {
-      "id": "highscore-rush-hrnm-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-hrnm-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Gold]"
-    },
-    {
-      "id": "highscore-rush-hrnm-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Silver]"
-    },
-    {
-      "id": "highscore-rush-hrnm-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Bronze]"
-    },
-    {
-      "id": "highscore-rush-hrnm-002-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-hrnm-002-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Gold]"
-    },
-    {
-      "id": "highscore-rush-hrnm-002-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Silver]"
-    },
-    {
-      "id": "highscore-rush-hrnm-002-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Rinami Himesaki [Bronze]"
-    },
-    {
-      "id": "highscore-rush-hski-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Saki Hanami [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-hski-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Saki Hanami [Gold]"
-    },
-    {
-      "id": "highscore-rush-hski-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Saki Hanami [Silver]"
-    },
-    {
-      "id": "highscore-rush-hski-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Saki Hanami [Bronze]"
-    },
-    {
-      "id": "highscore-rush-hume-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Ume Hanami [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-hume-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Ume Hanami [Gold]"
-    },
-    {
-      "id": "highscore-rush-hume-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Ume Hanami [Silver]"
-    },
-    {
-      "id": "highscore-rush-hume-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Ume Hanami [Bronze]"
-    },
-    {
-      "id": "highscore-rush-jsna-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-jsna-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Gold]"
-    },
-    {
-      "id": "highscore-rush-jsna-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Silver]"
-    },
-    {
-      "id": "highscore-rush-jsna-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Bronze]"
-    },
-    {
-      "id": "highscore-rush-jsna-002-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-jsna-002-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Gold]"
-    },
-    {
-      "id": "highscore-rush-jsna-002-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Silver]"
-    },
-    {
-      "id": "highscore-rush-jsna-002-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sena Juo [Bronze]"
-    },
-    {
-      "id": "highscore-rush-kcna-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ China Kuramoto [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-kcna-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ China Kuramoto [Gold]"
-    },
-    {
-      "id": "highscore-rush-kcna-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ China Kuramoto [Silver]"
-    },
-    {
-      "id": "highscore-rush-kcna-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ China Kuramoto [Bronze]"
-    },
-    {
-      "id": "highscore-rush-kllj-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Lilja Katsuragi [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-kllj-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Lilja Katsuragi [Gold]"
-    },
-    {
-      "id": "highscore-rush-kllj-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Lilja Katsuragi [Silver]"
-    },
-    {
-      "id": "highscore-rush-kllj-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Lilja Katsuragi [Bronze]"
-    },
-    {
-      "id": "highscore-rush-shro-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Hiro Shinosawa [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-shro-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Hiro Shinosawa [Gold]"
-    },
-    {
-      "id": "highscore-rush-shro-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Hiro Shinosawa [Silver]"
-    },
-    {
-      "id": "highscore-rush-shro-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Hiro Shinosawa [Bronze]"
-    },
-    {
-      "id": "highscore-rush-ssmk-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sumika Shiun [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-ssmk-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sumika Shiun [Gold]"
-    },
-    {
-      "id": "highscore-rush-ssmk-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sumika Shiun [Silver]"
-    },
-    {
-      "id": "highscore-rush-ssmk-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Sumika Shiun [Bronze]"
-    },
-    {
-      "id": "highscore-rush-ttmr-001-ranking-001",
-      "name": "Enhancement Month～Twinkling of the Stars～ Temari Tsukimura [Rainbow]"
-    },
-    {
-      "id": "highscore-rush-ttmr-001-ranking-002",
-      "name": "Enhancement Month～Twinkling of the Stars～ Temari Tsukimura [Gold]"
-    },
-    {
-      "id": "highscore-rush-ttmr-001-ranking-003",
-      "name": "Enhancement Month～Twinkling of the Stars～ Temari Tsukimura [Silver]"
-    },
-    {
-      "id": "highscore-rush-ttmr-001-ranking-004",
-      "name": "Enhancement Month～Twinkling of the Stars～ Temari Tsukimura [Bronze]"
-    },
-    {
-      "id": "highscore-shro-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-shro-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-shro-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-ssmk-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-ssmk-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-ssmk-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscore-ttmr-01",
-      "name": "Upgrade Month [Gold]"
-    },
-    {
-      "id": "highscore-ttmr-02",
-      "name": "Upgrade Month [Silver]"
-    },
-    {
-      "id": "highscore-ttmr-03",
-      "name": "Upgrade Month [Bronze]"
-    },
-    {
-      "id": "highscorerush-pre-01",
-      "name": "Enhancement Month - Revised [Gold]"
-    },
-    {
-      "id": "highscorerush-pre-02",
-      "name": "Enhancement Month - Revised [Silver]"
-    },
-    {
-      "id": "highscorerush-pre-03",
-      "name": "Enhancement Month - Revised [Bronze]"
-    },
-    {
-      "id": "idol-amao-01",
-      "name": "Mao Arimura"
-    },
-    {
-      "id": "idol-atbm-01",
-      "name": "Tsubame Amaya"
-    },
-    {
-      "id": "idol-fktn-01",
-      "name": "Kotone Fujita"
-    },
-    {
-      "id": "idol-hkne-01",
-      "name": "Kanae Himawatari"
-    },
-    {
-      "id": "idol-hmsz-01",
-      "name": "Misuzu Hataya"
-    },
-    {
-      "id": "idol-hrnm-01",
-      "name": "Rinami Himesaki"
-    },
-    {
-      "id": "idol-hski-01",
-      "name": "Saki Hanami"
-    },
-    {
-      "id": "idol-hume-01",
-      "name": "Ume Hanami"
-    },
-    {
-      "id": "idol-jsna-01",
-      "name": "Sena Juo"
-    },
-    {
-      "id": "idol-kcna-01",
-      "name": "China Kuramoto"
-    },
-    {
-      "id": "idol-kllj-01",
-      "name": "Lilja Katsuragi"
-    },
-    {
-      "id": "idol-shro-01",
-      "name": "Hiro Shinosawa"
-    },
-    {
-      "id": "idol-ssmk-01",
-      "name": "Sumika Shiun"
-    },
-    {
-      "id": "idol-ttmr-01",
-      "name": "Temari Tsukimura"
-    },
-    {
-      "id": "idolroad-logo-001",
-      "name": "Business Card Part \"The Idol Road\""
-    },
-    {
-      "id": "kcna-birthday-stream-logo-001",
-      "name": "China Kuramoto's Birthday 2026"
-    },
-    {
-      "id": "kllj-birthday-stream-logo-001",
-      "name": "Lilja Katsuragi's Birthday 2026"
-    },
-    {
-      "id": "music-logo-all-live-01",
-      "name": "Business card parts \"MOIW2025 Commemoration\""
-    },
-    {
-      "id": "music-logo-all-live-02",
-      "name": "Business Card Part \"The 2nd Period H.I.F Selection Exam Celebration\""
-    },
-    {
-      "id": "music-logo-amao-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-first-live-05",
-      "name": "Business Card Part \"The 1st Period live\""
-    },
-    {
-      "id": "music-logo-first-live-06",
-      "name": "Business Card Part \"The 1st Period live\""
-    },
-    {
-      "id": "music-logo-fktn-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-hmsz-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-hrnm-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-hski-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-hume-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-jsna-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-kcna-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-kllj-002",
-      "name": ""
-    },
-    {
-      "id": "music-logo-shro-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-ssmk-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-ttmr-003",
-      "name": ""
-    },
-    {
-      "id": "music-logo-ttmr-005",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0001",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0002",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0003",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0004",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0005",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0006",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0007",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0008",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0009",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0010",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0011",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0012",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0013",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0014",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0015",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0016",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0017",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0018",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0019",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0020",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0021",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0022",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0023",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0024",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0025",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0026",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0027",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0028",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0029",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0030",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0031",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0032",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0033",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0034",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0035",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0036",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0037",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0038",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0039",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0040",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0041",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0042",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0043",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0044",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0045",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0046",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0047",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0048",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0049",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0050",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0051",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0052",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0053",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0054",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0055",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0056",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0057",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0058",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0059",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0060",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0061",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0062",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0063",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0064",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0065",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0066",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0067",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0068",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0069",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0070",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0071",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0072",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0073",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0074",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0075",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0076",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0077",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0078",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0079",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0080",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0081",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0082",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0083",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0084",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0085",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0086",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0087",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0088",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0089",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0090",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0091",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0092",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0093",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0094",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0095",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0096",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0097",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0098",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0099",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0100",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0101",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0102",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0103",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0104",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0105",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0106",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0107",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0108",
-      "name": ""
-    },
-    {
-      "id": "pict-icon-0109",
-      "name": ""
-    },
-    {
-      "id": "pr-contest-01",
-      "name": "Hatsuboshi Cultural Fes Exhibition Contest Illustration Division"
-    },
-    {
-      "id": "pr-contest-02",
-      "name": "Hatsuboshi Cultural Fes Exhibition Contest Photography Division"
-    },
-    {
-      "id": "pr-contest-03",
-      "name": "Hatsuboshi Cultural Fes Exhibition Contest Poem Division"
-    },
-    {
-      "id": "sd-amao-01",
-      "name": "Mao Arimura"
-    },
-    {
-      "id": "sd-amao-02",
-      "name": "Business Card Part\nMao Arimura (Maid Outfit)"
-    },
-    {
-      "id": "sd-atbm-01",
-      "name": "Tsubame Amaya"
-    },
-    {
-      "id": "sd-atbm-02",
-      "name": "Business Card Part\nTsubame Amaya (Maid Outfit)"
-    },
-    {
-      "id": "sd-fktn-01",
-      "name": "Kotone Fujita"
-    },
-    {
-      "id": "sd-fktn-02",
-      "name": "Business Card Part\nKotone Fujita (Maid Outfit)"
-    },
-    {
-      "id": "sd-hkne-01",
-      "name": "Kanae Himawatari"
-    },
-    {
-      "id": "sd-hmsz-01",
-      "name": "Misuzu Hataya"
-    },
-    {
-      "id": "sd-hmsz-02",
-      "name": "Misuzu Hataya①"
-    },
-    {
-      "id": "sd-hmsz-03",
-      "name": "Misuzu Hataya②"
-    },
-    {
-      "id": "sd-hmsz-04",
-      "name": "Misuzu Hataya③"
-    },
-    {
-      "id": "sd-hmsz-05",
-      "name": "Misuzu Hataya④"
-    },
-    {
-      "id": "sd-hmsz-06",
-      "name": "Misuzu Hataya⑤"
-    },
-    {
-      "id": "sd-hmsz-07",
-      "name": "Misuzu Hataya⑥"
-    },
-    {
-      "id": "sd-hmsz-08",
-      "name": "Misuzu Hataya⑦"
-    },
-    {
-      "id": "sd-hmsz-09",
-      "name": "Business Card Part\nMisuzu Hataya (Maid Outfit)"
-    },
-    {
-      "id": "sd-hrnm-01",
-      "name": "Rinami Himesaki"
-    },
-    {
-      "id": "sd-hrnm-02",
-      "name": "Business Card Part\nRinami Himesaki (Maid Outfit)"
-    },
-    {
-      "id": "sd-hski-01",
-      "name": "Saki Hanami"
-    },
-    {
-      "id": "sd-hski-02",
-      "name": "Business Card Part\nSaki Hanami (Maid Outfit)"
-    },
-    {
-      "id": "sd-hume-01",
-      "name": "Ume Hanami"
-    },
-    {
-      "id": "sd-hume-02",
-      "name": "Business Card Part\nUme Hanami (Maid Outfit)"
-    },
-    {
-      "id": "sd-jsna-01",
-      "name": "Sena Juo"
-    },
-    {
-      "id": "sd-jsna-02",
-      "name": "Business Card Part\nSena Juo (Maid Outfit)"
-    },
-    {
-      "id": "sd-kcna-01",
-      "name": "China Kuramoto"
-    },
-    {
-      "id": "sd-kcna-02",
-      "name": "Business Card Part\nChina Kuramoto (Maid Outfit)"
-    },
-    {
-      "id": "sd-kllj-01",
-      "name": "Lilja Katsuragi"
-    },
-    {
-      "id": "sd-kllj-02",
-      "name": "Business Card Part\nLilja Katsuragi (Maid Outfit)"
-    },
-    {
-      "id": "sd-reversi-01",
-      "name": "REVERSI Tokimeki Emotion"
-    },
-    {
-      "id": "sd-ripplesign-01",
-      "name": "SUGAR FLAVOR RippleSign"
-    },
-    {
-      "id": "sd-shro-01",
-      "name": "Hiro Shinosawa"
-    },
-    {
-      "id": "sd-shro-02",
-      "name": "Business Card Part\nHiro Shinosawa (Maid Outfit)"
-    },
-    {
-      "id": "sd-ssmk-01",
-      "name": "Sumika Shiun"
-    },
-    {
-      "id": "sd-ssmk-02",
-      "name": "Business Card Part\nSumika Shiun (Maid Outfit)"
-    },
-    {
-      "id": "sd-ttmr-01",
-      "name": "Temari Tsukimura"
-    },
-    {
-      "id": "sd-ttmr-02",
-      "name": "Business Card Part\nTemari Tsukimura (Maid Outfit)"
-    },
-    {
-      "id": "sd-yumepathy-01",
-      "name": "Yumepashi"
-    },
-    {
-      "id": "sign-amao-02",
-      "name": "Mao Arimura"
-    },
-    {
-      "id": "sign-amao-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-atbm-02",
-      "name": "Tsubame Amaya"
-    },
-    {
-      "id": "sign-fktn-02",
-      "name": "Kotone Fujita"
-    },
-    {
-      "id": "sign-fktn-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-hkne-02",
-      "name": "Kanae Himawatari"
-    },
-    {
-      "id": "sign-hmsz-02",
-      "name": "Misuzu Hataya"
-    },
-    {
-      "id": "sign-hrnm-02",
-      "name": "Rinami Himesaki"
-    },
-    {
-      "id": "sign-hrnm-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-hski-02",
-      "name": "Saki Hanami"
-    },
-    {
-      "id": "sign-hski-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-hume-02",
-      "name": "Ume Hanami"
-    },
-    {
-      "id": "sign-hume-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-jsna-02",
-      "name": "Sena Juo"
-    },
-    {
-      "id": "sign-kcna-02",
-      "name": "China Kuramoto"
-    },
-    {
-      "id": "sign-kcna-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-kllj-02",
-      "name": "Lilja Katsuragi"
-    },
-    {
-      "id": "sign-kllj-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-shro-02",
-      "name": "Hiro Shinosawa"
-    },
-    {
-      "id": "sign-shro-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-ssmk-02",
-      "name": "Sumika Shiun"
-    },
-    {
-      "id": "sign-ssmk-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "sign-ttmr-02",
-      "name": "Temari Tsukimura"
-    },
-    {
-      "id": "sign-ttmr-03",
-      "name": "Idol Business Card Parts"
-    },
-    {
-      "id": "ssmk-birthday-stream-logo-001",
-      "name": "Sumika Shiun Birthday 2026"
-    },
-    {
-      "id": "stamp-amao-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-amao-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-amao-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-atbm-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-atbm-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-fktn-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-fktn-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-fktn-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-hkne-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-hkne-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-hmsz-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-hmsz-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-hrnm-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-hrnm-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-hrnm-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-hski-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-hski-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-hski-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-hume-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-hume-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-hume-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-jsna-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-jsna-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-kcna-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-kcna-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-kcna-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-kllj-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-kllj-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-kllj-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-shro-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-shro-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-shro-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-ssmk-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-ssmk-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-ssmk-03",
-      "name": ""
-    },
-    {
-      "id": "stamp-ttmr-01",
-      "name": ""
-    },
-    {
-      "id": "stamp-ttmr-02",
-      "name": ""
-    },
-    {
-      "id": "stamp-ttmr-03",
-      "name": ""
-    },
-    {
-      "id": "ttmr-birthday-stream-logo-001",
-      "name": ""
-    }
+ "rules": {
+  "primaryKeys": [
+   "id"
   ]
+ },
+ "data": [
+  {
+   "id": "badge-producerranking_001-amao_01",
+   "name": "Peringkat Produser Mao Arimura Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-amao_02",
+   "name": "Peringkat Produser Mao Arimura Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-amao_03",
+   "name": "Peringkat Produser Mao Arimura Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-amao_04",
+   "name": "Peringkat Produser Mao Arimura Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-amao_05",
+   "name": "Peringkat Produser Mao Arimura Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-amao_06",
+   "name": "Peringkat Produser Mao Arimura Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-amao_07",
+   "name": "Peringkat Produser Mao Arimura Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_01",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_02",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_03",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_04",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_05",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_06",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-atbm_07",
+   "name": "Peringkat Produser Tsubame Amaya Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_01",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_02",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_03",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_04",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_05",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_06",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-fktn_07",
+   "name": "Peringkat Produser Kotone Fujita Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_01",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_02",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_03",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_04",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_05",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_06",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-hmsz_07",
+   "name": "Peringkat Produser Misuzu Hataya Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_01",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_02",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_03",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_04",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_05",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_06",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-hrnm_07",
+   "name": "Peringkat Produser Rinami Himesaki Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-hski_01",
+   "name": "Peringkat Produser Saki Hanami Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-hski_02",
+   "name": "Peringkat Produser Saki Hanami Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-hski_03",
+   "name": "Peringkat Produser Saki Hanami Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-hski_04",
+   "name": "Peringkat Produser Saki Hanami Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-hski_05",
+   "name": "Peringkat Produser Saki Hanami Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-hski_06",
+   "name": "Peringkat Produser Saki Hanami Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-hski_07",
+   "name": "Peringkat Produser Saki Hanami Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-hume_01",
+   "name": "Peringkat Produser Ume Hanami Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-hume_02",
+   "name": "Peringkat Produser Ume Hanami Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-hume_03",
+   "name": "Peringkat Produser Ume Hanami Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-hume_04",
+   "name": "Peringkat Produser Ume Hanami Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-hume_05",
+   "name": "Peringkat Produser Ume Hanami Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-hume_06",
+   "name": "Peringkat Produser Ume Hanami Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-hume_07",
+   "name": "Peringkat Produser Ume Hanami Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_01",
+   "name": "Peringkat Produser Sena Juo Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_02",
+   "name": "Peringkat Produser Sena Juo Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_03",
+   "name": "Peringkat Produser Sena Juo Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_04",
+   "name": "Peringkat Produser Sena Juo Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_05",
+   "name": "Peringkat Produser Sena Juo Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_06",
+   "name": "Peringkat Produser Sena Juo Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-jsna_07",
+   "name": "Peringkat Produser Sena Juo Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_01",
+   "name": "Peringkat Produser China Kuramoto Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_02",
+   "name": "Peringkat Produser China Kuramoto Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_03",
+   "name": "Peringkat Produser China Kuramoto Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_04",
+   "name": "Peringkat Produser China Kuramoto Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_05",
+   "name": "Peringkat Produser China Kuramoto Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_06",
+   "name": "Peringkat Produser China Kuramoto Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-kcna_07",
+   "name": "Peringkat Produser China Kuramoto Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_01",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_02",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_03",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_04",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_05",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_06",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-kllj_07",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-shro_01",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-shro_02",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-shro_03",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-shro_04",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-shro_05",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-shro_06",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-shro_07",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_01",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_02",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_03",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_04",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_05",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_06",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-ssmk_07",
+   "name": "Peringkat Produser Sumika Shiun Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_01",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_02",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_03",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_04",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_05",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 Sirius"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_06",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 Vega"
+  },
+  {
+   "id": "badge-producerranking_001-ttmr_07",
+   "name": "Peringkat Produser Temari Tsukimura Musim 1 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-amao_01",
+   "name": "Peringkat Produser Mao Arimura Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-amao_02",
+   "name": "Peringkat Produser Mao Arimura Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-amao_03",
+   "name": "Peringkat Produser Mao Arimura Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-amao_04",
+   "name": "Peringkat Produser Mao Arimura Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-amao_05",
+   "name": "Peringkat Produser Mao Arimura Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-amao_06",
+   "name": "Peringkat Produser Mao Arimura Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-amao_07",
+   "name": "Peringkat Produser Mao Arimura Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_01",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_02",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_03",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_04",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_05",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_06",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-atbm_07",
+   "name": "Peringkat Produser Tsubame Amaya Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_01",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_02",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_03",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_04",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_05",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_06",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-fktn_07",
+   "name": "Peringkat Produser Kotone Fujita Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_01",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_02",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_03",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_04",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_05",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_06",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-hmsz_07",
+   "name": "Peringkat Produser Misuzu Hataya Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_01",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_02",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_03",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_04",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_05",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_06",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-hrnm_07",
+   "name": "Peringkat Produser Rinami Himesaki Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-hski_01",
+   "name": "Peringkat Produser Saki Hanami Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-hski_02",
+   "name": "Peringkat Produser Saki Hanami Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-hski_03",
+   "name": "Peringkat Produser Saki Hanami Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-hski_04",
+   "name": "Peringkat Produser Saki Hanami Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-hski_05",
+   "name": "Peringkat Produser Saki Hanami Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-hski_06",
+   "name": "Peringkat Produser Saki Hanami Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-hski_07",
+   "name": "Peringkat Produser Saki Hanami Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-hume_01",
+   "name": "Peringkat Produser Ume Hanami Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-hume_02",
+   "name": "Peringkat Produser Ume Hanami Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-hume_03",
+   "name": "Peringkat Produser Ume Hanami Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-hume_04",
+   "name": "Peringkat Produser Ume Hanami Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-hume_05",
+   "name": "Peringkat Produser Ume Hanami Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-hume_06",
+   "name": "Peringkat Produser Ume Hanami Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-hume_07",
+   "name": "Peringkat Produser Ume Hanami Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_01",
+   "name": "Peringkat Produser Sena Juo Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_02",
+   "name": "Peringkat Produser Sena Juo Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_03",
+   "name": "Peringkat Produser Sena Juo Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_04",
+   "name": "Peringkat Produser Sena Juo Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_05",
+   "name": "Peringkat Produser Sena Juo Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_06",
+   "name": "Peringkat Produser Sena Juo Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-jsna_07",
+   "name": "Peringkat Produser Sena Juo Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_01",
+   "name": "Peringkat Produser China Kuramoto Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_02",
+   "name": "Peringkat Produser China Kuramoto Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_03",
+   "name": "Peringkat Produser China Kuramoto Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_04",
+   "name": "Peringkat Produser China Kuramoto Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_05",
+   "name": "Peringkat Produser China Kuramoto Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_06",
+   "name": "Peringkat Produser China Kuramoto Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-kcna_07",
+   "name": "Peringkat Produser China Kuramoto Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_01",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_02",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_03",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_04",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_05",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_06",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-kllj_07",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-shro_01",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-shro_02",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-shro_03",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-shro_04",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-shro_05",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-shro_06",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-shro_07",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_01",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_02",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_03",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_04",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_05",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_06",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-ssmk_07",
+   "name": "Peringkat Produser Sumika Shiun Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_01",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_02",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_03",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_04",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_05",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 Sirius"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_06",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 Vega"
+  },
+  {
+   "id": "badge-producerranking_002-ttmr_07",
+   "name": "Peringkat Produser Temari Tsukimura Musim 2 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-amao_01",
+   "name": "Peringkat Produser Mao Arimura Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-amao_02",
+   "name": "Peringkat Produser Mao Arimura Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-amao_03",
+   "name": "Peringkat Produser Mao Arimura Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-amao_04",
+   "name": "Peringkat Produser Mao Arimura Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-amao_05",
+   "name": "Peringkat Produser Mao Arimura Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-amao_06",
+   "name": "Peringkat Produser Mao Arimura Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-amao_07",
+   "name": "Peringkat Produser Mao Arimura Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_01",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_02",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_03",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_04",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_05",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_06",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-atbm_07",
+   "name": "Peringkat Produser Tsubame Amaya Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_01",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_02",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_03",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_04",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_05",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_06",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-fktn_07",
+   "name": "Peringkat Produser Kotone Fujita Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_01",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_02",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_03",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_04",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_05",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_06",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-hmsz_07",
+   "name": "Peringkat Produser Misuzu Hataya Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_01",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_02",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_03",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_04",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_05",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_06",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-hrnm_07",
+   "name": "Peringkat Produser Rinami Himesaki Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-hski_01",
+   "name": "Peringkat Produser Saki Hanami Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-hski_02",
+   "name": "Peringkat Produser Saki Hanami Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-hski_03",
+   "name": "Peringkat Produser Saki Hanami Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-hski_04",
+   "name": "Peringkat Produser Saki Hanami Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-hski_05",
+   "name": "Peringkat Produser Saki Hanami Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-hski_06",
+   "name": "Peringkat Produser Saki Hanami Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-hski_07",
+   "name": "Peringkat Produser Saki Hanami Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-hume_01",
+   "name": "Peringkat Produser Ume Hanami Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-hume_02",
+   "name": "Peringkat Produser Ume Hanami Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-hume_03",
+   "name": "Peringkat Produser Ume Hanami Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-hume_04",
+   "name": "Peringkat Produser Ume Hanami Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-hume_05",
+   "name": "Peringkat Produser Ume Hanami Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-hume_06",
+   "name": "Peringkat Produser Ume Hanami Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-hume_07",
+   "name": "Peringkat Produser Ume Hanami Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_01",
+   "name": "Peringkat Produser Sena Juo Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_02",
+   "name": "Peringkat Produser Sena Juo Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_03",
+   "name": "Peringkat Produser Sena Juo Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_04",
+   "name": "Peringkat Produser Sena Juo Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_05",
+   "name": "Peringkat Produser Sena Juo Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_06",
+   "name": "Peringkat Produser Sena Juo Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-jsna_07",
+   "name": "Peringkat Produser Sena Juo Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_01",
+   "name": "Peringkat Produser China Kuramoto Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_02",
+   "name": "Peringkat Produser China Kuramoto Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_03",
+   "name": "Peringkat Produser China Kuramoto Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_04",
+   "name": "Peringkat Produser China Kuramoto Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_05",
+   "name": "Peringkat Produser China Kuramoto Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_06",
+   "name": "Peringkat Produser China Kuramoto Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-kcna_07",
+   "name": "Peringkat Produser China Kuramoto Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_01",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_02",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_03",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_04",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_05",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_06",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-kllj_07",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-shro_01",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-shro_02",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-shro_03",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-shro_04",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-shro_05",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-shro_06",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-shro_07",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_01",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_02",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_03",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_04",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_05",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_06",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-ssmk_07",
+   "name": "Peringkat Produser Sumika Shiun Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_01",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_02",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_03",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_04",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_05",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 Sirius"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_06",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 Vega"
+  },
+  {
+   "id": "badge-producerranking_003-ttmr_07",
+   "name": "Peringkat Produser Temari Tsukimura Musim 3 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-amao_01",
+   "name": "Peringkat Produser Mao Arimura Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-amao_02",
+   "name": "Peringkat Produser Mao Arimura Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-amao_03",
+   "name": "Peringkat Produser Mao Arimura Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-amao_04",
+   "name": "Peringkat Produser Mao Arimura Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-amao_05",
+   "name": "Peringkat Produser Mao Arimura Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-amao_06",
+   "name": "Peringkat Produser Mao Arimura Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-amao_07",
+   "name": "Peringkat Produser Mao Arimura Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_01",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_02",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_03",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_04",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_05",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_06",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-atbm_07",
+   "name": "Peringkat Produser Tsubame Amaya Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_01",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_02",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_03",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_04",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_05",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_06",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-fktn_07",
+   "name": "Peringkat Produser Kotone Fujita Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_01",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_02",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_03",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_04",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_05",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_06",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-hmsz_07",
+   "name": "Peringkat Produser Misuzu Hataya Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_01",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_02",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_03",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_04",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_05",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_06",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-hrnm_07",
+   "name": "Peringkat Produser Rinami Himesaki Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-hski_01",
+   "name": "Peringkat Produser Saki Hanami Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-hski_02",
+   "name": "Peringkat Produser Saki Hanami Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-hski_03",
+   "name": "Peringkat Produser Saki Hanami Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-hski_04",
+   "name": "Peringkat Produser Saki Hanami Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-hski_05",
+   "name": "Peringkat Produser Saki Hanami Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-hski_06",
+   "name": "Peringkat Produser Saki Hanami Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-hski_07",
+   "name": "Peringkat Produser Saki Hanami Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-hume_01",
+   "name": "Peringkat Produser Ume Hanami Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-hume_02",
+   "name": "Peringkat Produser Ume Hanami Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-hume_03",
+   "name": "Peringkat Produser Ume Hanami Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-hume_04",
+   "name": "Peringkat Produser Ume Hanami Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-hume_05",
+   "name": "Peringkat Produser Ume Hanami Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-hume_06",
+   "name": "Peringkat Produser Ume Hanami Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-hume_07",
+   "name": "Peringkat Produser Ume Hanami Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_01",
+   "name": "Peringkat Produser Sena Juo Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_02",
+   "name": "Peringkat Produser Sena Juo Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_03",
+   "name": "Peringkat Produser Sena Juo Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_04",
+   "name": "Peringkat Produser Sena Juo Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_05",
+   "name": "Peringkat Produser Sena Juo Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_06",
+   "name": "Peringkat Produser Sena Juo Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-jsna_07",
+   "name": "Peringkat Produser Sena Juo Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_01",
+   "name": "Peringkat Produser China Kuramoto Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_02",
+   "name": "Peringkat Produser China Kuramoto Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_03",
+   "name": "Peringkat Produser China Kuramoto Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_04",
+   "name": "Peringkat Produser China Kuramoto Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_05",
+   "name": "Peringkat Produser China Kuramoto Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_06",
+   "name": "Peringkat Produser China Kuramoto Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-kcna_07",
+   "name": "Peringkat Produser China Kuramoto Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_01",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_02",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_03",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_04",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_05",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_06",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-kllj_07",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-shro_01",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-shro_02",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-shro_03",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-shro_04",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-shro_05",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-shro_06",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-shro_07",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_01",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_02",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_03",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_04",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_05",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_06",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-ssmk_07",
+   "name": "Peringkat Produser Sumika Shiun Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_01",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_02",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 THE STAR (TOP1000)"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_03",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_04",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 Sirius (TOP5000)"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_05",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 Sirius"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_06",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 Vega"
+  },
+  {
+   "id": "badge-producerranking_004-ttmr_07",
+   "name": "Peringkat Produser Temari Tsukimura Musim 4 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-amao_01",
+   "name": "Peringkat Produser Mao Arimura Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-amao_02",
+   "name": "Peringkat Produser Mao Arimura Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-amao_03",
+   "name": "Peringkat Produser Mao Arimura Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-amao_04",
+   "name": "Peringkat Produser Mao Arimura Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-amao_05",
+   "name": "Peringkat Produser Mao Arimura Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-amao_06",
+   "name": "Peringkat Produser Mao Arimura Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-amao_07",
+   "name": "Peringkat Produser Mao Arimura Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_01",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_02",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_03",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_04",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_05",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_06",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-atbm_07",
+   "name": "Peringkat Produser Tsubame Amayo Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_01",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_02",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_03",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_04",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_05",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_06",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-fktn_07",
+   "name": "Peringkat Produser Kotone Fujita Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_01",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_02",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_03",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_04",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_05",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_06",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-hkne_07",
+   "name": "Peringkat Produser Kanae Himawatari Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_01",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_02",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_03",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_04",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_05",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_06",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-hmsz_07",
+   "name": "Peringkat Produser Misuzu Hataya Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_01",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_02",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_03",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_04",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_05",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_06",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-hrnm_07",
+   "name": "Peringkat Produser Rinami Himesaki Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-hski_01",
+   "name": "Peringkat Produser Saki Hanami Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-hski_02",
+   "name": "Peringkat Produser Saki Hanami Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hski_03",
+   "name": "Peringkat Produser Saki Hanami Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-hski_04",
+   "name": "Peringkat Produser Saki Hanami Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hski_05",
+   "name": "Peringkat Produser Saki Hanami Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-hski_06",
+   "name": "Peringkat Produser Saki Hanami Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-hski_07",
+   "name": "Peringkat Produser Saki Hanami Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-hume_01",
+   "name": "Peringkat Produser Ume Hanami Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-hume_02",
+   "name": "Peringkat Produser Ume Hanami Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hume_03",
+   "name": "Peringkat Produser Ume Hanami Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-hume_04",
+   "name": "Peringkat Produser Ume Hanami Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-hume_05",
+   "name": "Peringkat Produser Ume Hanami Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-hume_06",
+   "name": "Peringkat Produser Ume Hanami Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-hume_07",
+   "name": "Peringkat Produser Ume Hanami Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_01",
+   "name": "Peringkat Produser Sena Juo Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_02",
+   "name": "Peringkat Produser Sena Juo Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_03",
+   "name": "Peringkat Produser Sena Juo Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_04",
+   "name": "Peringkat Produser Sena Juo Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_05",
+   "name": "Peringkat Produser Sena Juo Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_06",
+   "name": "Peringkat Produser Sena Juo Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-jsna_07",
+   "name": "Peringkat Produser Sena Juo Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_01",
+   "name": "Peringkat Produser China Kuramoto Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_02",
+   "name": "Peringkat Produser China Kuramoto Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_03",
+   "name": "Peringkat Produser China Kuramoto Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_04",
+   "name": "Peringkat Produser China Kuramoto Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_05",
+   "name": "Peringkat Produser China Kuramoto Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_06",
+   "name": "Peringkat Produser China Kuramoto Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-kcna_07",
+   "name": "Peringkat Produser China Kuramoto Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_01",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_02",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_03",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_04",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_05",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_06",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-kllj_07",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-shro_01",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-shro_02",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-shro_03",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-shro_04",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-shro_05",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-shro_06",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-shro_07",
+   "name": "Peringkat Produser Hiro Shinozawa Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_01",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_02",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_03",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_04",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_05",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_06",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-ssmk_07",
+   "name": "Peringkat Produser Sumika Shiun Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_01",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 THE STAR (Top 100)"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_02",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 THE STAR (Top 1,000)"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_03",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 THE STAR"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_04",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 Sirius (Top 5,000)"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_05",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 Sirius"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_06",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 Vega"
+  },
+  {
+   "id": "badge-producerranking_005-ttmr_07",
+   "name": "Peringkat Produser Temari Tsukimura Musim 5 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-amao-01",
+   "name": "Peringkat Produser Mao Arimura Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-amao-02",
+   "name": "Peringkat Produser Mao Arimura Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-amao-03",
+   "name": "Peringkat Produser Mao Arimura Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-amao-04",
+   "name": "Peringkat Produser Mao Arimura Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-amao-05",
+   "name": "Peringkat Produser Mao Arimura Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-fktn-01",
+   "name": "Peringkat Produser Kotone Fujita Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-fktn-02",
+   "name": "Peringkat Produser Kotone Fujita Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-fktn-03",
+   "name": "Peringkat Produser Kotone Fujita Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-fktn-04",
+   "name": "Peringkat Produser Kotone Fujita Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-fktn-05",
+   "name": "Peringkat Produser Kotone Fujita Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-hmsz-01",
+   "name": "Peringkat Produser Misuzu Hataya Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-hmsz-02",
+   "name": "Peringkat Produser Misuzu Hataya Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-hmsz-03",
+   "name": "Peringkat Produser Misuzu Hataya Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-hmsz-04",
+   "name": "Peringkat Produser Misuzu Hataya Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-hmsz-05",
+   "name": "Peringkat Produser Misuzu Hataya Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-hrnm-01",
+   "name": "Peringkat Produser Rinami Himesaki Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-hrnm-02",
+   "name": "Peringkat Produser Rinami Himesaki Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-hrnm-03",
+   "name": "Peringkat Produser Rinami Himesaki Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-hrnm-04",
+   "name": "Peringkat Produser Rinami Himesaki Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-hrnm-05",
+   "name": "Peringkat Produser Rinami Himesaki Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-hski-01",
+   "name": "Peringkat Produser Saki Hanami Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-hski-02",
+   "name": "Peringkat Produser Saki Hanami Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-hski-03",
+   "name": "Peringkat Produser Saki Hanami Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-hski-04",
+   "name": "Peringkat Produser Saki Hanami Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-hski-05",
+   "name": "Peringkat Produser Saki Hanami Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-hume-01",
+   "name": "Peringkat Produser Ume Hanami Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-hume-02",
+   "name": "Peringkat Produser Ume Hanami Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-hume-03",
+   "name": "Peringkat Produser Ume Hanami Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-hume-04",
+   "name": "Peringkat Produser Ume Hanami Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-hume-05",
+   "name": "Peringkat Produser Ume Hanami Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-jsna-01",
+   "name": "Peringkat Produser Sena Juo Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-jsna-02",
+   "name": "Peringkat Produser Sena Juo Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-jsna-03",
+   "name": "Peringkat Produser Sena Juo Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-jsna-04",
+   "name": "Peringkat Produser Sena Juo Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-jsna-05",
+   "name": "Peringkat Produser Sena Juo Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-kcna-01",
+   "name": "Peringkat Produser China Kuramoto Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-kcna-02",
+   "name": "Peringkat Produser China Kuramoto Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-kcna-03",
+   "name": "Peringkat Produser China Kuramoto Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-kcna-04",
+   "name": "Peringkat Produser China Kuramoto Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-kcna-05",
+   "name": "Peringkat Produser China Kuramoto Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-kllj-01",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-kllj-02",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-kllj-03",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-kllj-04",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-kllj-05",
+   "name": "Peringkat Produser Lilja Katsuragi Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-shro-01",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-shro-02",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-shro-03",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-shro-04",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-shro-05",
+   "name": "Peringkat Produser Hiro Shinosawa Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-ssmk-01",
+   "name": "Peringkat Produser Sumika Shiun Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-ssmk-02",
+   "name": "Peringkat Produser Sumika Shiun Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-ssmk-03",
+   "name": "Peringkat Produser Sumika Shiun Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-ssmk-04",
+   "name": "Peringkat Produser Sumika Shiun Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-ssmk-05",
+   "name": "Peringkat Produser Sumika Shiun Musim 0 Altair"
+  },
+  {
+   "id": "badge-producerranking-000-ttmr-01",
+   "name": "Peringkat Produser Temari Tsukimura Musim 0 THE STAR (TOP100)"
+  },
+  {
+   "id": "badge-producerranking-000-ttmr-02",
+   "name": "Peringkat Produser Temari Tsukimura Musim 0 THE STAR"
+  },
+  {
+   "id": "badge-producerranking-000-ttmr-03",
+   "name": "Peringkat Produser Temari Tsukimura Musim 0 Sirius"
+  },
+  {
+   "id": "badge-producerranking-000-ttmr-04",
+   "name": "Peringkat Produser Temari Tsukimura Musim 0 Vega"
+  },
+  {
+   "id": "badge-producerranking-000-ttmr-05",
+   "name": "Peringkat Produser Temari Tsukimura Musim 0 Altair"
+  },
+  {
+   "id": "common-aprilfool2026-001",
+   "name": "Pesona Asari-sensei"
+  },
+  {
+   "id": "competition-pre-001",
+   "name": "Kontes Link Pra-Musim [Partisipasi]"
+  },
+  {
+   "id": "competition-pre-002",
+   "name": "Kontes Link Pra-Musim [Bronze]"
+  },
+  {
+   "id": "competition-pre-003",
+   "name": "Kontes Link Pra-Musim [Silver]"
+  },
+  {
+   "id": "competition-pre-004",
+   "name": "Kontes Link Pra-Musim [Gold]"
+  },
+  {
+   "id": "competition-pre-005",
+   "name": "Kontes Link Pra-Musim [Rainbow]"
+  },
+  {
+   "id": "costume-amao-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-amao-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-fktn-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-fktn-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-amao-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-fktn-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-fktn-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-hrnm-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-hrnm-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-hski-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-hski-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-hume-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-hume-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-kcna-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-kllj-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-shro-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-ssmk-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-ttmr-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-head-ttmr-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-hrnm-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-hrnm-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-hski-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-hski-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-hume-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-hume-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-kcna-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-kcna-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-kllj-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-kllj-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-shro-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-shro-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-ssmk-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-ssmk-schl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-ttmr-casl-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "costume-ttmr-cstm-0000",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "general_meishi_illust_hatsuboshi-logo",
+   "name": ""
+  },
+  {
+   "id": "highscore-amao-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-amao-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-amao-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-fktn-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-fktn-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-fktn-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-hrnm-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-hrnm-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-hrnm-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-hski-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-hski-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-hski-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-hume-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-hume-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-hume-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-jsna-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-jsna-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-jsna-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-kcna-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-kcna-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-kcna-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-kllj-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-kllj-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-kllj-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-rush-amao-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-amao-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Gold]"
+  },
+  {
+   "id": "highscore-rush-amao-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Silver]"
+  },
+  {
+   "id": "highscore-rush-amao-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Bronze]"
+  },
+  {
+   "id": "highscore-rush-amao-002-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-amao-002-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Gold]"
+  },
+  {
+   "id": "highscore-rush-amao-002-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Silver]"
+  },
+  {
+   "id": "highscore-rush-amao-002-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Mao Arimura [Bronze]"
+  },
+  {
+   "id": "highscore-rush-atbm-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Tsubame Amaya [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-atbm-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Tsubame Amaya [Gold]"
+  },
+  {
+   "id": "highscore-rush-atbm-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Tsubame Amaya [Silver]"
+  },
+  {
+   "id": "highscore-rush-atbm-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Tsubame Amaya [Bronze]"
+  },
+  {
+   "id": "highscore-rush-fktn-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-fktn-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Gold]"
+  },
+  {
+   "id": "highscore-rush-fktn-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Silver]"
+  },
+  {
+   "id": "highscore-rush-fktn-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Bronze]"
+  },
+  {
+   "id": "highscore-rush-hmsz-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-hmsz-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Gold]"
+  },
+  {
+   "id": "highscore-rush-hmsz-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Silver]"
+  },
+  {
+   "id": "highscore-rush-hmsz-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Kotone Fujita [Bronze]"
+  },
+  {
+   "id": "highscore-rush-hrnm-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-hrnm-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Gold]"
+  },
+  {
+   "id": "highscore-rush-hrnm-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Silver]"
+  },
+  {
+   "id": "highscore-rush-hrnm-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Bronze]"
+  },
+  {
+   "id": "highscore-rush-hrnm-002-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-hrnm-002-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Gold]"
+  },
+  {
+   "id": "highscore-rush-hrnm-002-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Silver]"
+  },
+  {
+   "id": "highscore-rush-hrnm-002-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Rinami Himesaki [Bronze]"
+  },
+  {
+   "id": "highscore-rush-hski-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Saki Hanami [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-hski-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Saki Hanami [Gold]"
+  },
+  {
+   "id": "highscore-rush-hski-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Saki Hanami [Silver]"
+  },
+  {
+   "id": "highscore-rush-hski-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Saki Hanami [Bronze]"
+  },
+  {
+   "id": "highscore-rush-hume-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Ume Hanami [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-hume-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Ume Hanami [Gold]"
+  },
+  {
+   "id": "highscore-rush-hume-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Ume Hanami [Silver]"
+  },
+  {
+   "id": "highscore-rush-hume-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Ume Hanami [Bronze]"
+  },
+  {
+   "id": "highscore-rush-jsna-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-jsna-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Gold]"
+  },
+  {
+   "id": "highscore-rush-jsna-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Silver]"
+  },
+  {
+   "id": "highscore-rush-jsna-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Bronze]"
+  },
+  {
+   "id": "highscore-rush-jsna-002-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-jsna-002-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Gold]"
+  },
+  {
+   "id": "highscore-rush-jsna-002-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Silver]"
+  },
+  {
+   "id": "highscore-rush-jsna-002-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sena Juo [Bronze]"
+  },
+  {
+   "id": "highscore-rush-kcna-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ China Kuramoto [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-kcna-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ China Kuramoto [Gold]"
+  },
+  {
+   "id": "highscore-rush-kcna-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ China Kuramoto [Silver]"
+  },
+  {
+   "id": "highscore-rush-kcna-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ China Kuramoto [Bronze]"
+  },
+  {
+   "id": "highscore-rush-kllj-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Lilja Katsuragi [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-kllj-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Lilja Katsuragi [Gold]"
+  },
+  {
+   "id": "highscore-rush-kllj-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Lilja Katsuragi [Silver]"
+  },
+  {
+   "id": "highscore-rush-kllj-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Lilja Katsuragi [Bronze]"
+  },
+  {
+   "id": "highscore-rush-shro-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Hiro Shinosawa [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-shro-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Hiro Shinosawa [Gold]"
+  },
+  {
+   "id": "highscore-rush-shro-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Hiro Shinosawa [Silver]"
+  },
+  {
+   "id": "highscore-rush-shro-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Hiro Shinosawa [Bronze]"
+  },
+  {
+   "id": "highscore-rush-ssmk-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sumika Shiun [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-ssmk-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sumika Shiun [Gold]"
+  },
+  {
+   "id": "highscore-rush-ssmk-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sumika Shiun [Silver]"
+  },
+  {
+   "id": "highscore-rush-ssmk-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Sumika Shiun [Bronze]"
+  },
+  {
+   "id": "highscore-rush-ttmr-001-ranking-001",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Temari Tsukimura [Rainbow]"
+  },
+  {
+   "id": "highscore-rush-ttmr-001-ranking-002",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Temari Tsukimura [Gold]"
+  },
+  {
+   "id": "highscore-rush-ttmr-001-ranking-003",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Temari Tsukimura [Silver]"
+  },
+  {
+   "id": "highscore-rush-ttmr-001-ranking-004",
+   "name": "Bulan Peningkatan～Kerlip Bintang～ Temari Tsukimura [Bronze]"
+  },
+  {
+   "id": "highscore-shro-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-shro-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-shro-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-ssmk-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-ssmk-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-ssmk-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscore-ttmr-01",
+   "name": "Bulan Upgrade [Gold]"
+  },
+  {
+   "id": "highscore-ttmr-02",
+   "name": "Bulan Upgrade [Silver]"
+  },
+  {
+   "id": "highscore-ttmr-03",
+   "name": "Bulan Upgrade [Bronze]"
+  },
+  {
+   "id": "highscorerush-pre-01",
+   "name": "Bulan Peningkatan - Revisi [Gold]"
+  },
+  {
+   "id": "highscorerush-pre-02",
+   "name": "Bulan Peningkatan - Revisi [Silver]"
+  },
+  {
+   "id": "highscorerush-pre-03",
+   "name": "Bulan Peningkatan - Revisi [Bronze]"
+  },
+  {
+   "id": "idol-amao-01",
+   "name": "Mao Arimura"
+  },
+  {
+   "id": "idol-atbm-01",
+   "name": "Tsubame Amaya"
+  },
+  {
+   "id": "idol-fktn-01",
+   "name": "Kotone Fujita"
+  },
+  {
+   "id": "idol-hkne-01",
+   "name": "Kanae Himawatari"
+  },
+  {
+   "id": "idol-hmsz-01",
+   "name": "Misuzu Hataya"
+  },
+  {
+   "id": "idol-hrnm-01",
+   "name": "Rinami Himesaki"
+  },
+  {
+   "id": "idol-hski-01",
+   "name": "Saki Hanami"
+  },
+  {
+   "id": "idol-hume-01",
+   "name": "Ume Hanami"
+  },
+  {
+   "id": "idol-jsna-01",
+   "name": "Sena Juo"
+  },
+  {
+   "id": "idol-kcna-01",
+   "name": "China Kuramoto"
+  },
+  {
+   "id": "idol-kllj-01",
+   "name": "Lilja Katsuragi"
+  },
+  {
+   "id": "idol-shro-01",
+   "name": "Hiro Shinosawa"
+  },
+  {
+   "id": "idol-ssmk-01",
+   "name": "Sumika Shiun"
+  },
+  {
+   "id": "idol-ttmr-01",
+   "name": "Temari Tsukimura"
+  },
+  {
+   "id": "idolroad-logo-001",
+   "name": "Bagian Kartu Nama \"The Idol Road\""
+  },
+  {
+   "id": "kcna-birthday-stream-logo-001",
+   "name": "Ulang Tahun China Kuramoto 2026"
+  },
+  {
+   "id": "kllj-birthday-stream-logo-001",
+   "name": "Ulang Tahun Lilja Katsuragi 2026"
+  },
+  {
+   "id": "music-logo-all-live-01",
+   "name": "Bagian kartu nama \"Peringatan MOIW2025\""
+  },
+  {
+   "id": "music-logo-all-live-02",
+   "name": "Bagian Kartu Nama \"Perayaan Ujian Seleksi H.I.F Periode ke-2\""
+  },
+  {
+   "id": "music-logo-amao-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-first-live-05",
+   "name": "Bagian Kartu Nama \"Live Periode ke-1\""
+  },
+  {
+   "id": "music-logo-first-live-06",
+   "name": "Bagian Kartu Nama \"Live Periode ke-1\""
+  },
+  {
+   "id": "music-logo-fktn-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-hmsz-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-hrnm-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-hski-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-hume-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-jsna-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-kcna-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-kllj-002",
+   "name": ""
+  },
+  {
+   "id": "music-logo-shro-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-ssmk-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-ttmr-003",
+   "name": ""
+  },
+  {
+   "id": "music-logo-ttmr-005",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0001",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0002",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0003",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0004",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0005",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0006",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0007",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0008",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0009",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0010",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0011",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0012",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0013",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0014",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0015",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0016",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0017",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0018",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0019",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0020",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0021",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0022",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0023",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0024",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0025",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0026",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0027",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0028",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0029",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0030",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0031",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0032",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0033",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0034",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0035",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0036",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0037",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0038",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0039",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0040",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0041",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0042",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0043",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0044",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0045",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0046",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0047",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0048",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0049",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0050",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0051",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0052",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0053",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0054",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0055",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0056",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0057",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0058",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0059",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0060",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0061",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0062",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0063",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0064",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0065",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0066",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0067",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0068",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0069",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0070",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0071",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0072",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0073",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0074",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0075",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0076",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0077",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0078",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0079",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0080",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0081",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0082",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0083",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0084",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0085",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0086",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0087",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0088",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0089",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0090",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0091",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0092",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0093",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0094",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0095",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0096",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0097",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0098",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0099",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0100",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0101",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0102",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0103",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0104",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0105",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0106",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0107",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0108",
+   "name": ""
+  },
+  {
+   "id": "pict-icon-0109",
+   "name": ""
+  },
+  {
+   "id": "pr-contest-01",
+   "name": "Divisi Ilustrasi Kontes Pameran Fes Budaya Hatsuboshi"
+  },
+  {
+   "id": "pr-contest-02",
+   "name": "Divisi Fotografi Kontes Pameran Fes Budaya Hatsuboshi"
+  },
+  {
+   "id": "pr-contest-03",
+   "name": "Divisi Puisi Kontes Pameran Fes Budaya Hatsuboshi"
+  },
+  {
+   "id": "sd-amao-01",
+   "name": "Mao Arimura"
+  },
+  {
+   "id": "sd-amao-02",
+   "name": "Bagian Kartu Nama\nMao Arimura (Kostum Maid)"
+  },
+  {
+   "id": "sd-atbm-01",
+   "name": "Tsubame Amaya"
+  },
+  {
+   "id": "sd-atbm-02",
+   "name": "Bagian Kartu Nama\nTsubame Amaya (Kostum Maid)"
+  },
+  {
+   "id": "sd-fktn-01",
+   "name": "Kotone Fujita"
+  },
+  {
+   "id": "sd-fktn-02",
+   "name": "Bagian Kartu Nama\nKotone Fujita (Kostum Maid)"
+  },
+  {
+   "id": "sd-hkne-01",
+   "name": "Kanae Himawatari"
+  },
+  {
+   "id": "sd-hmsz-01",
+   "name": "Misuzu Hataya"
+  },
+  {
+   "id": "sd-hmsz-02",
+   "name": "Misuzu Hataya①"
+  },
+  {
+   "id": "sd-hmsz-03",
+   "name": "Misuzu Hataya②"
+  },
+  {
+   "id": "sd-hmsz-04",
+   "name": "Misuzu Hataya③"
+  },
+  {
+   "id": "sd-hmsz-05",
+   "name": "Misuzu Hataya④"
+  },
+  {
+   "id": "sd-hmsz-06",
+   "name": "Misuzu Hataya⑤"
+  },
+  {
+   "id": "sd-hmsz-07",
+   "name": "Misuzu Hataya⑥"
+  },
+  {
+   "id": "sd-hmsz-08",
+   "name": "Misuzu Hataya⑦"
+  },
+  {
+   "id": "sd-hmsz-09",
+   "name": "Bagian Kartu Nama\nMisuzu Hataya (Kostum Maid)"
+  },
+  {
+   "id": "sd-hrnm-01",
+   "name": "Rinami Himesaki"
+  },
+  {
+   "id": "sd-hrnm-02",
+   "name": "Bagian Kartu Nama\nRinami Himesaki (Kostum Maid)"
+  },
+  {
+   "id": "sd-hski-01",
+   "name": "Saki Hanami"
+  },
+  {
+   "id": "sd-hski-02",
+   "name": "Bagian Kartu Nama\nSaki Hanami (Kostum Maid)"
+  },
+  {
+   "id": "sd-hume-01",
+   "name": "Ume Hanami"
+  },
+  {
+   "id": "sd-hume-02",
+   "name": "Bagian Kartu Nama\nUme Hanami (Kostum Maid)"
+  },
+  {
+   "id": "sd-jsna-01",
+   "name": "Sena Juo"
+  },
+  {
+   "id": "sd-jsna-02",
+   "name": "Bagian Kartu Nama\nSena Juo (Kostum Maid)"
+  },
+  {
+   "id": "sd-kcna-01",
+   "name": "China Kuramoto"
+  },
+  {
+   "id": "sd-kcna-02",
+   "name": "Bagian Kartu Nama\nChina Kuramoto (Kostum Maid)"
+  },
+  {
+   "id": "sd-kllj-01",
+   "name": "Lilja Katsuragi"
+  },
+  {
+   "id": "sd-kllj-02",
+   "name": "Bagian Kartu Nama\nLilja Katsuragi (Kostum Maid)"
+  },
+  {
+   "id": "sd-reversi-01",
+   "name": "REVERSI Tokimeki Emotion"
+  },
+  {
+   "id": "sd-ripplesign-01",
+   "name": "SUGAR FLAVOR RippleSign"
+  },
+  {
+   "id": "sd-shro-01",
+   "name": "Hiro Shinosawa"
+  },
+  {
+   "id": "sd-shro-02",
+   "name": "Bagian Kartu Nama\nHiro Shinosawa (Kostum Maid)"
+  },
+  {
+   "id": "sd-ssmk-01",
+   "name": "Sumika Shiun"
+  },
+  {
+   "id": "sd-ssmk-02",
+   "name": "Bagian Kartu Nama\nSumika Shiun (Kostum Maid)"
+  },
+  {
+   "id": "sd-ttmr-01",
+   "name": "Temari Tsukimura"
+  },
+  {
+   "id": "sd-ttmr-02",
+   "name": "Bagian Kartu Nama\nTemari Tsukimura (Kostum Maid)"
+  },
+  {
+   "id": "sd-yumepathy-01",
+   "name": "Yumepashi"
+  },
+  {
+   "id": "sign-amao-02",
+   "name": "Mao Arimura"
+  },
+  {
+   "id": "sign-amao-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-atbm-02",
+   "name": "Tsubame Amaya"
+  },
+  {
+   "id": "sign-fktn-02",
+   "name": "Kotone Fujita"
+  },
+  {
+   "id": "sign-fktn-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-hkne-02",
+   "name": "Kanae Himawatari"
+  },
+  {
+   "id": "sign-hmsz-02",
+   "name": "Misuzu Hataya"
+  },
+  {
+   "id": "sign-hrnm-02",
+   "name": "Rinami Himesaki"
+  },
+  {
+   "id": "sign-hrnm-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-hski-02",
+   "name": "Saki Hanami"
+  },
+  {
+   "id": "sign-hski-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-hume-02",
+   "name": "Ume Hanami"
+  },
+  {
+   "id": "sign-hume-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-jsna-02",
+   "name": "Sena Juo"
+  },
+  {
+   "id": "sign-kcna-02",
+   "name": "China Kuramoto"
+  },
+  {
+   "id": "sign-kcna-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-kllj-02",
+   "name": "Lilja Katsuragi"
+  },
+  {
+   "id": "sign-kllj-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-shro-02",
+   "name": "Hiro Shinosawa"
+  },
+  {
+   "id": "sign-shro-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-ssmk-02",
+   "name": "Sumika Shiun"
+  },
+  {
+   "id": "sign-ssmk-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "sign-ttmr-02",
+   "name": "Temari Tsukimura"
+  },
+  {
+   "id": "sign-ttmr-03",
+   "name": "Bagian Kartu Nama Idol"
+  },
+  {
+   "id": "ssmk-birthday-stream-logo-001",
+   "name": "Ulang Tahun Sumika Shiun 2026"
+  },
+  {
+   "id": "stamp-amao-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-amao-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-amao-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-atbm-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-atbm-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-fktn-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-fktn-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-fktn-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-hkne-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-hkne-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-hmsz-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-hmsz-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-hrnm-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-hrnm-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-hrnm-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-hski-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-hski-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-hski-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-hume-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-hume-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-hume-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-jsna-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-jsna-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-kcna-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-kcna-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-kcna-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-kllj-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-kllj-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-kllj-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-shro-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-shro-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-shro-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-ssmk-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-ssmk-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-ssmk-03",
+   "name": ""
+  },
+  {
+   "id": "stamp-ttmr-01",
+   "name": ""
+  },
+  {
+   "id": "stamp-ttmr-02",
+   "name": ""
+  },
+  {
+   "id": "stamp-ttmr-03",
+   "name": ""
+  },
+  {
+   "id": "ttmr-birthday-stream-logo-001",
+   "name": ""
+  }
+ ]
 }
