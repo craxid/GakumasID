@@ -8,17 +8,17 @@
     {
       "id": "produce_group-001",
       "name": "Hajime",
-      "description": "It is a stage that only the top performers of Hatsuboshi Idol Academy can stand on. Polishing themselves, now, they begin to shine"
+      "description": "Ini adalah panggung yang hanya dapat dipijak oleh para penampil terbaik Akademi Idol Hatsuboshi. Setelah menempa diri, kini saatnya mereka bersinar"
     },
     {
       "id": "produce_group-002",
       "name": "NEXT IDOL AUDITION",
-      "description": "The race to determine the top idol of the next generation has begun! Gather fans and join us on the stage of glory"
+      "description": "Perlombaan untuk menentukan idol terbaik generasi berikutnya telah dimulai! Kumpulkan penggemar dan bergabunglah dengan kami di panggung kejayaan"
     },
     {
       "id": "produce_group-003",
       "name": "Hatsuboshi IDOL FESTIVAL",
-      "description": "The battle for the top spot at Hatsuboshi Academy begins! Aim for the Prima Stella!"
+      "description": "Pertarungan memperebutkan posisi teratas di Akademi Hatsuboshi dimulai! Bidik Prima Stella!"
     }
   ]
 }

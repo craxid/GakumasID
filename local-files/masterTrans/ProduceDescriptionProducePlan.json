@@ -7,19 +7,19 @@
   "data": [
     {
       "type": "ProducePlanType_Common",
-      "name": "Common "
+      "name": "Umum "
     },
     {
       "type": "ProducePlanType_Plan1",
-      "name": "【Sense Only】"
+      "name": "【Hanya Sense】"
     },
     {
       "type": "ProducePlanType_Plan2",
-      "name": "【Logic Only】"
+      "name": "【Hanya Logic】"
     },
     {
       "type": "ProducePlanType_Plan3",
-      "name": "【Anomaly Only】"
+      "name": "【Hanya Anomaly】"
     }
   ]
 }
