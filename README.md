@@ -12,10 +12,9 @@ Repo ini berisi data teks berbahasa Indonesia yang dipakai oleh plugin **Localif
 
 ## Tautan Unduhan
 
-- Game Gakumas untuk Android: [Google Play](https://play.google.com/store/apps/details?id=com.bandainamcoent.idolmaster_gakuen), hanya tersedia di Play Store region Jepang.
+- Game Gakumas untuk Android, versi embedded yang sudah cocok dengan Localify. Unduh berkas Gaku_..._embedded.apk dan Localify.apk dari rilis yang sama: [gaku-patcher](https://github.com/Kajaqq/gaku-patcher/releases/latest)
 - Game Gakumas untuk PC: [DMM Games](https://dmg-gakuen.idolmaster-official.jp)
 - Situs resmi game: [gakuen.idolmaster-official.jp](https://gakuen.idolmaster-official.jp/)
-- Localify untuk Android, isinya Localify.apk dan game versi embedded: [gaku-patcher](https://github.com/Kajaqq/gaku-patcher/releases/latest)
 - Localify untuk PC, cari berkas DMM_GakumasLocalify di halamannya: [rilis Localify](https://github.com/chinosk6/gakuen-imas-localify/releases/latest)
 
 ## Cara Pakai
