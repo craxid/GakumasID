@@ -1,6 +1,4 @@
-[![](https://dcbadge.limes.pink/api/server/https://discord.gg/qARc4Hdc3n)](https://natsume.io/GakumasLocalize)
-
-# Gakumas-Translation-Data-EN
+# GakumasID
 
 - Localization Data for [gakuen-imas-localify](https://github.com/chinosk6/gakuen-imas-localify)
 
