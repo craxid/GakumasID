@@ -48,6 +48,19 @@ Kalau Localify kamu tidak bisa menarik data sendiri, data terjemahannya bisa diu
 3. Ekstrak ZIP-nya. Di dalamnya ada folder `local-files` dan berkas `version.txt`.
 4. Salin dua-duanya ke folder `gakumas-local` di tempat Localify kamu terpasang. Timpa berkas lama bila ditanya.
 
+## Tekstur Bahasa Indonesia
+
+Teksnya sudah Indonesia, tapi gambar tombol dan menunya masih Jepang? Itu karena tekstur diunduh terpisah. Cara pasangnya cuma 3 langkah:
+
+1. Buka Localify, masuk ke pengaturan **Resource**.
+2. Nyalakan **Use API Texture Assets**, lalu isi alamat ini:
+
+   https://api.github.com/repos/craxid/GakumasID/releases/tags/tekstur-1.0.0
+
+3. Buka game lewat Localify. Selesai, teksturnya terunduh sendiri.
+
+Mau unduh manual? Ambil berkas `texture2d.zip` dari sini: https://github.com/craxid/GakumasID/releases/tag/tekstur-1.0.0
+
 ## Isi Paket
 
 - `local-files/localization.json` isinya teks antarmuka dan menu game.
